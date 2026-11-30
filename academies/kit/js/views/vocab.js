@@ -7,6 +7,7 @@ import { say } from "../speech.js";
 import { run, vocabQuestions } from "../practice.js";
 import { term, termOf, meaning, sentence } from "./parts.js";
 import { wordRows, wireWords } from "./vocab-cat.js";
+import { A } from "../ctx.js";
 
 const TABS = [["", "categories"], ["mine", "myWords"], ["review", "review"], ["practice", "practice"]];
 
@@ -30,7 +31,7 @@ export async function render(main, [tab = ""]) {
       const n = c.words.filter((w) => store.isSaved(w.id)).length;
       return `<a class="cat-card" href="#/vocab/cat/${esc(c.id)}"><span class="cat-icon">${esc(c.icon || "")}</span><b>${esc(L(c.title))}</b>
         <span class="small muted">${num(c.words.length)} ${t("words")}${n ? ` · ✓ ${num(n)}` : ""}</span>
-        <span class="tl cat-sample" lang="${esc(document.documentElement.dataset.langtag || "")}">${esc(c.words.slice(0, 3).map(termOf).join(" · "))}</span></a>`;
+        <span class="tl cat-sample" lang="${esc(A.langTag)}">${esc(c.words.slice(0, 3).map(termOf).join(" · "))}</span></a>`;
     }).join("")}</div>`;
     return;
   }

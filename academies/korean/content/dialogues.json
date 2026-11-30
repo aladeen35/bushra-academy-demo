@@ -1,0 +1,375 @@
+[
+  {
+    "id": "introductions",
+    "level": 1,
+    "title": { "ar": "التعارف", "en": "Introductions" },
+    "scene": {
+      "ar": "في أول يوم في معهد اللغة الكورية، يتعرف مين سو على زميلته فاطمة.",
+      "en": "On the first day at the Korean language institute, Minsu meets his classmate Fatima."
+    },
+    "people": {
+      "A": { "name": "민수", "rom": "Minsu", "g": "m" },
+      "B": { "name": "파티마", "rom": "Patima", "g": "f" }
+    },
+    "lines": [
+      { "who": "A", "ko": "안녕하세요? 저는 민수예요.", "rom": "annyeonghaseyo? jeoneun minsuyeyo.", "ar": "مرحبًا! أنا مين سو.", "en": "Hello! I'm Minsu." },
+      { "who": "B", "ko": "안녕하세요? 저는 파티마예요.", "rom": "annyeonghaseyo? jeoneun patimayeyo.", "ar": "مرحبًا! أنا فاطمة.", "en": "Hello! I'm Fatima." },
+      { "who": "A", "ko": "만나서 반가워요. 파티마 씨는 어느 나라 사람이에요?", "rom": "mannaseo bangawoyo. patima ssineun eoneu nara saramieyo?", "ar": "سعيد بلقائك. من أي بلد أنتِ يا فاطمة؟", "en": "Nice to meet you. Which country are you from, Fatima?" },
+      { "who": "B", "ko": "저는 수단 사람이에요. 민수 씨는 한국 사람이에요?", "rom": "jeoneun sudan saramieyo. minsu ssineun hanguk saramieyo?", "ar": "أنا سودانية. وأنت يا مين سو، هل أنت كوري؟", "en": "I'm Sudanese. Are you Korean, Minsu?" },
+      { "who": "A", "ko": "네, 저는 한국 사람이에요. 파티마 씨는 학생이에요?", "rom": "ne, jeoneun hanguk saramieyo. patima ssineun haksaengieyo?", "ar": "نعم، أنا كوري. هل أنتِ طالبة؟", "en": "Yes, I'm Korean. Are you a student?" },
+      { "who": "B", "ko": "네, 저는 대학생이에요. 한국어를 공부해요.", "rom": "ne, jeoneun daehaksaengieyo. hangugeoreul gongbuhaeyo.", "ar": "نعم، أنا طالبة جامعية. أدرس اللغة الكورية.", "en": "Yes, I'm a university student. I study Korean." },
+      { "who": "A", "ko": "와, 한국어를 정말 잘해요!", "rom": "wa, hangugeoreul jeongmal jalhaeyo!", "ar": "رائع، كوريتك ممتازة حقًا!", "en": "Wow, your Korean is really good!" },
+      { "who": "B", "ko": "감사합니다. 이쪽은 제 친구 사라예요. 사라 씨는 사우디 사람이에요.", "rom": "gamsahamnida. ijjogeun je chingu sarayeyo. sara ssineun saudi saramieyo.", "ar": "شكرًا. وهذه صديقتي سارة، وهي سعودية.", "en": "Thank you. This is my friend Sara. She's Saudi." },
+      { "who": "A", "ko": "만나서 반가워요, 사라 씨.", "rom": "mannaseo bangawoyo, sara ssi.", "ar": "سعيد بلقائك يا سارة.", "en": "Nice to meet you, Sara." }
+    ],
+    "keyPhrases": [
+      { "ko": "저는 ___예요/이에요.", "rom": "jeoneun ___yeyo/ieyo.", "ar": "أنا ___." },
+      { "ko": "만나서 반가워요.", "rom": "mannaseo bangawoyo.", "ar": "سعيد بلقائك." },
+      { "ko": "어느 나라 사람이에요?", "rom": "eoneu nara saramieyo?", "ar": "من أي بلد أنت؟" }
+    ],
+    "questions": [
+      {
+        "q": { "ar": "من أي بلد فاطمة؟", "en": "Where is Fatima from?" },
+        "options": { "ar": ["السودان", "السعودية", "كوريا"], "en": ["Sudan", "Saudi Arabia", "Korea"] },
+        "answer": 0
+      },
+      {
+        "q": { "ar": "ماذا تدرس فاطمة؟", "en": "What does Fatima study?" },
+        "options": { "ar": ["الإنجليزية", "الكورية", "العربية"], "en": ["English", "Korean", "Arabic"] },
+        "answer": 1
+      },
+      {
+        "q": { "ar": "ما جنسية سارة؟", "en": "What is Sara's nationality?" },
+        "options": { "ar": ["كورية", "سودانية", "سعودية"], "en": ["Korean", "Sudanese", "Saudi"] },
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "greetings",
+    "level": 1,
+    "title": { "ar": "التحية والسؤال عن الحال", "en": "Greetings and Small Talk" },
+    "scene": {
+      "ar": "صباح يوم الاثنين، يلتقي علي بالأستاذ كيم أمام قاعة الدرس.",
+      "en": "On Monday morning, Ali meets Teacher Kim in front of the classroom."
+    },
+    "people": {
+      "A": { "name": "알리", "rom": "Alli", "g": "m" },
+      "B": { "name": "김 선생님", "rom": "Kim seonsaengnim", "g": "m" }
+    },
+    "lines": [
+      { "who": "A", "ko": "선생님, 안녕하세요?", "rom": "seonsaengnim, annyeonghaseyo?", "ar": "صباح الخير يا أستاذ!", "en": "Good morning, teacher!" },
+      { "who": "B", "ko": "아, 알리 씨, 안녕하세요? 잘 지냈어요?", "rom": "a, alli ssi, annyeonghaseyo? jal jinaesseoyo?", "ar": "أهلًا يا علي! كيف حالك؟", "en": "Oh, hello, Ali! How have you been?" },
+      { "who": "A", "ko": "네, 잘 지냈어요. 선생님은요?", "rom": "ne, jal jinaesseoyo. seonsaengnimeunyo?", "ar": "بخير والحمد لله. وأنت يا أستاذ؟", "en": "I've been well. And you, teacher?" },
+      { "who": "B", "ko": "저도 잘 지냈어요. 주말에 뭐 했어요?", "rom": "jeodo jal jinaesseoyo. jumare mwo haesseoyo?", "ar": "وأنا بخير أيضًا. ماذا فعلت في عطلة نهاية الأسبوع؟", "en": "I've been well too. What did you do on the weekend?" },
+      { "who": "A", "ko": "가족과 공원에 갔어요.", "rom": "gajokgwa gongwone gasseoyo.", "ar": "ذهبتُ إلى الحديقة مع عائلتي.", "en": "I went to the park with my family." },
+      { "who": "B", "ko": "재미있었어요?", "rom": "jaemiisseosseoyo?", "ar": "هل استمتعت؟", "en": "Did you have fun?" },
+      { "who": "A", "ko": "네, 정말 재미있었어요. 그럼 이따 수업에서 봬요!", "rom": "ne, jeongmal jaemiisseosseoyo. geureom itta sueobeseo bwaeyo!", "ar": "نعم، كان ممتعًا جدًا. أراك بعد قليل في الدرس!", "en": "Yes, it was really fun. See you in class later!" },
+      { "who": "B", "ko": "네, 이따 봐요.", "rom": "ne, itta bwayo.", "ar": "حسنًا، أراك لاحقًا.", "en": "Okay, see you later." }
+    ],
+    "keyPhrases": [
+      { "ko": "잘 지냈어요?", "rom": "jal jinaesseoyo?", "ar": "كيف حالك؟ (منذ آخر لقاء)" },
+      { "ko": "저도 잘 지냈어요.", "rom": "jeodo jal jinaesseoyo.", "ar": "وأنا بخير أيضًا." },
+      { "ko": "이따 봬요.", "rom": "itta bwaeyo.", "ar": "أراك بعد قليل. (لمن هو أكبر)" }
+    ],
+    "questions": [
+      {
+        "q": { "ar": "مَن يحيّي علي؟", "en": "Whom does Ali greet?" },
+        "options": { "ar": ["الأستاذ كيم", "مين سو", "فاطمة"], "en": ["Teacher Kim", "Minsu", "Fatima"] },
+        "answer": 0
+      },
+      {
+        "q": { "ar": "إلى أين ذهب علي في عطلة نهاية الأسبوع؟", "en": "Where did Ali go on the weekend?" },
+        "options": { "ar": ["إلى السوق", "إلى الحديقة", "إلى المدرسة"], "en": ["To the market", "To the park", "To school"] },
+        "answer": 1
+      },
+      {
+        "q": { "ar": "مع مَن ذهب علي؟", "en": "Who did Ali go with?" },
+        "options": { "ar": ["مع أصدقائه", "وحده", "مع عائلته"], "en": ["With his friends", "Alone", "With his family"] },
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "family",
+    "level": 1,
+    "title": { "ar": "العائلة", "en": "Family" },
+    "scene": {
+      "ar": "في المقهى، يُري أحمدُ زميلتَه جي يونغ صورة عائلته.",
+      "en": "At a café, Ahmad shows his classmate Jiyeong a photo of his family."
+    },
+    "people": {
+      "A": { "name": "지영", "rom": "Jiyeong", "g": "f" },
+      "B": { "name": "아흐마드", "rom": "Ahmadeu", "g": "m" }
+    },
+    "lines": [
+      { "who": "A", "ko": "아흐마드 씨, 이 사진은 뭐예요?", "rom": "aheumadeu ssi, i sajineun mwoyeyo?", "ar": "يا أحمد، ما هذه الصورة؟", "en": "Ahmad, what's this photo?" },
+      { "who": "B", "ko": "우리 가족 사진이에요.", "rom": "uri gajok sajinieyo.", "ar": "إنها صورة عائلتي.", "en": "It's a photo of my family." },
+      { "who": "A", "ko": "가족이 몇 명이에요?", "rom": "gajogi myeot myeongieyo?", "ar": "كم عدد أفراد عائلتك؟", "en": "How many people are in your family?" },
+      { "who": "B", "ko": "다섯 명이에요. 아버지, 어머니, 누나, 남동생, 그리고 저예요.", "rom": "daseot myeongieyo. abeoji, eomeoni, nuna, namdongsaeng, geurigo jeoyeyo.", "ar": "خمسة: أبي وأمي وأختي الكبرى وأخي الصغير وأنا.", "en": "Five: my father, my mother, my older sister, my younger brother and me." },
+      { "who": "A", "ko": "누나는 무슨 일을 해요?", "rom": "nunaneun museun ireul haeyo?", "ar": "ماذا تعمل أختك الكبرى؟", "en": "What does your older sister do?" },
+      { "who": "B", "ko": "누나는 의사예요. 병원에서 일해요.", "rom": "nunaneun uisayeyo. byeongwoneseo ilhaeyo.", "ar": "أختي طبيبة. تعمل في المستشفى.", "en": "My sister is a doctor. She works at a hospital." },
+      { "who": "A", "ko": "남동생은 몇 살이에요?", "rom": "namdongsaengeun myeot sarieyo?", "ar": "كم عمر أخيك الصغير؟", "en": "How old is your younger brother?" },
+      { "who": "B", "ko": "열 살이에요. 초등학생이에요.", "rom": "yeol sarieyo. chodeunghaksaengieyo.", "ar": "عمره عشر سنوات. هو تلميذ في المرحلة الابتدائية.", "en": "He's ten. He's an elementary school student." },
+      { "who": "A", "ko": "가족이 정말 좋아 보여요.", "rom": "gajogi jeongmal joa boyeoyo.", "ar": "عائلتك تبدو رائعة حقًا.", "en": "Your family looks really lovely." },
+      { "who": "B", "ko": "감사합니다.", "rom": "gamsahamnida.", "ar": "شكرًا لكِ.", "en": "Thank you." }
+    ],
+    "keyPhrases": [
+      { "ko": "가족이 몇 명이에요?", "rom": "gajogi myeot myeongieyo?", "ar": "كم عدد أفراد عائلتك؟" },
+      { "ko": "몇 살이에요?", "rom": "myeot sarieyo?", "ar": "كم عمره / عمرك؟" },
+      { "ko": "무슨 일을 해요?", "rom": "museun ireul haeyo?", "ar": "ماذا تعمل؟" }
+    ],
+    "questions": [
+      {
+        "q": { "ar": "كم عدد أفراد عائلة أحمد؟", "en": "How many people are in Ahmad's family?" },
+        "options": { "ar": ["أربعة", "خمسة", "ستة"], "en": ["Four", "Five", "Six"] },
+        "answer": 1
+      },
+      {
+        "q": { "ar": "ما عمل أخت أحمد الكبرى؟", "en": "What is Ahmad's older sister's job?" },
+        "options": { "ar": ["طبيبة", "معلمة", "طالبة"], "en": ["Doctor", "Teacher", "Student"] },
+        "answer": 0
+      },
+      {
+        "q": { "ar": "كم عمر أخيه الصغير؟", "en": "How old is his younger brother?" },
+        "options": { "ar": ["ثماني سنوات", "اثنتا عشرة سنة", "عشر سنوات"], "en": ["Eight", "Twelve", "Ten"] },
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "shopping",
+    "level": 1,
+    "title": { "ar": "التسوق", "en": "Shopping" },
+    "scene": {
+      "ar": "سارة تشتري وشاحًا من متجر ملابس يعمل فيه مين سو.",
+      "en": "Sara buys a scarf at a clothing shop where Minsu works."
+    },
+    "people": {
+      "A": { "name": "사라", "rom": "Sara", "g": "f" },
+      "B": { "name": "민수", "rom": "Minsu", "g": "m" }
+    },
+    "lines": [
+      { "who": "B", "ko": "어서 오세요. 뭘 찾으세요?", "rom": "eoseo oseyo. mwol chajeuseyo?", "ar": "أهلًا وسهلًا. عمّ تبحثين؟", "en": "Welcome. What are you looking for?" },
+      { "who": "A", "ko": "스카프를 찾아요. 이 스카프는 얼마예요?", "rom": "seukapeureul chajayo. i seukapeuneun eolmayeyo?", "ar": "أبحث عن وشاح. بكم هذا الوشاح؟", "en": "I'm looking for a scarf. How much is this scarf?" },
+      { "who": "B", "ko": "그건 만오천 원입니다.", "rom": "geugeon manocheon wonimnida.", "ar": "ذلك بخمسة عشر ألف وون.", "en": "That one is 15,000 won." },
+      { "who": "A", "ko": "다른 색도 있어요?", "rom": "dareun saekdo isseoyo?", "ar": "هل يوجد لون آخر أيضًا؟", "en": "Do you have other colors too?" },
+      { "who": "B", "ko": "네, 파란색과 검은색이 있습니다.", "rom": "ne, paransaekgwa geomeunsaegi itseumnida.", "ar": "نعم، يوجد الأزرق والأسود.", "en": "Yes, we have blue and black." },
+      { "who": "A", "ko": "파란색으로 주세요.", "rom": "paransaegeuro juseyo.", "ar": "أعطني الأزرق من فضلك.", "en": "The blue one, please." },
+      { "who": "B", "ko": "네, 여기 있습니다. 카드로 계산하시겠어요?", "rom": "ne, yeogi itseumnida. kadeuro gyesanhasigesseoyo?", "ar": "تفضلي. هل ستدفعين بالبطاقة؟", "en": "Here you are. Will you pay by card?" },
+      { "who": "A", "ko": "아니요, 현금으로 할게요.", "rom": "aniyo, hyeongeumeuro halgeyo.", "ar": "لا، سأدفع نقدًا.", "en": "No, I'll pay in cash." },
+      { "who": "B", "ko": "감사합니다. 또 오세요.", "rom": "gamsahamnida. tto oseyo.", "ar": "شكرًا لكِ. نتشرف بزيارتك مرة أخرى.", "en": "Thank you. Please come again." }
+    ],
+    "keyPhrases": [
+      { "ko": "이거 얼마예요?", "rom": "igeo eolmayeyo?", "ar": "بكم هذا؟" },
+      { "ko": "다른 색도 있어요?", "rom": "dareun saekdo isseoyo?", "ar": "هل يوجد لون آخر؟" },
+      { "ko": "___(으)로 주세요.", "rom": "___(eu)ro juseyo.", "ar": "أعطني ___ من فضلك." }
+    ],
+    "questions": [
+      {
+        "q": { "ar": "ماذا تشتري سارة؟", "en": "What does Sara buy?" },
+        "options": { "ar": ["وشاحًا", "حقيبة", "حذاءً"], "en": ["A scarf", "A bag", "Shoes"] },
+        "answer": 0
+      },
+      {
+        "q": { "ar": "كم سعر الوشاح؟", "en": "How much is the scarf?" },
+        "options": { "ar": ["عشرة آلاف وون", "خمسة عشر ألف وون", "خمسون ألف وون"], "en": ["10,000 won", "15,000 won", "50,000 won"] },
+        "answer": 1
+      },
+      {
+        "q": { "ar": "كيف تدفع سارة؟", "en": "How does Sara pay?" },
+        "options": { "ar": ["بالبطاقة", "بالتحويل البنكي", "نقدًا"], "en": ["By card", "By bank transfer", "In cash"] },
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "restaurant",
+    "level": 2,
+    "title": { "ar": "في المطعم", "en": "At the Restaurant" },
+    "scene": {
+      "ar": "علي وصديقه في مطعم كوري، ويسأل علي النادلة جي يونغ عن الطعام الحلال.",
+      "en": "Ali and his friend are at a Korean restaurant, and Ali asks the server Jiyeong about halal food."
+    },
+    "people": {
+      "A": { "name": "알리", "rom": "Alli", "g": "m" },
+      "B": { "name": "지영", "rom": "Jiyeong", "g": "f" }
+    },
+    "lines": [
+      { "who": "B", "ko": "어서 오세요. 몇 분이세요?", "rom": "eoseo oseyo. myeot buniseyo?", "ar": "أهلًا وسهلًا. كم عددكم؟", "en": "Welcome. How many are you?" },
+      { "who": "A", "ko": "두 명이에요.", "rom": "du myeongieyo.", "ar": "شخصان.", "en": "Two people." },
+      { "who": "B", "ko": "이쪽으로 앉으세요. 여기 메뉴판입니다.", "rom": "ijjogeuro anjeuseyo. yeogi menyupanimnida.", "ar": "تفضلوا بالجلوس هنا. هذه قائمة الطعام.", "en": "Please sit over here. Here is the menu." },
+      { "who": "A", "ko": "감사합니다. 혹시 할랄 음식이 있어요?", "rom": "gamsahamnida. hoksi hallal eumsigi isseoyo?", "ar": "شكرًا. هل يوجد عندكم طعام حلال؟", "en": "Thank you. Do you have any halal food?" },
+      { "who": "B", "ko": "네, 저희 식당은 할랄 인증을 받았습니다. 불고기도 할랄 소고기로 만듭니다.", "rom": "ne, jeohui sikdangeun hallal injeungeul badatseumnida. bulgogido hallal sogogiro mandeumnida.", "ar": "نعم، مطعمنا حاصل على شهادة الحلال. والبولغوغي أيضًا نعدّه من لحم بقر حلال.", "en": "Yes, our restaurant is halal-certified. We make the bulgogi with halal beef too." },
+      { "who": "A", "ko": "잘됐네요! 그럼 불고기 하나하고 비빔밥 하나 주세요.", "rom": "jaldwaenneyo! geureom bulgogi hanahago bibimbap hana juseyo.", "ar": "ممتاز! إذن أعطينا طبق بولغوغي وطبق بيبيمباب من فضلك.", "en": "Great! Then one bulgogi and one bibimbap, please." },
+      { "who": "B", "ko": "음료는 뭘 드릴까요?", "rom": "eumnyoneun mwol deurilkkayo?", "ar": "وماذا تشربون؟", "en": "What would you like to drink?" },
+      { "who": "A", "ko": "물하고 오렌지 주스 주세요.", "rom": "mulhago orenji juseu juseyo.", "ar": "ماء وعصير برتقال من فضلك.", "en": "Water and orange juice, please." },
+      { "who": "B", "ko": "네, 알겠습니다. 잠시만 기다리세요.", "rom": "ne, algetseumnida. jamsiman gidariseyo.", "ar": "حسنًا. انتظروا قليلًا من فضلكم.", "en": "Certainly. Please wait a moment." },
+      { "who": "A", "ko": "여기요, 계산해 주세요.", "rom": "yeogiyo, gyesanhae juseyo.", "ar": "لو سمحتِ، الحساب من فضلك.", "en": "Excuse me, the bill, please." }
+    ],
+    "keyPhrases": [
+      { "ko": "할랄 음식이 있어요?", "rom": "hallal eumsigi isseoyo?", "ar": "هل يوجد طعام حلال؟" },
+      { "ko": "___ 하나 주세요.", "rom": "___ hana juseyo.", "ar": "أعطني واحدًا من ___ من فضلك." },
+      { "ko": "계산해 주세요.", "rom": "gyesanhae juseyo.", "ar": "الحساب من فضلك." }
+    ],
+    "questions": [
+      {
+        "q": { "ar": "كم عدد الأشخاص؟", "en": "How many people are there?" },
+        "options": { "ar": ["شخص واحد", "شخصان", "ثلاثة أشخاص"], "en": ["One", "Two", "Three"] },
+        "answer": 1
+      },
+      {
+        "q": { "ar": "ماذا طلب علي من الطعام؟", "en": "What food did Ali order?" },
+        "options": { "ar": ["بولغوغي وبيبيمباب", "بيبيمباب فقط", "بولغوغي فقط"], "en": ["Bulgogi and bibimbap", "Only bibimbap", "Only bulgogi"] },
+        "answer": 0
+      },
+      {
+        "q": { "ar": "ماذا طلب علي من المشروبات؟", "en": "What drinks did Ali order?" },
+        "options": { "ar": ["شايًا", "قهوة", "ماءً وعصير برتقال"], "en": ["Tea", "Coffee", "Water and orange juice"] },
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "directions",
+    "level": 2,
+    "title": { "ar": "السؤال عن الطريق", "en": "Asking for Directions" },
+    "scene": {
+      "ar": "فاطمة في الشارع وتسأل مين سو عن طريق محطة المترو.",
+      "en": "Fatima is on the street and asks Minsu the way to the subway station."
+    },
+    "people": {
+      "A": { "name": "파티마", "rom": "Patima", "g": "f" },
+      "B": { "name": "민수", "rom": "Minsu", "g": "m" }
+    },
+    "lines": [
+      { "who": "A", "ko": "저기요, 실례합니다. 지하철역이 어디에 있어요?", "rom": "jeogiyo, sillyehamnida. jihacheollyeogi eodie isseoyo?", "ar": "لو سمحت، المعذرة. أين محطة المترو؟", "en": "Excuse me. Where is the subway station?" },
+      { "who": "B", "ko": "지하철역이요? 이 길로 쭉 가세요.", "rom": "jihacheollyeogiyo? i gillo jjuk gaseyo.", "ar": "محطة المترو؟ امشي في هذا الطريق إلى الأمام مباشرة.", "en": "The subway station? Go straight down this road." },
+      { "who": "A", "ko": "여기서 멀어요?", "rom": "yeogiseo meoreoyo?", "ar": "هل هي بعيدة من هنا؟", "en": "Is it far from here?" },
+      { "who": "B", "ko": "아니요, 안 멀어요. 걸어서 오 분쯤 걸려요. 은행 앞에서 오른쪽으로 가세요.", "rom": "aniyo, an meoreoyo. georeoseo o bunjjeum geollyeoyo. eunhaeng apeseo oreunjjogeuro gaseyo.", "ar": "لا، ليست بعيدة. تستغرق نحو خمس دقائق مشيًا. عند البنك انعطفي يمينًا.", "en": "No, it's not far. It takes about five minutes on foot. Turn right in front of the bank." },
+      { "who": "A", "ko": "은행 앞에서 오른쪽으로요?", "rom": "eunhaeng apeseo oreunjjogeuroyo?", "ar": "يمينًا عند البنك؟", "en": "Right at the bank?" },
+      { "who": "B", "ko": "네, 맞아요. 역 옆에 편의점도 있어요.", "rom": "ne, majayo. yeok yeope pyeonuijeomdo isseoyo.", "ar": "نعم، صحيح. وبجانب المحطة يوجد متجر صغير أيضًا.", "en": "Yes, that's right. There's also a convenience store next to the station." },
+      { "who": "A", "ko": "그리고 혹시 이 근처에 화장실도 있어요?", "rom": "geurigo hoksi i geuncheoe hwajangsildo isseoyo?", "ar": "وهل يوجد حمّام قريب من هنا أيضًا؟", "en": "And is there a restroom nearby, by any chance?" },
+      { "who": "B", "ko": "지하철역 안에 화장실이 있어요.", "rom": "jihacheollyeok ane hwajangsiri isseoyo.", "ar": "يوجد حمّام داخل محطة المترو.", "en": "There's a restroom inside the subway station." },
+      { "who": "A", "ko": "정말 감사합니다!", "rom": "jeongmal gamsahamnida!", "ar": "شكرًا جزيلًا!", "en": "Thank you so much!" },
+      { "who": "B", "ko": "천만에요. 조심히 가세요.", "rom": "cheonmaneyo. josimhi gaseyo.", "ar": "عفوًا. في أمان الله.", "en": "You're welcome. Take care." }
+    ],
+    "keyPhrases": [
+      { "ko": "___이/가 어디에 있어요?", "rom": "___i/ga eodie isseoyo?", "ar": "أين ___؟" },
+      { "ko": "쭉 가세요.", "rom": "jjuk gaseyo.", "ar": "امشِ إلى الأمام مباشرة." },
+      { "ko": "오른쪽으로 가세요.", "rom": "oreunjjogeuro gaseyo.", "ar": "اتجه يمينًا." },
+      { "ko": "여기서 멀어요?", "rom": "yeogiseo meoreoyo?", "ar": "هل هو بعيد من هنا؟" }
+    ],
+    "questions": [
+      {
+        "q": { "ar": "إلى أين تريد فاطمة أن تذهب؟", "en": "Where does Fatima want to go?" },
+        "options": { "ar": ["محطة المترو", "البنك", "المستشفى"], "en": ["The subway station", "The bank", "The hospital"] },
+        "answer": 0
+      },
+      {
+        "q": { "ar": "كم يستغرق الطريق مشيًا؟", "en": "How long does it take on foot?" },
+        "options": { "ar": ["نحو عشر دقائق", "نحو خمس دقائق", "نحو نصف ساعة"], "en": ["About ten minutes", "About five minutes", "About half an hour"] },
+        "answer": 1
+      },
+      {
+        "q": { "ar": "أين يوجد الحمّام؟", "en": "Where is the restroom?" },
+        "options": { "ar": ["بجانب البنك", "داخل المتجر الصغير", "داخل محطة المترو"], "en": ["Next to the bank", "Inside the convenience store", "Inside the subway station"] },
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "travel",
+    "level": 2,
+    "title": { "ar": "خطط السفر", "en": "Travel Plans" },
+    "scene": {
+      "ar": "قبل العطلة الشتوية، تتحدث سارة مع صديقتها جي يونغ عن رحلتها إلى جزيرة جيجو.",
+      "en": "Before the winter break, Sara talks with her friend Jiyeong about her trip to Jeju Island."
+    },
+    "people": {
+      "A": { "name": "사라", "rom": "Sara", "g": "f" },
+      "B": { "name": "지영", "rom": "Jiyeong", "g": "f" }
+    },
+    "lines": [
+      { "who": "B", "ko": "사라 씨, 이번 겨울 방학에 뭐 할 거예요?", "rom": "sara ssi, ibeon gyeoul banghage mwo hal geoyeyo?", "ar": "يا سارة، ماذا ستفعلين في هذه العطلة الشتوية؟", "en": "Sara, what are you going to do this winter break?" },
+      { "who": "A", "ko": "제주도에 여행 갈 거예요.", "rom": "jejudoe yeohaeng gal geoyeyo.", "ar": "سأسافر إلى جزيرة جيجو.", "en": "I'm going on a trip to Jeju Island." },
+      { "who": "B", "ko": "와, 좋겠어요! 누구하고 가요?", "rom": "wa, jokesseoyo! nuguhago gayo?", "ar": "رائع، هنيئًا لكِ! مع مَن ستذهبين؟", "en": "Wow, that sounds great! Who are you going with?" },
+      { "who": "A", "ko": "가족과 같이 가요. 비행기로 한 시간쯤 걸려요.", "rom": "gajokgwa gachi gayo. bihaenggiro han siganjjeum geollyeoyo.", "ar": "سأذهب مع عائلتي. تستغرق الرحلة نحو ساعة بالطائرة.", "en": "I'm going with my family. It takes about an hour by plane." },
+      { "who": "B", "ko": "제주도에서 뭐 할 거예요?", "rom": "jejudoeseo mwo hal geoyeyo?", "ar": "ماذا ستفعلين في جيجو؟", "en": "What will you do in Jeju?" },
+      { "who": "A", "ko": "한라산에 올라가고 바다도 볼 거예요.", "rom": "hallasane ollagago badado bol geoyeyo.", "ar": "سأصعد جبل هالا وسأشاهد البحر أيضًا.", "en": "I'll climb Hallasan and see the sea too." },
+      { "who": "B", "ko": "저는 작년에 제주도에 갔어요. 귤이 정말 맛있었어요.", "rom": "jeoneun jangnyeone jejudoe gasseoyo. gyuri jeongmal masisseosseoyo.", "ar": "أنا ذهبتُ إلى جيجو العام الماضي. كان اليوسفي لذيذًا جدًا.", "en": "I went to Jeju last year. The tangerines were really delicious." },
+      { "who": "A", "ko": "그래요? 그럼 귤도 꼭 먹을 거예요.", "rom": "geuraeyo? geureom gyuldo kkok meogeul geoyeyo.", "ar": "حقًا؟ إذن سآكل اليوسفي بالتأكيد.", "en": "Really? Then I'll definitely eat tangerines too." },
+      { "who": "B", "ko": "제주도는 겨울에 바람이 많이 불어요. 그래서 따뜻한 옷을 가져가세요.", "rom": "jejudoneun gyeoure barami mani bureoyo. geuraeseo ttatteutan oseul gajyeogaseyo.", "ar": "الرياح في جيجو قوية في الشتاء، لذلك خذي معك ملابس دافئة.", "en": "Jeju is very windy in winter, so take warm clothes." },
+      { "who": "A", "ko": "네, 고마워요. 사진 많이 찍을게요!", "rom": "ne, gomawoyo. sajin mani jjigeulgeyo!", "ar": "حسنًا، شكرًا لكِ. سألتقط صورًا كثيرة!", "en": "Okay, thanks. I'll take lots of photos!" }
+    ],
+    "keyPhrases": [
+      { "ko": "___에 여행 갈 거예요.", "rom": "___e yeohaeng gal geoyeyo.", "ar": "سأسافر إلى ___." },
+      { "ko": "누구하고 가요?", "rom": "nuguhago gayo?", "ar": "مع مَن تذهب؟" },
+      { "ko": "한 시간쯤 걸려요.", "rom": "han siganjjeum geollyeoyo.", "ar": "يستغرق نحو ساعة." }
+    ],
+    "questions": [
+      {
+        "q": { "ar": "إلى أين ستسافر سارة؟", "en": "Where is Sara traveling to?" },
+        "options": { "ar": ["بوسان", "جزيرة جيجو", "سيول"], "en": ["Busan", "Jeju Island", "Seoul"] },
+        "answer": 1
+      },
+      {
+        "q": { "ar": "مع مَن ستسافر سارة؟", "en": "Who is Sara traveling with?" },
+        "options": { "ar": ["مع عائلتها", "مع أصدقائها", "وحدها"], "en": ["With her family", "With her friends", "Alone"] },
+        "answer": 0
+      },
+      {
+        "q": { "ar": "بماذا نصحت جي يونغ سارة؟", "en": "What did Jiyeong advise Sara?" },
+        "options": { "ar": ["أن تسافر بالسفينة", "أن تذهب في الصيف", "أن تأخذ ملابس دافئة"], "en": ["To travel by ship", "To go in summer", "To take warm clothes"] },
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "everyday",
+    "level": 2,
+    "title": { "ar": "الحياة اليومية", "en": "Everyday Life" },
+    "scene": {
+      "ar": "يتحدث مين سو مع زميله أحمد عن يومه المزدحم، ثم يدعوه إلى مباراة كرة قدم.",
+      "en": "Minsu chats with his colleague Ahmad about his busy routine, then invites him to play soccer."
+    },
+    "people": {
+      "A": { "name": "아흐마드", "rom": "Ahmadeu", "g": "m" },
+      "B": { "name": "민수", "rom": "Minsu", "g": "m" }
+    },
+    "lines": [
+      { "who": "B", "ko": "아흐마드 씨, 요즘 어떻게 지내요?", "rom": "aheumadeu ssi, yojeum eotteoke jinaeyo?", "ar": "يا أحمد، كيف حالك هذه الأيام؟", "en": "Ahmad, how are you doing these days?" },
+      { "who": "A", "ko": "좀 바빠요. 낮에는 회사에 가고 저녁에는 한국어를 공부해요.", "rom": "jom bappayo. najeneun hoesae gago jeonyeogeneun hangugeoreul gongbuhaeyo.", "ar": "مشغول قليلًا. أذهب إلى الشركة نهارًا وأدرس الكورية مساءً.", "en": "A bit busy. I go to the office during the day and study Korean in the evening." },
+      { "who": "B", "ko": "정말 열심히 사네요. 아침에 몇 시에 일어나요?", "rom": "jeongmal yeolsimhi saneyo. achime myeot sie ireonayo?", "ar": "أنت مجتهد حقًا. في أي ساعة تستيقظ صباحًا؟", "en": "You really work hard. What time do you get up in the morning?" },
+      { "who": "A", "ko": "다섯 시에 일어나요. 새벽 기도를 하고 운동해요.", "rom": "daseot sie ireonayo. saebyeok gidoreul hago undonghaeyo.", "ar": "أستيقظ في الخامسة. أصلّي الفجر ثم أتمرّن.", "en": "I get up at five. I do the dawn prayer and then exercise." },
+      { "who": "B", "ko": "와, 일찍 일어나요! 저는 일곱 시에 일어나요. 그런데 이번 토요일에 시간 있어요?", "rom": "wa, iljjik ireonayo! jeoneun ilgop sie ireonayo. geureonde ibeon toyoire sigan isseoyo?", "ar": "واو، تستيقظ مبكرًا! أنا أستيقظ في السابعة. بالمناسبة، هل لديك وقت يوم السبت هذا؟", "en": "Wow, you get up early! I get up at seven. By the way, do you have time this Saturday?" },
+      { "who": "A", "ko": "토요일 오전에는 일이 있어요. 하지만 오후에는 괜찮아요.", "rom": "toyoil ojeoneneun iri isseoyo. hajiman ohueneun gwaenchanayo.", "ar": "عندي عمل صباح السبت، لكن بعد الظهر لا بأس.", "en": "I have something on Saturday morning, but the afternoon is fine." },
+      { "who": "B", "ko": "그럼 같이 축구할까요? 공원에서 친구들과 해요.", "rom": "geureom gachi chukguhalkkayo? gongwoneseo chingudeulgwa haeyo.", "ar": "إذن ما رأيك أن نلعب كرة القدم معًا؟ نلعب مع الأصدقاء في الحديقة.", "en": "Then shall we play soccer together? We play with friends in the park." },
+      { "who": "A", "ko": "좋아요! 몇 시에 만나요?", "rom": "joayo! myeot sie mannayo?", "ar": "حسنًا! في أي ساعة نلتقي؟", "en": "Sounds good! What time shall we meet?" },
+      { "who": "B", "ko": "오후 세 시에 공원 앞에서 만나요.", "rom": "ohu se sie gongwon apeseo mannayo.", "ar": "لنلتقِ في الثالثة عصرًا أمام الحديقة.", "en": "Let's meet at 3 p.m. in front of the park." },
+      { "who": "A", "ko": "네, 알겠어요. 토요일에 봐요!", "rom": "ne, algesseoyo. toyoire bwayo!", "ar": "حسنًا، اتفقنا. أراك يوم السبت!", "en": "Okay, got it. See you on Saturday!" }
+    ],
+    "keyPhrases": [
+      { "ko": "요즘 어떻게 지내요?", "rom": "yojeum eotteoke jinaeyo?", "ar": "كيف حالك هذه الأيام؟" },
+      { "ko": "시간 있어요?", "rom": "sigan isseoyo?", "ar": "هل لديك وقت؟" },
+      { "ko": "같이 ___(으)ㄹ까요?", "rom": "gachi ___(eu)lkkayo?", "ar": "ما رأيك أن ___ معًا؟" }
+    ],
+    "questions": [
+      {
+        "q": { "ar": "ماذا يفعل أحمد في المساء؟", "en": "What does Ahmad do in the evening?" },
+        "options": { "ar": ["يدرس الكورية", "يلعب كرة القدم", "يعمل في الشركة"], "en": ["He studies Korean", "He plays soccer", "He works at the office"] },
+        "answer": 0
+      },
+      {
+        "q": { "ar": "في أي ساعة يستيقظ أحمد؟", "en": "What time does Ahmad get up?" },
+        "options": { "ar": ["السابعة", "السادسة", "الخامسة"], "en": ["Seven", "Six", "Five"] },
+        "answer": 2
+      },
+      {
+        "q": { "ar": "متى وأين سيلتقيان؟", "en": "When and where will they meet?" },
+        "options": { "ar": ["صباحًا عند المحطة", "الثالثة عصرًا أمام الحديقة", "الخامسة مساءً في المقهى"], "en": ["In the morning at the station", "At 3 p.m. in front of the park", "At 5 p.m. at the café"] },
+        "answer": 1
+      }
+    ]
+  }
+]

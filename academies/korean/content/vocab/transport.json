@@ -1,0 +1,147 @@
+{
+  "id": "transport",
+  "title": {"ar": "المواصلات", "en": "Transportation"},
+  "icon": "🚌",
+  "words": [
+    {
+      "id": "beoseu",
+      "ko": "버스",
+      "rom": "beoseu",
+      "ar_say": "بوسُ",
+      "ar": "حافلة، باص",
+      "en": "bus",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "학교에 버스로 가요.", "rom": "hakgyoe beoseuro gayo.", "ar": "أذهب إلى المدرسة بالحافلة.", "en": "I go to school by bus."}
+    },
+    {
+      "id": "jihacheol",
+      "ko": "지하철",
+      "rom": "jihacheol",
+      "ar_say": "جيهاتشول",
+      "ar": "مترو الأنفاق",
+      "en": "subway",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "지하철로 회사에 가요.", "rom": "jihacheollo hoesae gayo.", "ar": "أذهب إلى العمل بالمترو.", "en": "I go to work by subway."}
+    },
+    {
+      "id": "taeksi",
+      "ko": "택시",
+      "rom": "taeksi",
+      "pron": "[택씨]",
+      "ar_say": "تَكْ شي",
+      "ar": "سيارة أجرة، تاكسي",
+      "en": "taxi",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "공항까지 택시로 가요.", "rom": "gonghangkkaji taeksiro gayo.", "ar": "أذهب إلى المطار بالتاكسي.", "en": "I go to the airport by taxi."}
+    },
+    {
+      "id": "gicha",
+      "ko": "기차",
+      "rom": "gicha",
+      "ar_say": "كيتشا",
+      "ar": "قطار",
+      "en": "train",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "기차가 빨라요.", "rom": "gichaga ppallayo.", "ar": "القطار سريع.", "en": "The train is fast."}
+    },
+    {
+      "id": "bihaenggi",
+      "ko": "비행기",
+      "rom": "bihaenggi",
+      "ar_say": "بيهَنغي",
+      "ar": "طائرة",
+      "en": "airplane",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "비행기로 한국에 가요.", "rom": "bihaenggiro hanguge gayo.", "ar": "أسافر إلى كوريا بالطائرة.", "en": "I go to Korea by plane."}
+    },
+    {
+      "id": "yeok",
+      "ko": "역",
+      "rom": "yeok",
+      "ar_say": "يوك",
+      "ar": "محطة (قطار أو مترو)",
+      "en": "station",
+      "pos": "noun",
+      "level": 1,
+      "note_ar": "محطة القطار أو المترو. أما موقف الحافلات فهو 정류장.",
+      "ex": {"ko": "역 앞에서 만나요.", "rom": "yeok apeseo mannayo.", "ar": "لنلتقِ أمام المحطة.", "en": "Let's meet in front of the station."}
+    },
+    {
+      "id": "jeongnyujang",
+      "ko": "정류장",
+      "rom": "jeongnyujang",
+      "pron": "[정뉴장]",
+      "ar_say": "جونغنيوجانغ",
+      "ar": "موقف (حافلات)",
+      "en": "(bus) stop",
+      "pos": "noun",
+      "level": 2,
+      "note_ar": "يقال غالبًا 버스 정류장 = موقف الحافلات.",
+      "ex": {"ko": "버스 정류장이 어디예요?", "rom": "beoseu jeongnyujangi eodiyeyo?", "ar": "أين موقف الحافلات؟", "en": "Where is the bus stop?"}
+    },
+    {
+      "id": "tada",
+      "ko": "타다",
+      "rom": "tada",
+      "ar_say": "تادا",
+      "ar": "يركب",
+      "en": "to ride, to get on",
+      "pos": "verb",
+      "level": 1,
+      "note_ar": "الصيغة المهذبة: 타요. تأتي مع 을/를: 버스를 타요 = أركب الحافلة.",
+      "ex": {"ko": "지하철을 타요.", "rom": "jihacheoreul tayo.", "ar": "أركب المترو.", "en": "I take the subway."}
+    },
+    {
+      "id": "naerida",
+      "ko": "내리다",
+      "rom": "naerida",
+      "ar_say": "نَيريدا",
+      "ar": "ينزل (من وسيلة نقل)",
+      "en": "to get off",
+      "pos": "verb",
+      "level": 1,
+      "note_ar": "الصيغة المهذبة: 내려요. تأتي مع 에서: 버스에서 내려요 = أنزل من الحافلة.",
+      "ex": {"ko": "다음 역에서 내려요.", "rom": "daeum yeogeseo naeryeoyo.", "ar": "أنزل في المحطة القادمة.", "en": "I get off at the next station."}
+    },
+    {
+      "id": "georeoseo",
+      "ko": "걸어서",
+      "rom": "georeoseo",
+      "ar_say": "غورُوسو",
+      "ar": "مشيًا على الأقدام",
+      "en": "on foot",
+      "pos": "adv",
+      "level": 1,
+      "note_ar": "من الفعل 걷다 (يمشي)، وصيغته المهذبة 걸어요.",
+      "ex": {"ko": "학교에 걸어서 가요.", "rom": "hakgyoe georeoseo gayo.", "ar": "أذهب إلى المدرسة مشيًا.", "en": "I walk to school."}
+    },
+    {
+      "id": "cha",
+      "ko": "차",
+      "rom": "cha",
+      "ar_say": "تشا",
+      "ar": "سيارة",
+      "en": "car",
+      "pos": "noun",
+      "level": 1,
+      "note_ar": "الكلمة نفسها تعني أيضًا «الشاي». ويقال للسيارة كذلك 자동차.",
+      "ex": {"ko": "차가 있어요?", "rom": "chaga isseoyo?", "ar": "هل عندك سيارة؟", "en": "Do you have a car?"}
+    },
+    {
+      "id": "gonghang",
+      "ko": "공항",
+      "rom": "gonghang",
+      "ar_say": "كونغهانغ",
+      "ar": "مطار",
+      "en": "airport",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "공항에 어떻게 가요?", "rom": "gonghange eotteoke gayo?", "ar": "كيف أذهب إلى المطار؟", "en": "How do I get to the airport?"}
+    }
+  ]
+}

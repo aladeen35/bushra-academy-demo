@@ -1,0 +1,169 @@
+{
+  "id": "places",
+  "title": {"ar": "الأماكن والاتجاهات", "en": "Places & directions"},
+  "icon": "📍",
+  "words": [
+    {
+      "id": "hakgyo",
+      "ko": "학교",
+      "rom": "hakgyo",
+      "pron": "[학꾜]",
+      "ar_say": "هاكْ كيو",
+      "ar": "مدرسة",
+      "en": "school",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "저는 매일 학교에 가요.", "rom": "jeoneun maeil hakgyoe gayo.", "ar": "أذهب إلى المدرسة كل يوم.", "en": "I go to school every day."}
+    },
+    {
+      "id": "byeongwon",
+      "ko": "병원",
+      "rom": "byeongwon",
+      "ar_say": "بيونغوُن",
+      "ar": "مستشفى",
+      "en": "hospital",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "병원이 어디에 있어요?", "rom": "byeongwoni eodie isseoyo?", "ar": "أين المستشفى؟", "en": "Where is the hospital?"}
+    },
+    {
+      "id": "eunhaeng",
+      "ko": "은행",
+      "rom": "eunhaeng",
+      "ar_say": "أُنهَنغ",
+      "ar": "بنك، مصرف",
+      "en": "bank",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "은행은 학교 옆에 있어요.", "rom": "eunhaengeun hakgyo yeope isseoyo.", "ar": "البنك بجانب المدرسة.", "en": "The bank is next to the school."}
+    },
+    {
+      "id": "sikdang",
+      "ko": "식당",
+      "rom": "sikdang",
+      "pron": "[식땅]",
+      "ar_say": "شيكْ تانغ",
+      "ar": "مطعم",
+      "en": "restaurant",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "식당에서 점심을 먹어요.", "rom": "sikdangeseo jeomsimeul meogeoyo.", "ar": "أتناول الغداء في المطعم.", "en": "I eat lunch at a restaurant."}
+    },
+    {
+      "id": "jip",
+      "ko": "집",
+      "rom": "jip",
+      "ar_say": "جيب",
+      "ar": "بيت، منزل",
+      "en": "house, home",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "지금 집에 가요.", "rom": "jigeum jibe gayo.", "ar": "أنا ذاهب إلى البيت الآن.", "en": "I'm going home now."}
+    },
+    {
+      "id": "hwajangsil",
+      "ko": "화장실",
+      "rom": "hwajangsil",
+      "ar_say": "هواجانغشيل",
+      "ar": "دورة المياه، الحمّام",
+      "en": "restroom, toilet",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "화장실이 어디예요?", "rom": "hwajangsiri eodiyeyo?", "ar": "أين دورة المياه؟", "en": "Where is the restroom?"}
+    },
+    {
+      "id": "eodi",
+      "ko": "어디",
+      "rom": "eodi",
+      "ar_say": "أودي",
+      "ar": "أين",
+      "en": "where",
+      "pos": "pron",
+      "level": 1,
+      "note_ar": "للسؤال عن المكان: …이/가 어디예요؟ أو …이/가 어디에 있어요؟ = أين …؟",
+      "ex": {"ko": "어디에 가요?", "rom": "eodie gayo?", "ar": "إلى أين تذهب؟", "en": "Where are you going?"}
+    },
+    {
+      "id": "yeogi",
+      "ko": "여기",
+      "rom": "yeogi",
+      "ar_say": "يوغي",
+      "ar": "هنا",
+      "en": "here",
+      "pos": "pron",
+      "level": 1,
+      "note_ar": "الثلاثي: 여기 (هنا، قرب المتكلم)، 거기 geogi (هناك، قرب المخاطَب أو مكان ذُكر)، 저기 jeogi (هناك بعيدًا عن الاثنين).",
+      "ex": {"ko": "여기가 우리 학교예요.", "rom": "yeogiga uri hakgyoyeyo.", "ar": "هذه (هنا) مدرستنا.", "en": "This is our school."}
+    },
+    {
+      "id": "ap",
+      "ko": "앞",
+      "rom": "ap",
+      "pron": "[압]",
+      "ar_say": "آب",
+      "ar": "أمام",
+      "en": "front, in front of",
+      "pos": "noun",
+      "level": 1,
+      "note_ar": "يأتي بعد الاسم: 학교 앞 = أمام المدرسة.",
+      "ex": {"ko": "학교 앞에서 만나요.", "rom": "hakgyo apeseo mannayo.", "ar": "لنلتقِ أمام المدرسة.", "en": "Let's meet in front of the school."}
+    },
+    {
+      "id": "dwi",
+      "ko": "뒤",
+      "rom": "dwi",
+      "ar_say": "دْوي",
+      "ar": "خلف، وراء",
+      "en": "back, behind",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "집 뒤에 공원이 있어요.", "rom": "jip dwie gongwoni isseoyo.", "ar": "توجد حديقة خلف البيت.", "en": "There is a park behind the house."}
+    },
+    {
+      "id": "yeop",
+      "ko": "옆",
+      "rom": "yeop",
+      "pron": "[엽]",
+      "ar_say": "يوب",
+      "ar": "بجانب",
+      "en": "side, next to",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "은행 옆에 식당이 있어요.", "rom": "eunhaeng yeope sikdangi isseoyo.", "ar": "يوجد مطعم بجانب البنك.", "en": "There is a restaurant next to the bank."}
+    },
+    {
+      "id": "oenjjok",
+      "ko": "왼쪽",
+      "rom": "oenjjok",
+      "ar_say": "وين تشوك",
+      "ar": "اليسار",
+      "en": "left (side)",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "화장실은 왼쪽에 있어요.", "rom": "hwajangsireun oenjjoge isseoyo.", "ar": "دورة المياه على اليسار.", "en": "The restroom is on the left."}
+    },
+    {
+      "id": "oreunjjok",
+      "ko": "오른쪽",
+      "rom": "oreunjjok",
+      "ar_say": "أورُن تشوك",
+      "ar": "اليمين",
+      "en": "right (side)",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "오른쪽으로 가세요.", "rom": "oreunjjogeuro gaseyo.", "ar": "اذهب إلى اليمين من فضلك.", "en": "Please go to the right."}
+    },
+    {
+      "id": "moseukeu",
+      "ko": "모스크",
+      "rom": "moseukeu",
+      "ar_say": "موسُكُ",
+      "ar": "مسجد",
+      "en": "mosque",
+      "pos": "noun",
+      "level": 2,
+      "note_ar": "ويقال أيضًا 이슬람 사원 (iseullam sawon). أشهر مسجد في كوريا: مسجد سيول المركزي في حي إيتايوون (이태원).",
+      "ex": {"ko": "금요일에 모스크에 가요.", "rom": "geumyoire moseukeue gayo.", "ar": "أذهب إلى المسجد يوم الجمعة.", "en": "I go to the mosque on Friday."}
+    }
+  ]
+}

@@ -1,0 +1,1527 @@
+{
+ "intro": {
+  "ar": "منهج متدرّج من الصفر يتبع تسلسل معهد الملك سيجونغ للمبتدئين: نتعلّم الهانغول حرفًا حرفًا ثم النطق الصحيح، ثم المفردات والقواعد والمحادثات، ونختم باختبارات المستوى.",
+  "en": "A graded path from zero following the King Sejong Institute beginner sequence: Hangul letter by letter, then correct pronunciation, vocabulary, grammar and conversations, ending with level tests."
+ },
+ "units": [
+  {
+   "code": "A",
+   "title": {
+    "ar": "الهانغول ١: الحروف الصائتة الأساسية",
+    "en": "Hangul 1: basic vowels"
+   },
+   "summary": {
+    "ar": "عشرة صوائت، درس لكل حرف",
+    "en": "Ten vowels, one lesson per letter"
+   },
+   "lessons": [
+    {
+     "id": "a-intro",
+     "type": "module",
+     "module": "hangul",
+     "tab": "intro",
+     "title": {
+      "ar": "ما هو الهانغول؟",
+      "en": "What is Hangul?"
+     },
+     "summary": {
+      "ar": "تاريخ الأبجدية الكورية وكيف تُبنى المقاطع",
+      "en": "History of the alphabet and how blocks are built"
+     }
+    },
+    {
+     "id": "a-a",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "a",
+     "title": {
+      "ar": "الحرف ㅏ (a)",
+      "en": "The letter ㅏ (a)"
+     },
+     "summary": {
+      "ar": "الاسم 아 · تقريبه «ـا (آ)»",
+      "en": "Name 아 (a)"
+     }
+    },
+    {
+     "id": "a-ya",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "ya",
+     "title": {
+      "ar": "الحرف ㅑ (ya)",
+      "en": "The letter ㅑ (ya)"
+     },
+     "summary": {
+      "ar": "الاسم 야 · تقريبه «يا»",
+      "en": "Name 야 (ya)"
+     }
+    },
+    {
+     "id": "a-eo",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "eo",
+     "title": {
+      "ar": "الحرف ㅓ (eo)",
+      "en": "The letter ㅓ (eo)"
+     },
+     "summary": {
+      "ar": "الاسم 어 · تقريبه «أو مفتوحة»",
+      "en": "Name 어 (eo)"
+     }
+    },
+    {
+     "id": "a-yeo",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "yeo",
+     "title": {
+      "ar": "الحرف ㅕ (yeo)",
+      "en": "The letter ㅕ (yeo)"
+     },
+     "summary": {
+      "ar": "الاسم 여 · تقريبه «يو مفتوحة»",
+      "en": "Name 여 (yeo)"
+     }
+    },
+    {
+     "id": "a-o",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "o",
+     "title": {
+      "ar": "الحرف ㅗ (o)",
+      "en": "The letter ㅗ (o)"
+     },
+     "summary": {
+      "ar": "الاسم 오 · تقريبه «أو (o)»",
+      "en": "Name 오 (o)"
+     }
+    },
+    {
+     "id": "a-yo",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "yo",
+     "title": {
+      "ar": "الحرف ㅛ (yo)",
+      "en": "The letter ㅛ (yo)"
+     },
+     "summary": {
+      "ar": "الاسم 요 · تقريبه «يو (yo)»",
+      "en": "Name 요 (yo)"
+     }
+    },
+    {
+     "id": "a-u",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "u",
+     "title": {
+      "ar": "الحرف ㅜ (u)",
+      "en": "The letter ㅜ (u)"
+     },
+     "summary": {
+      "ar": "الاسم 우 · تقريبه «أوو (u)»",
+      "en": "Name 우 (u)"
+     }
+    },
+    {
+     "id": "a-yu",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "yu",
+     "title": {
+      "ar": "الحرف ㅠ (yu)",
+      "en": "The letter ㅠ (yu)"
+     },
+     "summary": {
+      "ar": "الاسم 유 · تقريبه «يوو (yu)»",
+      "en": "Name 유 (yu)"
+     }
+    },
+    {
+     "id": "a-eu",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "eu",
+     "title": {
+      "ar": "الحرف ㅡ (eu)",
+      "en": "The letter ㅡ (eu)"
+     },
+     "summary": {
+      "ar": "الاسم 으 · تقريبه «إ مكتومة (لا مقابل)»",
+      "en": "Name 으 (eu)"
+     }
+    },
+    {
+     "id": "a-i",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "i",
+     "title": {
+      "ar": "الحرف ㅣ (i)",
+      "en": "The letter ㅣ (i)"
+     },
+     "summary": {
+      "ar": "الاسم 이 · تقريبه «إي»",
+      "en": "Name 이 (i)"
+     }
+    },
+    {
+     "id": "a-review",
+     "type": "module",
+     "module": "hangul",
+     "tab": "review",
+     "group": "basic-vowel",
+     "title": {
+      "ar": "مراجعة الصوائت",
+      "en": "Vowel review"
+     },
+     "summary": {
+      "ar": "ميّز الصوائت بالسمع والشكل",
+      "en": "Tell the vowels apart by ear and shape"
+     }
+    }
+   ]
+  },
+  {
+   "code": "B",
+   "title": {
+    "ar": "الهانغول ٢: الحروف الصامتة الأساسية",
+    "en": "Hangul 2: basic consonants"
+   },
+   "summary": {
+    "ar": "أربعة عشر حرفًا صامتًا",
+    "en": "Fourteen consonants"
+   },
+   "lessons": [
+    {
+     "id": "b-g",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "g",
+     "title": {
+      "ar": "الحرف ㄱ (g / k)",
+      "en": "The letter ㄱ (g / k)"
+     },
+     "summary": {
+      "ar": "الاسم 기역 · تقريبه «ك/گ»",
+      "en": "Name 기역 (giyeok)"
+     }
+    },
+    {
+     "id": "b-n",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "n",
+     "title": {
+      "ar": "الحرف ㄴ (n)",
+      "en": "The letter ㄴ (n)"
+     },
+     "summary": {
+      "ar": "الاسم 니은 · تقريبه «ن»",
+      "en": "Name 니은 (nieun)"
+     }
+    },
+    {
+     "id": "b-d",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "d",
+     "title": {
+      "ar": "الحرف ㄷ (d / t)",
+      "en": "The letter ㄷ (d / t)"
+     },
+     "summary": {
+      "ar": "الاسم 디귿 · تقريبه «د/ت»",
+      "en": "Name 디귿 (digeut)"
+     }
+    },
+    {
+     "id": "b-r",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "r",
+     "title": {
+      "ar": "الحرف ㄹ (r / l)",
+      "en": "The letter ㄹ (r / l)"
+     },
+     "summary": {
+      "ar": "الاسم 리을 · تقريبه «ر/ل»",
+      "en": "Name 리을 (rieul)"
+     }
+    },
+    {
+     "id": "b-m",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "m",
+     "title": {
+      "ar": "الحرف ㅁ (m)",
+      "en": "The letter ㅁ (m)"
+     },
+     "summary": {
+      "ar": "الاسم 미음 · تقريبه «م»",
+      "en": "Name 미음 (mieum)"
+     }
+    },
+    {
+     "id": "b-b",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "b",
+     "title": {
+      "ar": "الحرف ㅂ (b / p)",
+      "en": "The letter ㅂ (b / p)"
+     },
+     "summary": {
+      "ar": "الاسم 비읍 · تقريبه «ب/پ»",
+      "en": "Name 비읍 (bieup)"
+     }
+    },
+    {
+     "id": "b-s",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "s",
+     "title": {
+      "ar": "الحرف ㅅ (s / t)",
+      "en": "The letter ㅅ (s / t)"
+     },
+     "summary": {
+      "ar": "الاسم 시옷 · تقريبه «س/ش»",
+      "en": "Name 시옷 (siot)"
+     }
+    },
+    {
+     "id": "b-ng",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "ng",
+     "title": {
+      "ar": "الحرف ㅇ (— / ng)",
+      "en": "The letter ㅇ (— / ng)"
+     },
+     "summary": {
+      "ar": "الاسم 이응 · تقريبه «صامت / نغ»",
+      "en": "Name 이응 (ieung)"
+     }
+    },
+    {
+     "id": "b-j",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "j",
+     "title": {
+      "ar": "الحرف ㅈ (j / t)",
+      "en": "The letter ㅈ (j / t)"
+     },
+     "summary": {
+      "ar": "الاسم 지읒 · تقريبه «ج/تش»",
+      "en": "Name 지읒 (jieut)"
+     }
+    },
+    {
+     "id": "b-ch",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "ch",
+     "title": {
+      "ar": "الحرف ㅊ (ch / t)",
+      "en": "The letter ㅊ (ch / t)"
+     },
+     "summary": {
+      "ar": "الاسم 치읓 · تقريبه «تش (بنفَس)»",
+      "en": "Name 치읓 (chieut)"
+     }
+    },
+    {
+     "id": "b-k",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "k",
+     "title": {
+      "ar": "الحرف ㅋ (k)",
+      "en": "The letter ㅋ (k)"
+     },
+     "summary": {
+      "ar": "الاسم 키읔 · تقريبه «ك (بنفَس)»",
+      "en": "Name 키읔 (kieuk)"
+     }
+    },
+    {
+     "id": "b-t",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "t",
+     "title": {
+      "ar": "الحرف ㅌ (t)",
+      "en": "The letter ㅌ (t)"
+     },
+     "summary": {
+      "ar": "الاسم 티읕 · تقريبه «ت (بنفَس)»",
+      "en": "Name 티읕 (tieut)"
+     }
+    },
+    {
+     "id": "b-p",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "p",
+     "title": {
+      "ar": "الحرف ㅍ (p)",
+      "en": "The letter ㅍ (p)"
+     },
+     "summary": {
+      "ar": "الاسم 피읖 · تقريبه «پ (بنفَس)»",
+      "en": "Name 피읖 (pieup)"
+     }
+    },
+    {
+     "id": "b-h",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "h",
+     "title": {
+      "ar": "الحرف ㅎ (h)",
+      "en": "The letter ㅎ (h)"
+     },
+     "summary": {
+      "ar": "الاسم 히읗 · تقريبه «هـ»",
+      "en": "Name 히읗 (hieut)"
+     }
+    },
+    {
+     "id": "b-review",
+     "type": "module",
+     "module": "hangul",
+     "tab": "review",
+     "group": "basic-consonant",
+     "title": {
+      "ar": "مراجعة الصوامت",
+      "en": "Consonant review"
+     },
+     "summary": {
+      "ar": "العادي والمنفوخ: ㄱ/ㅋ، ㄷ/ㅌ، ㅂ/ㅍ، ㅈ/ㅊ",
+      "en": "Plain vs aspirated pairs"
+     }
+    }
+   ]
+  },
+  {
+   "code": "C",
+   "title": {
+    "ar": "الهانغول ٣: المشدّدة والصوائت المركّبة",
+    "en": "Hangul 3: tense consonants and compound vowels"
+   },
+   "summary": {
+    "ar": "خمسة صوامت مشدّدة وأحد عشر صائتًا مركّبًا",
+    "en": "Five tense consonants, eleven compound vowels"
+   },
+   "lessons": [
+    {
+     "id": "c-kk",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "kk",
+     "title": {
+      "ar": "الحرف ㄲ (kk / k)",
+      "en": "The letter ㄲ (kk / k)"
+     },
+     "summary": {
+      "ar": "الاسم 쌍기역 · تقريبه «كّ (مشددة بلا نفَس)»",
+      "en": "Name 쌍기역 (ssanggiyeok)"
+     }
+    },
+    {
+     "id": "c-tt",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "tt",
+     "title": {
+      "ar": "الحرف ㄸ (tt)",
+      "en": "The letter ㄸ (tt)"
+     },
+     "summary": {
+      "ar": "الاسم 쌍디귿 · تقريبه «تّ (مشددة بلا نفَس)»",
+      "en": "Name 쌍디귿 (ssangdigeut)"
+     }
+    },
+    {
+     "id": "c-pp",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "pp",
+     "title": {
+      "ar": "الحرف ㅃ (pp)",
+      "en": "The letter ㅃ (pp)"
+     },
+     "summary": {
+      "ar": "الاسم 쌍비읍 · تقريبه «پّ (مشددة بلا نفَس)»",
+      "en": "Name 쌍비읍 (ssangbieup)"
+     }
+    },
+    {
+     "id": "c-ss",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "ss",
+     "title": {
+      "ar": "الحرف ㅆ (ss / t)",
+      "en": "The letter ㅆ (ss / t)"
+     },
+     "summary": {
+      "ar": "الاسم 쌍시옷 · تقريبه «سّ (مشددة)»",
+      "en": "Name 쌍시옷 (ssangsiot)"
+     }
+    },
+    {
+     "id": "c-jj",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "jj",
+     "title": {
+      "ar": "الحرف ㅉ (jj)",
+      "en": "The letter ㅉ (jj)"
+     },
+     "summary": {
+      "ar": "الاسم 쌍지읒 · تقريبه «تشّ (مشددة بلا نفَس)»",
+      "en": "Name 쌍지읒 (ssangjieut)"
+     }
+    },
+    {
+     "id": "c-review-tense",
+     "type": "module",
+     "module": "hangul",
+     "tab": "review",
+     "group": "tense-consonant",
+     "title": {
+      "ar": "مراجعة المشدّدة",
+      "en": "Tense consonant review"
+     },
+     "summary": {
+      "ar": "ㄱ/ㅋ/ㄲ والثلاثيات الأخرى",
+      "en": "ㄱ/ㅋ/ㄲ and the other triplets"
+     }
+    },
+    {
+     "id": "c-ae",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "ae",
+     "title": {
+      "ar": "الحرف ㅐ (ae)",
+      "en": "The letter ㅐ (ae)"
+     },
+     "summary": {
+      "ar": "الاسم 애 · تقريبه «إيه مفتوحة»",
+      "en": "Name 애 (ae)"
+     }
+    },
+    {
+     "id": "c-yae",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "yae",
+     "title": {
+      "ar": "الحرف ㅒ (yae)",
+      "en": "The letter ㅒ (yae)"
+     },
+     "summary": {
+      "ar": "الاسم 얘 · تقريبه «ييه»",
+      "en": "Name 얘 (yae)"
+     }
+    },
+    {
+     "id": "c-e",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "e",
+     "title": {
+      "ar": "الحرف ㅔ (e)",
+      "en": "The letter ㅔ (e)"
+     },
+     "summary": {
+      "ar": "الاسم 에 · تقريبه «إيه»",
+      "en": "Name 에 (e)"
+     }
+    },
+    {
+     "id": "c-ye",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "ye",
+     "title": {
+      "ar": "الحرف ㅖ (ye)",
+      "en": "The letter ㅖ (ye)"
+     },
+     "summary": {
+      "ar": "الاسم 예 · تقريبه «ييه»",
+      "en": "Name 예 (ye)"
+     }
+    },
+    {
+     "id": "c-wa",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "wa",
+     "title": {
+      "ar": "الحرف ㅘ (wa)",
+      "en": "The letter ㅘ (wa)"
+     },
+     "summary": {
+      "ar": "الاسم 와 · تقريبه «وا»",
+      "en": "Name 와 (wa)"
+     }
+    },
+    {
+     "id": "c-wae",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "wae",
+     "title": {
+      "ar": "الحرف ㅙ (wae)",
+      "en": "The letter ㅙ (wae)"
+     },
+     "summary": {
+      "ar": "الاسم 왜 · تقريبه «ويه»",
+      "en": "Name 왜 (wae)"
+     }
+    },
+    {
+     "id": "c-oe",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "oe",
+     "title": {
+      "ar": "الحرف ㅚ (oe)",
+      "en": "The letter ㅚ (oe)"
+     },
+     "summary": {
+      "ar": "الاسم 외 · تقريبه «ويه»",
+      "en": "Name 외 (oe)"
+     }
+    },
+    {
+     "id": "c-wo",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "wo",
+     "title": {
+      "ar": "الحرف ㅝ (wo)",
+      "en": "The letter ㅝ (wo)"
+     },
+     "summary": {
+      "ar": "الاسم 워 · تقريبه «وُو مفتوحة»",
+      "en": "Name 워 (wo)"
+     }
+    },
+    {
+     "id": "c-we",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "we",
+     "title": {
+      "ar": "الحرف ㅞ (we)",
+      "en": "The letter ㅞ (we)"
+     },
+     "summary": {
+      "ar": "الاسم 웨 · تقريبه «ويه»",
+      "en": "Name 웨 (we)"
+     }
+    },
+    {
+     "id": "c-wi",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "wi",
+     "title": {
+      "ar": "الحرف ㅟ (wi)",
+      "en": "The letter ㅟ (wi)"
+     },
+     "summary": {
+      "ar": "الاسم 위 · تقريبه «وي»",
+      "en": "Name 위 (wi)"
+     }
+    },
+    {
+     "id": "c-ui",
+     "type": "module",
+     "module": "hangul",
+     "tab": "letter",
+     "letter": "ui",
+     "title": {
+      "ar": "الحرف ㅢ (ui)",
+      "en": "The letter ㅢ (ui)"
+     },
+     "summary": {
+      "ar": "الاسم 의 · تقريبه «أُئي»",
+      "en": "Name 의 (ui)"
+     }
+    },
+    {
+     "id": "c-review-compound",
+     "type": "module",
+     "module": "hangul",
+     "tab": "review",
+     "group": "compound-vowel",
+     "title": {
+      "ar": "مراجعة الصوائت المركّبة",
+      "en": "Compound vowel review"
+     },
+     "summary": {
+      "ar": "ㅐ/ㅔ و ㅘ/ㅝ وغيرها",
+      "en": "ㅐ/ㅔ, ㅘ/ㅝ and more"
+     }
+    }
+   ]
+  },
+  {
+   "code": "D",
+   "title": {
+    "ar": "المقاطع والباتشيم",
+    "en": "Syllable blocks and batchim"
+   },
+   "summary": {
+    "ar": "بناء المقاطع، اتجاه الكتابة، الحرف الأخير",
+    "en": "Building blocks, writing direction, final consonants"
+   },
+   "lessons": [
+    {
+     "id": "d-blocks",
+     "type": "module",
+     "module": "hangul",
+     "tab": "builder",
+     "title": {
+      "ar": "بناء المقاطع واتجاه الكتابة",
+      "en": "Syllable blocks and writing direction"
+     },
+     "summary": {
+      "ar": "ابنِ أي مقطع واسمعه",
+      "en": "Build any syllable and hear it"
+     }
+    },
+    {
+     "id": "d-batchim",
+     "type": "module",
+     "module": "hangul",
+     "tab": "batchim",
+     "title": {
+      "ar": "الباتشيم: الأصوات السبعة",
+      "en": "Batchim: the seven final sounds"
+     },
+     "summary": {
+      "ar": "كيف تُنطق الحروف في آخر المقطع",
+      "en": "How letters sound at the end of a syllable"
+     }
+    },
+    {
+     "id": "d-doubles",
+     "type": "module",
+     "module": "hangul",
+     "tab": "doubles",
+     "title": {
+      "ar": "الأحرف الأخيرة المزدوجة",
+      "en": "Double final consonants"
+     },
+     "summary": {
+      "ar": "أي الحرفين يُنطق؟",
+      "en": "Which of the two is pronounced?"
+     }
+    },
+    {
+     "id": "d-test",
+     "type": "test",
+     "test": "hangul",
+     "title": {
+      "ar": "اختبار الهانغول",
+      "en": "Hangul test"
+     },
+     "summary": {
+      "ar": "الحروف الأربعون وقراءة الكلمات",
+      "en": "All 40 letters and reading words"
+     }
+    }
+   ]
+  },
+  {
+   "code": "E",
+   "title": {
+    "ar": "النطق الكوري",
+    "en": "Korean pronunciation"
+   },
+   "summary": {
+    "ar": "الأصوات المتقاربة والتغيّرات الصوتية وأخطاء الناطقين بالعربية",
+    "en": "Sound distinctions, sound changes and mistakes Arabic speakers make"
+   },
+   "lessons": [
+    {
+     "id": "e-plain-aspirated-tense",
+     "type": "module",
+     "module": "pron",
+     "rule": "plain-aspirated-tense",
+     "tab": "rule",
+     "title": {
+      "ar": "اللين والمنفوخ والمشدد",
+      "en": "Plain, aspirated and tense consonants"
+     },
+     "summary": {
+      "ar": "خمسة أصوات كورية لكل منها ثلاث صور تغيّر المعنى: ㄱ/ㅋ/ㄲ، ㄷ/ㅌ/ㄸ، ㅂ/ㅍ/ㅃ، ㅈ/ㅊ/ㅉ، ㅅ/ㅆ.",
+      "en": "Korean has sets of consonants that differ only in breath and tension, and the difference changes meaning: ㄱ/ㅋ/ㄲ, ㄷ/ㅌ/ㄸ, ㅂ/ㅍ/ㅃ, ㅈ/ㅊ/ㅉ, ㅅ/ㅆ."
+     }
+    },
+    {
+     "id": "e-aspiration",
+     "type": "module",
+     "module": "pron",
+     "rule": "aspiration",
+     "tab": "rule",
+     "title": {
+      "ar": "التنفيس (격음화)",
+      "en": "Aspiration (격음화)"
+     },
+     "summary": {
+      "ar": "إذا التقت ㅎ مع ㄱ أو ㄷ أو ㅂ أو ㅈ اندمجتا في حرف منفوخ: ㅋ ㅌ ㅍ ㅊ.",
+      "en": "When ㅎ meets ㄱ, ㄷ, ㅂ or ㅈ, they merge into the aspirated ㅋ, ㅌ, ㅍ or ㅊ."
+     }
+    },
+    {
+     "id": "e-batchim-7",
+     "type": "module",
+     "module": "pron",
+     "rule": "batchim-7",
+     "tab": "rule",
+     "title": {
+      "ar": "أصوات الباتشيم السبعة",
+      "en": "The seven final sounds"
+     },
+     "summary": {
+      "ar": "كل الصوامت في آخر المقطع تُنطق بواحد من سبعة أصوات فقط: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ.",
+      "en": "Every consonant at the end of a syllable is pronounced as one of only seven sounds: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ."
+     }
+    },
+    {
+     "id": "e-linking",
+     "type": "module",
+     "module": "pron",
+     "rule": "linking",
+     "tab": "rule",
+     "title": {
+      "ar": "الوصل (연음)",
+      "en": "Linking (연음)"
+     },
+     "summary": {
+      "ar": "إذا تلا الباتشيمَ مقطعٌ يبدأ بـ ㅇ الصامت، انتقل الباتشيم إلى ذلك المقطع ونُطق معه.",
+      "en": "When a batchim is followed by a syllable starting with silent ㅇ, the batchim moves over and is pronounced with that syllable."
+     }
+    },
+    {
+     "id": "e-nasalization",
+     "type": "module",
+     "module": "pron",
+     "rule": "nasalization",
+     "tab": "rule",
+     "title": {
+      "ar": "التأنيف (비음화)",
+      "en": "Nasalization (비음화)"
+     },
+     "summary": {
+      "ar": "الباتشيم [ㄱ ㄷ ㅂ] قبل ㄴ أو ㅁ يتحوّل إلى صوت أنفي [ㅇ ㄴ ㅁ].",
+      "en": "A batchim sounding [ㄱ ㄷ ㅂ] before ㄴ or ㅁ turns into the nasal [ㅇ ㄴ ㅁ]."
+     }
+    },
+    {
+     "id": "e-liquidization",
+     "type": "module",
+     "module": "pron",
+     "rule": "liquidization",
+     "tab": "rule",
+     "title": {
+      "ar": "الإلحاق باللام (유음화)",
+      "en": "Liquidization (유음화)"
+     },
+     "summary": {
+      "ar": "إذا التقت ㄴ وㄹ بأي ترتيب، تُنطق النون لامًا: [ㄹㄹ].",
+      "en": "When ㄴ and ㄹ meet in either order, the ㄴ is pronounced as ㄹ: [ㄹㄹ]."
+     }
+    },
+    {
+     "id": "e-palatalization",
+     "type": "module",
+     "module": "pron",
+     "rule": "palatalization",
+     "tab": "rule",
+     "title": {
+      "ar": "التغوير (구개음화)",
+      "en": "Palatalization (구개음화)"
+     },
+     "summary": {
+      "ar": "الباتشيم ㄷ أو ㅌ قبل 이 يُنطق [ㅈ] أو [ㅊ]: 같이 [가치].",
+      "en": "A batchim ㄷ or ㅌ before 이 is pronounced [ㅈ] or [ㅊ]: 같이 [가치]."
+     }
+    },
+    {
+     "id": "e-h-weakening",
+     "type": "module",
+     "module": "pron",
+     "rule": "h-weakening",
+     "tab": "rule",
+     "title": {
+      "ar": "سقوط الهاء (ㅎ 탈락)",
+      "en": "ㅎ dropping (ㅎ 탈락)"
+     },
+     "summary": {
+      "ar": "الباتشيم ㅎ (وحده أو في ㄶ ㅀ) يسقط قبل الصائت: 좋아요 [조아요].",
+      "en": "A batchim ㅎ (alone or in ㄶ ㅀ) drops before a vowel: 좋아요 [조아요]."
+     }
+    },
+    {
+     "id": "e-tensification",
+     "type": "module",
+     "module": "pron",
+     "rule": "tensification",
+     "tab": "rule",
+     "title": {
+      "ar": "التشديد (경음화)",
+      "en": "Tensification (경음화)"
+     },
+     "summary": {
+      "ar": "بعد الباتشيم [ㄱ ㄷ ㅂ] يتحول ㄱ ㄷ ㅂ ㅅ ㅈ إلى مشدد: 학교 [학꾜].",
+      "en": "After a batchim sounding [ㄱ ㄷ ㅂ], the consonants ㄱ ㄷ ㅂ ㅅ ㅈ become tense: 학교 [학꾜]."
+     }
+    },
+    {
+     "id": "e-double-finals",
+     "type": "module",
+     "module": "pron",
+     "rule": "double-finals",
+     "tab": "rule",
+     "title": {
+      "ar": "الباتشيم المزدوج",
+      "en": "Double final consonants"
+     },
+     "summary": {
+      "ar": "من الحرفين في الباتشيم المزدوج يُنطق واحد فقط قبل صامت أو في آخر الكلمة، وينتقل الثاني قبل صائت.",
+      "en": "Of the two letters in a double batchim, only one is pronounced before a consonant or at the end; before a vowel the second one links."
+     }
+    },
+    {
+     "id": "e-arabic-speaker-mistakes",
+     "type": "module",
+     "module": "pron",
+     "rule": "arabic-speaker-mistakes",
+     "tab": "rule",
+     "title": {
+      "ar": "أخطاء شائعة عند المتحدثين بالعربية",
+      "en": "Common mistakes of Arabic speakers"
+     },
+     "summary": {
+      "ar": "ستة أصوات تحتاج إلى انتباه خاص: ㅓ/ㅗ، ㅡ، ㅂ/ㅍ، ㅈ/ㅊ/ㅉ، الباتشيم المكتوم، وㄹ.",
+      "en": "Six areas need extra care: ㅓ vs ㅗ, ㅡ, ㅂ/ㅍ, ㅈ/ㅊ/ㅉ, unreleased finals, and ㄹ."
+     }
+    }
+   ]
+  },
+  {
+   "code": "F",
+   "title": {
+    "ar": "المفردات الأساسية",
+    "en": "Essential vocabulary"
+   },
+   "summary": {
+    "ar": "١٢ فئة من الحياة اليومية",
+    "en": "12 everyday categories"
+   },
+   "lessons": [
+    {
+     "id": "f-greetings",
+     "type": "vocab",
+     "cat": "greetings",
+     "title": {
+      "ar": "التحيات",
+      "en": "Greetings"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-numbers",
+     "type": "vocab",
+     "cat": "numbers",
+     "title": {
+      "ar": "الأرقام",
+      "en": "Numbers"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-family",
+     "type": "vocab",
+     "cat": "family",
+     "title": {
+      "ar": "العائلة",
+      "en": "Family"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-food",
+     "type": "vocab",
+     "cat": "food",
+     "title": {
+      "ar": "الطعام والشراب",
+      "en": "Food & Drink"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-shopping",
+     "type": "vocab",
+     "cat": "shopping",
+     "title": {
+      "ar": "التسوّق",
+      "en": "Shopping"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-colors",
+     "type": "vocab",
+     "cat": "colors",
+     "title": {
+      "ar": "الألوان",
+      "en": "Colors"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-review-1",
+     "type": "review",
+     "cats": [
+      "greetings",
+      "numbers",
+      "family",
+      "food",
+      "shopping",
+      "colors"
+     ],
+     "title": {
+      "ar": "مراجعة: الكلمات الأولى",
+      "en": "Review: first words"
+     },
+     "summary": {
+      "ar": "التحيات حتى الألوان",
+      "en": "Greetings to colors"
+     }
+    },
+    {
+     "id": "f-time",
+     "type": "vocab",
+     "cat": "time",
+     "title": {
+      "ar": "الوقت",
+      "en": "Time"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-places",
+     "type": "vocab",
+     "cat": "places",
+     "title": {
+      "ar": "الأماكن والاتجاهات",
+      "en": "Places & directions"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-transport",
+     "type": "vocab",
+     "cat": "transport",
+     "title": {
+      "ar": "المواصلات",
+      "en": "Transportation"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-activities",
+     "type": "vocab",
+     "cat": "activities",
+     "title": {
+      "ar": "الأنشطة اليومية",
+      "en": "Activities"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-feelings",
+     "type": "vocab",
+     "cat": "feelings",
+     "title": {
+      "ar": "المشاعر",
+      "en": "Feelings"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-expressions",
+     "type": "vocab",
+     "cat": "expressions",
+     "title": {
+      "ar": "تعابير يومية",
+      "en": "Everyday expressions"
+     },
+     "summary": {
+      "ar": "كلمات بالنطق والتقريب العربي والأمثلة",
+      "en": "Words with audio, Arabic approximation and examples"
+     }
+    },
+    {
+     "id": "f-review-2",
+     "type": "review",
+     "cats": [
+      "time",
+      "places",
+      "transport",
+      "activities",
+      "feelings",
+      "expressions"
+     ],
+     "title": {
+      "ar": "مراجعة: يومي ومدينتي",
+      "en": "Review: my day and my city"
+     },
+     "summary": {
+      "ar": "الوقت حتى التعابير اليومية",
+      "en": "Time to everyday expressions"
+     }
+    }
+   ]
+  },
+  {
+   "code": "G",
+   "title": {
+    "ar": "القواعد الكورية",
+    "en": "Korean grammar"
+   },
+   "summary": {
+    "ar": "أدوات الجملة والأفعال والاحترام، بالعربية",
+    "en": "Particles, verbs and politeness, explained in Arabic"
+   },
+   "lessons": [
+    {
+     "id": "g-sov",
+     "type": "grammar",
+     "grammar": "sov",
+     "title": {
+      "ar": "ترتيب الجملة: الفاعل + المفعول به + الفعل",
+      "en": "Sentence Order: Subject + Object + Verb"
+     },
+     "summary": {
+      "ar": "في اللغة الكورية يأتي الفعل دائمًا في آخر الجملة.",
+      "en": "In Korean, the verb always comes at the end of the sentence."
+     }
+    },
+    {
+     "id": "g-pronouns",
+     "type": "grammar",
+     "grammar": "pronouns",
+     "title": {
+      "ar": "الضمائر الشخصية",
+      "en": "Personal Pronouns"
+     },
+     "summary": {
+      "ar": "تستخدم الكورية 저 المتواضعة في الكلام المهذب، وتتجنب «أنت» بذكر الاسم + 씨 أو اللقب.",
+      "en": "Korean uses the humble 저 in polite speech and avoids \"you\" by using a name + 씨 or a title."
+     }
+    },
+    {
+     "id": "g-eun-neun",
+     "type": "grammar",
+     "grammar": "eun-neun",
+     "title": {
+      "ar": "أداة الموضوع 은/는",
+      "en": "The Topic Particle 은/는"
+     },
+     "summary": {
+      "ar": "الأداة 은/는 تحدد موضوع الحديث، بمعنى «أمّا ... فـ».",
+      "en": "The particle 은/는 marks the topic of the sentence: \"as for ...\"."
+     }
+    },
+    {
+     "id": "g-i-ga",
+     "type": "grammar",
+     "grammar": "i-ga",
+     "title": {
+      "ar": "أداة الفاعل 이/가",
+      "en": "The Subject Particle 이/가"
+     },
+     "summary": {
+      "ar": "الأداة 이/가 تحدد الفاعل وتقدّم معلومة جديدة، بخلاف 은/는 التي تقدّم الموضوع.",
+      "en": "The particle 이/가 marks the subject and new information, unlike 은/는 which marks the topic."
+     }
+    },
+    {
+     "id": "g-eul-reul",
+     "type": "grammar",
+     "grammar": "eul-reul",
+     "title": {
+      "ar": "أداة المفعول به 을/를",
+      "en": "The Object Particle 을/를"
+     },
+     "summary": {
+      "ar": "الأداة 을/를 تحدد المفعول به، أي الشيء الذي يقع عليه الفعل.",
+      "en": "The particle 을/를 marks the object, the thing the action is done to."
+     }
+    },
+    {
+     "id": "g-ieyo-yeyo",
+     "type": "grammar",
+     "grammar": "ieyo-yeyo",
+     "title": {
+      "ar": "«يكون»: 이에요/예요 والنفي 아니에요",
+      "en": "\"To Be\": 이에요/예요 and 아니에요"
+     },
+     "summary": {
+      "ar": "نضع 이에요/예요 بعد الاسم بمعنى «هو / يكون»، وننفي بـ 이/가 아니에요.",
+      "en": "Add 이에요/예요 after a noun to say \"is / am / are\", and negate with 이/가 아니에요."
+     }
+    },
+    {
+     "id": "g-imnida",
+     "type": "grammar",
+     "grammar": "imnida",
+     "title": {
+      "ar": "الصيغة الرسمية: 입니다 / 입니까",
+      "en": "Formal \"To Be\": 입니다 / 입니까"
+     },
+     "summary": {
+      "ar": "입니다 هي الصيغة الرسمية لـ 이에요/예요، و 입니까 للسؤال الرسمي.",
+      "en": "입니다 is the formal version of 이에요/예요, and 입니까 is the formal question."
+     }
+    },
+    {
+     "id": "g-isseoyo-eopseoyo",
+     "type": "grammar",
+     "grammar": "isseoyo-eopseoyo",
+     "title": {
+      "ar": "يوجد / لا يوجد: 있어요 / 없어요",
+      "en": "There Is / There Isn't: 있어요 / 없어요"
+     },
+     "summary": {
+      "ar": "있어요 تعني «يوجد / عندي» و 없어요 عكسها، ومع 에 نحدد المكان.",
+      "en": "있어요 means \"there is / I have\" and 없어요 is its opposite; with 에 we state the location."
+     }
+    },
+    {
+     "id": "g-verbs-adjectives",
+     "type": "grammar",
+     "grammar": "verbs-adjectives",
+     "title": {
+      "ar": "الأفعال والصفات وتصريف 해요",
+      "en": "Verbs, Adjectives and the 해요 Ending"
+     },
+     "summary": {
+      "ar": "نحذف 다 من صيغة المعجم ونضيف 아요 أو 어요 أو 해요 حسب حرف العلة الأخير.",
+      "en": "Drop 다 from the dictionary form and add 아요, 어요 or 해요 depending on the last vowel."
+     }
+    },
+    {
+     "id": "g-tenses",
+     "type": "grammar",
+     "grammar": "tenses",
+     "title": {
+      "ar": "الأزمنة: الماضي والحاضر والمستقبل",
+      "en": "Tenses: Past, Present and Future"
+     },
+     "summary": {
+      "ar": "نصنع الماضي بـ 았/었어요 والمستقبل بـ -(으)ㄹ 거예요.",
+      "en": "Form the past with 았/었어요 and the future with -(으)ㄹ 거예요."
+     }
+    },
+    {
+     "id": "g-negation",
+     "type": "grammar",
+     "grammar": "negation",
+     "title": {
+      "ar": "النفي: 안 و -지 않아요 و 못",
+      "en": "Negation: 안, -지 않아요 and 못"
+     },
+     "summary": {
+      "ar": "ننفي بـ 안 أو -지 않아요 بمعنى «لا»، وبـ 못 بمعنى «لا أستطيع».",
+      "en": "Negate with 안 or -지 않아요 for \"don't\", and with 못 for \"can't\"."
+     }
+    },
+    {
+     "id": "g-politeness",
+     "type": "grammar",
+     "grammar": "politeness",
+     "title": {
+      "ar": "مستويات الأدب في الكلام",
+      "en": "Speech Levels and Politeness"
+     },
+     "summary": {
+      "ar": "تتغير نهاية الجملة حسب المخاطَب: رسمي 합니다، ومهذب 해요، وغير رسمي 반말.",
+      "en": "Sentence endings change with the listener: formal 합니다, polite 해요 and casual 반말."
+     }
+    },
+    {
+     "id": "g-questions",
+     "type": "grammar",
+     "grammar": "questions",
+     "title": {
+      "ar": "صياغة الأسئلة",
+      "en": "Asking Questions"
+     },
+     "summary": {
+      "ar": "سؤال نعم/لا برفع نبرة الصوت، وأداة الاستفهام تحلّ محل الكلمة المسؤول عنها.",
+      "en": "Yes/no questions use rising intonation; question words replace the word being asked about."
+     }
+    },
+    {
+     "id": "g-sentence-building",
+     "type": "grammar",
+     "grammar": "sentence-building",
+     "title": {
+      "ar": "ربط الجمل وبناء جمل أطول",
+      "en": "Connecting and Building Longer Sentences"
+     },
+     "summary": {
+      "ar": "نربط الجمل بـ 그리고 و 하지만 و 그래서، ونصل فعلين في جملة واحدة بـ -고.",
+      "en": "Link sentences with 그리고, 하지만 and 그래서, and join two clauses in one sentence with -고."
+     }
+    }
+   ]
+  },
+  {
+   "code": "H",
+   "title": {
+    "ar": "المحادثات",
+    "en": "Conversations"
+   },
+   "summary": {
+    "ar": "مواقف حقيقية من التعارف إلى السفر",
+    "en": "Real situations from introductions to travel"
+   },
+   "lessons": [
+    {
+     "id": "h-introductions",
+     "type": "dialogue",
+     "dialogue": "introductions",
+     "title": {
+      "ar": "التعارف",
+      "en": "Introductions"
+     },
+     "summary": {
+      "ar": "في أول يوم في معهد اللغة الكورية، يتعرف مين سو على زميلته فاطمة.",
+      "en": "On the first day at the Korean language institute, Minsu meets his classmate Fatima."
+     }
+    },
+    {
+     "id": "h-greetings",
+     "type": "dialogue",
+     "dialogue": "greetings",
+     "title": {
+      "ar": "التحية والسؤال عن الحال",
+      "en": "Greetings and Small Talk"
+     },
+     "summary": {
+      "ar": "صباح يوم الاثنين، يلتقي علي بالأستاذ كيم أمام قاعة الدرس.",
+      "en": "On Monday morning, Ali meets Teacher Kim in front of the classroom."
+     }
+    },
+    {
+     "id": "h-family",
+     "type": "dialogue",
+     "dialogue": "family",
+     "title": {
+      "ar": "العائلة",
+      "en": "Family"
+     },
+     "summary": {
+      "ar": "في المقهى، يُري أحمدُ زميلتَه جي يونغ صورة عائلته.",
+      "en": "At a café, Ahmad shows his classmate Jiyeong a photo of his family."
+     }
+    },
+    {
+     "id": "h-shopping",
+     "type": "dialogue",
+     "dialogue": "shopping",
+     "title": {
+      "ar": "التسوق",
+      "en": "Shopping"
+     },
+     "summary": {
+      "ar": "سارة تشتري وشاحًا من متجر ملابس يعمل فيه مين سو.",
+      "en": "Sara buys a scarf at a clothing shop where Minsu works."
+     }
+    },
+    {
+     "id": "h-restaurant",
+     "type": "dialogue",
+     "dialogue": "restaurant",
+     "title": {
+      "ar": "في المطعم",
+      "en": "At the Restaurant"
+     },
+     "summary": {
+      "ar": "علي وصديقه في مطعم كوري، ويسأل علي النادلة جي يونغ عن الطعام الحلال.",
+      "en": "Ali and his friend are at a Korean restaurant, and Ali asks the server Jiyeong about halal food."
+     }
+    },
+    {
+     "id": "h-directions",
+     "type": "dialogue",
+     "dialogue": "directions",
+     "title": {
+      "ar": "السؤال عن الطريق",
+      "en": "Asking for Directions"
+     },
+     "summary": {
+      "ar": "فاطمة في الشارع وتسأل مين سو عن طريق محطة المترو.",
+      "en": "Fatima is on the street and asks Minsu the way to the subway station."
+     }
+    },
+    {
+     "id": "h-travel",
+     "type": "dialogue",
+     "dialogue": "travel",
+     "title": {
+      "ar": "خطط السفر",
+      "en": "Travel Plans"
+     },
+     "summary": {
+      "ar": "قبل العطلة الشتوية، تتحدث سارة مع صديقتها جي يونغ عن رحلتها إلى جزيرة جيجو.",
+      "en": "Before the winter break, Sara talks with her friend Jiyeong about her trip to Jeju Island."
+     }
+    },
+    {
+     "id": "h-everyday",
+     "type": "dialogue",
+     "dialogue": "everyday",
+     "title": {
+      "ar": "الحياة اليومية",
+      "en": "Everyday Life"
+     },
+     "summary": {
+      "ar": "يتحدث مين سو مع زميله أحمد عن يومه المزدحم، ثم يدعوه إلى مباراة كرة قدم.",
+      "en": "Minsu chats with his colleague Ahmad about his busy routine, then invites him to play soccer."
+     }
+    }
+   ]
+  },
+  {
+   "code": "I",
+   "title": {
+    "ar": "المستوى والشهادات",
+    "en": "Levels and certificates"
+   },
+   "summary": {
+    "ar": "اختبارات المستوى المبتدئ الأول والثاني",
+    "en": "Beginner 1 and 2 level tests"
+   },
+   "lessons": [
+    {
+     "id": "i-b1",
+     "type": "test",
+     "test": "beginner1",
+     "title": {
+      "ar": "اختبار المبتدئ الأول",
+      "en": "Beginner 1 test"
+     },
+     "summary": {
+      "ar": "مفردات وأدوات ومحادثات المستوى الأول",
+      "en": "Level-1 vocabulary, particles and conversations"
+     }
+    },
+    {
+     "id": "i-b2",
+     "type": "test",
+     "test": "beginner2",
+     "title": {
+      "ar": "اختبار المبتدئ الثاني",
+      "en": "Beginner 2 test"
+     },
+     "summary": {
+      "ar": "الأزمنة والنفي والاحترام والأسئلة",
+      "en": "Tenses, negation, politeness and questions"
+     }
+    }
+   ]
+  }
+ ]
+}

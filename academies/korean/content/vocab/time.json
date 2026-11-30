@@ -1,0 +1,170 @@
+{
+  "id": "time",
+  "title": {"ar": "الوقت", "en": "Time"},
+  "icon": "⏰",
+  "words": [
+    {
+      "id": "oneul",
+      "ko": "오늘",
+      "rom": "oneul",
+      "ar_say": "أونُل",
+      "ar": "اليوم",
+      "en": "today",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "오늘은 월요일이에요.", "rom": "oneureun woryoirieyo.", "ar": "اليوم هو الاثنين.", "en": "Today is Monday."}
+    },
+    {
+      "id": "naeil",
+      "ko": "내일",
+      "rom": "naeil",
+      "ar_say": "نَئيل",
+      "ar": "غدًا",
+      "en": "tomorrow",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "내일 만나요.", "rom": "naeil mannayo.", "ar": "نلتقي غدًا.", "en": "See you tomorrow."}
+    },
+    {
+      "id": "eoje",
+      "ko": "어제",
+      "rom": "eoje",
+      "ar_say": "أوجيه",
+      "ar": "أمس",
+      "en": "yesterday",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "어제 학교에 갔어요.", "rom": "eoje hakgyoe gasseoyo.", "ar": "ذهبتُ إلى المدرسة أمس.", "en": "I went to school yesterday."}
+    },
+    {
+      "id": "jigeum",
+      "ko": "지금",
+      "rom": "jigeum",
+      "ar_say": "جيغُم",
+      "ar": "الآن",
+      "en": "now",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "지금 몇 시예요?", "rom": "jigeum myeot siyeyo?", "ar": "كم الساعة الآن؟", "en": "What time is it now?"}
+    },
+    {
+      "id": "si",
+      "ko": "시",
+      "rom": "si",
+      "ar_say": "شي",
+      "ar": "الساعة (لتحديد الوقت)",
+      "en": "o'clock (hour)",
+      "pos": "counter",
+      "level": 1,
+      "note_ar": "يُستعمل مع الأعداد الكورية الأصلية: 한 시 (الواحدة)، 두 시 (الثانية)، 세 시 (الثالثة)، 네 시 (الرابعة)… 열두 시 (الثانية عشرة).",
+      "ex": {"ko": "지금 세 시예요.", "rom": "jigeum se siyeyo.", "ar": "الساعة الآن الثالثة.", "en": "It is three o'clock now."}
+    },
+    {
+      "id": "bun",
+      "ko": "분",
+      "rom": "bun",
+      "ar_say": "بُن",
+      "ar": "دقيقة",
+      "en": "minute",
+      "pos": "counter",
+      "level": 1,
+      "note_ar": "يُستعمل مع الأعداد الصينية-الكورية: 오 분 (5 دقائق)، 십 분 (10)، 삼십 분 (30). ويقال للنصف أيضًا 반: 세 시 반 = الثالثة والنصف.",
+      "ex": {"ko": "세 시 삼십 분이에요.", "rom": "se si samsip bunieyo.", "ar": "إنها الثالثة والنصف.", "en": "It is three thirty."}
+    },
+    {
+      "id": "achim",
+      "ko": "아침",
+      "rom": "achim",
+      "ar_say": "أتشيم",
+      "ar": "الصباح؛ الفطور",
+      "en": "morning; breakfast",
+      "pos": "noun",
+      "level": 1,
+      "note_ar": "تعني الصباح، وتعني أيضًا وجبة الفطور: 아침을 먹어요 = أتناول الفطور.",
+      "ex": {"ko": "아침에 일찍 일어나요.", "rom": "achime iljjik ireonayo.", "ar": "أستيقظ مبكرًا في الصباح.", "en": "I get up early in the morning."}
+    },
+    {
+      "id": "jeomsim",
+      "ko": "점심",
+      "rom": "jeomsim",
+      "ar_say": "جومشيم",
+      "ar": "الظهر؛ الغداء",
+      "en": "noon; lunch",
+      "pos": "noun",
+      "level": 1,
+      "note_ar": "تعني وقت الظهيرة، وتعني أيضًا وجبة الغداء.",
+      "ex": {"ko": "열두 시에 점심을 먹어요.", "rom": "yeoldu sie jeomsimeul meogeoyo.", "ar": "أتناول الغداء في الساعة الثانية عشرة.", "en": "I have lunch at twelve o'clock."}
+    },
+    {
+      "id": "jeonyeok",
+      "ko": "저녁",
+      "rom": "jeonyeok",
+      "ar_say": "جونيوك",
+      "ar": "المساء؛ العشاء",
+      "en": "evening; dinner",
+      "pos": "noun",
+      "level": 1,
+      "note_ar": "تعني المساء، وتعني أيضًا وجبة العشاء.",
+      "ex": {"ko": "저녁에 집에 가요.", "rom": "jeonyeoge jibe gayo.", "ar": "أذهب إلى البيت في المساء.", "en": "I go home in the evening."}
+    },
+    {
+      "id": "jumal",
+      "ko": "주말",
+      "rom": "jumal",
+      "ar_say": "جومال",
+      "ar": "عطلة نهاية الأسبوع",
+      "en": "weekend",
+      "pos": "noun",
+      "level": 1,
+      "note_ar": "في كوريا عطلة نهاية الأسبوع هي السبت والأحد.",
+      "ex": {"ko": "주말에 뭐 해요?", "rom": "jumare mwo haeyo?", "ar": "ماذا تفعل في عطلة نهاية الأسبوع؟", "en": "What do you do on the weekend?"}
+    },
+    {
+      "id": "yoil",
+      "ko": "요일",
+      "rom": "yoil",
+      "ar_say": "يوإيل",
+      "ar": "يوم الأسبوع",
+      "en": "day of the week",
+      "pos": "noun",
+      "level": 1,
+      "note_ar": "أيام الأسبوع: 월요일 (الاثنين)، 화요일 (الثلاثاء)، 수요일 (الأربعاء)، 목요일 (الخميس)، 금요일 (الجمعة)، 토요일 (السبت)، 일요일 (الأحد). السؤال: 무슨 요일이에요؟ = أي يوم هو؟",
+      "ex": {"ko": "오늘이 무슨 요일이에요?", "rom": "oneuri museun yoirieyo?", "ar": "ما هو اليوم؟ (أي يوم من الأسبوع)", "en": "What day is it today?"}
+    },
+    {
+      "id": "woryoil",
+      "ko": "월요일",
+      "rom": "woryoil",
+      "pron": "[워료일]",
+      "ar_say": "وُوريوإيل",
+      "ar": "الاثنين",
+      "en": "Monday",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "월요일에 학교에 가요.", "rom": "woryoire hakgyoe gayo.", "ar": "أذهب إلى المدرسة يوم الاثنين.", "en": "I go to school on Monday."}
+    },
+    {
+      "id": "geumyoil",
+      "ko": "금요일",
+      "rom": "geumyoil",
+      "pron": "[그묘일]",
+      "ar_say": "غُميوإيل",
+      "ar": "الجمعة",
+      "en": "Friday",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "금요일에 친구를 만나요.", "rom": "geumyoire chingureul mannayo.", "ar": "ألتقي بصديقي يوم الجمعة.", "en": "I meet my friend on Friday."}
+    },
+    {
+      "id": "eonje",
+      "ko": "언제",
+      "rom": "eonje",
+      "ar_say": "أونجيه",
+      "ar": "متى",
+      "en": "when",
+      "pos": "adv",
+      "level": 1,
+      "ex": {"ko": "언제 한국에 와요?", "rom": "eonje hanguge wayo?", "ar": "متى تأتي إلى كوريا؟", "en": "When are you coming to Korea?"}
+    }
+  ]
+}

@@ -31,6 +31,17 @@ for (const a of readdirSync(root).filter((d) => existsSync(path.join(root, d, "a
       if (py.markAll(w.pyn).join("") !== w.py.replace(/[\s'’-]/g, "").toLowerCase()) err(a, `${w.id}: tone marks "${w.py}" ≠ ${py.markAll(w.pyn).join(" ")}`);
     }
   }
+  if (a === "korean") {
+    const h = await import(pathToFileURL(path.join(root, a, "hangul.js")));
+    const hj = load(a, "hangul.json");
+    for (const x of hj?.letters || []) if (!h.strokes(x.jamo).length) err(a, `no stroke paths for ${x.jamo}`);
+    if ((hj?.letters || []).length !== 40) err(a, `hangul.json has ${(hj?.letters || []).length} letters, expected 40`);
+    for (const c of cats) for (const w of c.words) {
+      if (![...w.ko].some(h.isHangul)) err(a, `${w.id}: ko has no Hangul`);
+      if (!/^[a-z0-9 ,.?!'-]+$/.test(w.rom || "")) err(a, `${w.id}: romanization "${w.rom}" is not plain lowercase RR`);
+    }
+    for (const r of load(a, "pronunciation.json") || []) for (const d of r.drill || []) if (!(d.answer >= 0 && d.answer < d.options.length)) err(a, `pron ${r.id}: drill answer index`);
+  }
   for (const g of grammar) for (const [i, x] of (g.exercises || []).entries()) {
     if (x.type === "order" && sorted(x.tokens.join("")) !== sorted(x.answer)) err(a, `grammar ${g.id} #${i}: tokens ≠ answer`);
     if (x.type === "mcq" && !(x.answer >= 0 && x.answer < x.options.length)) err(a, `grammar ${g.id} #${i}: answer index`);
@@ -41,6 +52,7 @@ for (const a of readdirSync(root).filter((d) => existsSync(path.join(root, d, "a
     if (l.type === "vocab" && !catIds.has(l.cat)) err(a, `lesson ${l.id}: unknown category ${l.cat}`);
     if (l.type === "grammar" && !grammar.some((g) => g.id === l.grammar)) err(a, `lesson ${l.id}: unknown grammar ${l.grammar}`);
     if (l.type === "dialogue" && !dialogues.some((d) => d.id === l.dialogue)) err(a, `lesson ${l.id}: unknown dialogue ${l.dialogue}`);
+    if (l.type === "review" && l.cats && l.cats.some((c) => !catIds.has(c))) err(a, `lesson ${l.id}: unknown review category`);
   }
   console.log(`${a}: ${ids.size} words, ${grammar.length} grammar lessons, ${dialogues.length} dialogues, ${(course?.units || []).reduce((n, u) => n + u.lessons.length, 0)} curriculum lessons`);
 }

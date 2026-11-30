@@ -16,6 +16,7 @@ export function wordRows(words) {
         <button class="icon-btn" data-slow="${esc(termOf(w))}" aria-label="${t("slow")}">${ICON.slow}</button>
       </div></div>
     <div class="vmeaning">${esc(meaning(w))}</div>
+    ${A.wordNote ? A.wordNote(w) : ""}
     ${w.ex ? `<div class="vex">${sentence(w.ex, { speak: true })}</div>` : ""}
     <div class="row" style="justify-content:space-between;margin-top:8px">
       <span>${levelChip(w.hsk || w.level)}</span>
@@ -43,6 +44,7 @@ export function openWordSheet(w) {
   if (!w) return;
   const sheet = openSheet(`<div style="text-align:center">${term(w, { size: "xxl", reading: true })}</div>
     <p style="text-align:center;font-size:1.2rem;margin:6px 0">${esc(meaning(w))}</p>
+    ${A.wordNote ? `<div style="text-align:center">${A.wordNote(w)}</div>` : ""}
     <div class="row" style="justify-content:center"><button class="btn" data-say="${esc(termOf(w))}">${ICON.speaker} ${t("normal")}</button>
       <button class="btn ghost" data-slow="${esc(termOf(w))}">${ICON.slow} ${t("slow")}</button>
       <a class="btn ghost" href="${studioLink(termOf(w))}">${ICON.studio} ${t("nav_studio")}</a></div>

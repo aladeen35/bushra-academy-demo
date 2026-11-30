@@ -7,8 +7,11 @@ const path = require("path");
 const base = process.argv[2] || "http://localhost:8765";
 const OUT = path.join(__dirname, "shots");
 fs.mkdirSync(OUT, { recursive: true });
-const ROUTES = ["/", "/path", "/lesson/a-tones", "/m/pinyin/initials", "/m/hanzi/chars", "/vocab", "/vocab/cat/food", "/grammar/measure-words",
-  "/dialogues/restaurant", "/studio/你好", "/tutor", "/tests", "/profile", "/search/茶", "/lesson/b-greetings", "/lesson/c-svo", "/lesson/d-hello"];
+const COMMON = ["/", "/path", "/vocab", "/grammar", "/dialogues", "/tutor", "/tests", "/profile"];
+const SPECIFIC = {
+  chinese: ["/lesson/a-tones", "/m/pinyin/initials", "/m/hanzi/chars", "/vocab/cat/food", "/grammar/measure-words", "/dialogues/restaurant", "/studio/你好", "/search/茶", "/lesson/c-svo", "/lesson/d-hello"],
+  korean: ["/lesson/a-a", "/m/hangul/vowels", "/m/hangul/letter/g", "/m/hangul/builder", "/m/hangul/batchim", "/m/pron", "/m/pron/linking", "/vocab/cat/food", "/studio/안녕하세요", "/search/물", "/lesson/g-sov", "/lesson/h-introductions"],
+};
 const ACADEMIES = fs.readdirSync(path.join(__dirname, "..")).filter((d) => fs.existsSync(path.join(__dirname, "..", d, "academy.js")));
 
 (async () => {
@@ -21,7 +24,7 @@ const ACADEMIES = fs.readdirSync(path.join(__dirname, "..")).filter((d) => fs.ex
       const p = await ctx.newPage();
       const errs = [];
       p.on("pageerror", (e) => errs.push(e.message));
-      for (const r of ROUTES) {
+      for (const r of [...COMMON, ...(SPECIFIC[a] || [])]) {
         await p.goto(`${base}/${a}/#${r}`);
         await p.waitForSelector("main > :not(.spinner)", { timeout: 10000 }).catch(() => errs.push(`${r}: still loading`));
         await p.waitForTimeout(400);
@@ -30,7 +33,9 @@ const ACADEMIES = fs.readdirSync(path.join(__dirname, "..")).filter((d) => fs.ex
         if (lang === "ar") await p.screenshot({ path: path.join(OUT, `${a}${r.replace(/[^\w]+/g, "_")}.png`) });
       }
       // One full practice round.
-      await p.goto(`${base}/${a}/#/lesson/b-greetings`);
+      const course = JSON.parse(fs.readFileSync(path.join(__dirname, "..", a, "content", "course.json"), "utf8"));
+      const vocabLesson = course.units.flatMap((u) => u.lessons).find((l) => l.type === "vocab").id;
+      await p.goto(`${base}/${a}/#/lesson/${vocabLesson}`);
       await p.click("#go-practice");
       for (let i = 0; i < 30 && !(await p.locator(".big-score").count()); i++) {
         if (await p.locator(".choice:not([disabled])").count()) await p.locator(".choice").first().click();

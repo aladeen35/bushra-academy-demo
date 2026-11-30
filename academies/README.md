@@ -6,7 +6,7 @@ design system of **Albushra Literature** (`../literature`, which stays separate 
 | Academy | Folder | Domain | Status |
 |---|---|---|---|
 | Chinese (Mandarin) | `chinese/` | `chinese.albushra.app` | built (phase 2) |
-| Korean | `korean/` | `korean.albushra.app` | next: Hangul + pronunciation first |
+| Korean | `korean/` | `korean.albushra.app` | built (phase 3): Hangul letter by letter, pronunciation, vocabulary, grammar, conversations |
 | Japanese | `japanese/` | `japanese.albushra.app` | after Korean: kana, then N5 kanji |
 
 Each academy is its **own app**: own subdomain, PWA, home and dashboard, curriculum, content files,
@@ -31,8 +31,8 @@ kit/                      shared foundation (single source of truth — edit her
 <academy>/
   index.html, manifest.webmanifest, sw.js, privacy.html, assets/
   academy.js              everything language-specific: fonts, fields, speech locale, levels, tutor persona, studio hooks
-  modules/*.js            language-only screens (Chinese: pinyin.js, hanzi.js)
-  content/                course.json, grammar.json, dialogues.json, vocab/<category>.json (+ pinyin.json, hanzi.json)
+  modules/*.js            language-only screens (Chinese: pinyin.js, hanzi.js · Korean: hangul.js, pronunciation.js)
+  content/                course.json, grammar.json, dialogues.json, vocab/<category>.json (+ pinyin.json, hanzi.json | hangul.json, pronunciation.json)
   kit/                    synced copy of ../kit (each subdomain serves its own files)
 tools/sync-kit.mjs        copy kit into every academy (CI runs --check)
 tools/check-content.mjs   content validation (CI)

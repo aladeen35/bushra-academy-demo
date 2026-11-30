@@ -1,0 +1,172 @@
+{
+  "id": "shopping",
+  "title": {"ar": "التسوّق", "en": "Shopping"},
+  "icon": "🛍️",
+  "words": [
+    {
+      "id": "eolmayeyo",
+      "ko": "얼마예요",
+      "rom": "eolmayeyo",
+      "ar_say": "أولمايِيو",
+      "ar": "بكم؟ / كم السعر؟",
+      "en": "how much is it?",
+      "pos": "phrase",
+      "level": 1,
+      "note_ar": "얼마 = كم (للسعر والكمية) + 예요 (يكون). تُقال عادةً مع الإشارة: 이거 얼마예요؟ (بكم هذا؟).",
+      "ex": {"ko": "이거 얼마예요?", "rom": "igeo eolmayeyo?", "ar": "بكم هذا؟", "en": "How much is this?"}
+    },
+    {
+      "id": "won",
+      "ko": "원",
+      "rom": "won",
+      "ar_say": "وون",
+      "ar": "وون (عملة كوريا)",
+      "en": "won (Korean currency)",
+      "pos": "counter",
+      "level": 1,
+      "note_ar": "العملة الكورية، وتُقرأ الأسعار قبلها بالأرقام الصينية-الكورية: 오천 원 (٥٠٠٠ وون)، 만 원 (١٠٬٠٠٠ وون).",
+      "ex": {"ko": "오천 원이에요.", "rom": "ocheon wonieyo.", "ar": "السعر خمسة آلاف وون.", "en": "It's 5,000 won."}
+    },
+    {
+      "id": "don",
+      "ko": "돈",
+      "rom": "don",
+      "ar_say": "تون",
+      "ar": "مال / نقود",
+      "en": "money",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "돈이 없어요.", "rom": "doni eopseoyo.", "ar": "ليس معي مال.", "en": "I don't have money."}
+    },
+    {
+      "id": "juseyo",
+      "ko": "주세요",
+      "rom": "juseyo",
+      "ar_say": "جوسيو",
+      "ar": "أعطني من فضلك",
+      "en": "please give me",
+      "pos": "expression",
+      "level": 1,
+      "note_ar": "من الفعل 주다 (يعطي) بصيغة الطلب المهذّبة. أهم كلمة في التسوّق والمطاعم: ضع اسم الشيء قبلها: 물 주세요 (ماء من فضلك).",
+      "ex": {"ko": "이거 주세요.", "rom": "igeo juseyo.", "ar": "أعطني هذا من فضلك.", "en": "This one, please."}
+    },
+    {
+      "id": "sada",
+      "ko": "사다",
+      "rom": "sada",
+      "ar_say": "سادا",
+      "ar": "يشتري",
+      "en": "to buy",
+      "pos": "verb",
+      "level": 1,
+      "note_ar": "صيغة 해요체: 사요.",
+      "ex": {"ko": "시장에서 과일을 사요.", "rom": "sijangeseo gwaireul sayo.", "ar": "أشتري الفاكهة من السوق.", "en": "I buy fruit at the market."}
+    },
+    {
+      "id": "palda",
+      "ko": "팔다",
+      "rom": "palda",
+      "ar_say": "بالدا",
+      "ar": "يبيع",
+      "en": "to sell",
+      "pos": "verb",
+      "level": 1,
+      "note_ar": "صيغة 해요체: 팔아요 [파라요].",
+      "ex": {"ko": "이 가게에서 옷을 팔아요.", "rom": "i gageeseo oseul parayo.", "ar": "هذا المحل يبيع الملابس.", "en": "This store sells clothes."}
+    },
+    {
+      "id": "bissada",
+      "ko": "비싸다",
+      "rom": "bissada",
+      "ar_say": "بيسّادا",
+      "ar": "غالٍ",
+      "en": "to be expensive",
+      "pos": "adj",
+      "level": 1,
+      "note_ar": "صيغة 해요체: 비싸요 = «إنه غالٍ».",
+      "ex": {"ko": "너무 비싸요.", "rom": "neomu bissayo.", "ar": "إنه غالٍ جدًّا.", "en": "It's too expensive."}
+    },
+    {
+      "id": "ssada",
+      "ko": "싸다",
+      "rom": "ssada",
+      "ar_say": "سّادا",
+      "ar": "رخيص",
+      "en": "to be cheap",
+      "pos": "adj",
+      "level": 1,
+      "note_ar": "صيغة 해요체: 싸요 = «إنه رخيص». انطقها بحرف ㅆ مشدّدًا حتى لا تختلط بالفعل 사다 (يشتري).",
+      "ex": {"ko": "이 가방은 싸요.", "rom": "i gabangeun ssayo.", "ar": "هذه الحقيبة رخيصة.", "en": "This bag is cheap."}
+    },
+    {
+      "id": "kkakkajuseyo",
+      "ko": "깎아 주세요",
+      "rom": "kkakka juseyo",
+      "pron": "[까까 주세요]",
+      "ar_say": "كّاكّا جوسيو",
+      "ar": "خفّض السعر من فضلك",
+      "en": "please give me a discount",
+      "pos": "phrase",
+      "level": 2,
+      "note_ar": "من الفعل 깎다 (يقصّ / يخفّض). تُستعمل للمساومة في الأسواق الشعبية، وليس في المتاجر الكبيرة ذات الأسعار الثابتة.",
+      "ex": {"ko": "조금 깎아 주세요.", "rom": "jogeum kkakka juseyo.", "ar": "خفّض السعر قليلًا من فضلك.", "en": "Please lower the price a little."}
+    },
+    {
+      "id": "gage",
+      "ko": "가게",
+      "rom": "gage",
+      "ar_say": "كاغيه",
+      "ar": "دكّان / محلّ",
+      "en": "shop / store",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "가게가 어디에 있어요?", "rom": "gagega eodie isseoyo?", "ar": "أين المحل؟", "en": "Where is the store?"}
+    },
+    {
+      "id": "sijang",
+      "ko": "시장",
+      "rom": "sijang",
+      "ar_say": "شيجانغ",
+      "ar": "سوق",
+      "en": "market",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "시장에 가요.", "rom": "sijange gayo.", "ar": "أذهب إلى السوق.", "en": "I'm going to the market."}
+    },
+    {
+      "id": "ot",
+      "ko": "옷",
+      "rom": "ot",
+      "pron": "[옫]",
+      "ar_say": "أوت",
+      "ar": "ملابس",
+      "en": "clothes",
+      "pos": "noun",
+      "level": 1,
+      "note_ar": "يُنطق آخرها ت حين تكون وحدها، فإذا تلتها أداة تبدأ بحرف علّة ظهر صوت ㅅ: 옷을 [오슬].",
+      "ex": {"ko": "옷을 사요.", "rom": "oseul sayo.", "ar": "أشتري ملابس.", "en": "I buy clothes."}
+    },
+    {
+      "id": "sinbal",
+      "ko": "신발",
+      "rom": "sinbal",
+      "ar_say": "شينبال",
+      "ar": "حذاء",
+      "en": "shoes",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "신발이 예뻐요.", "rom": "sinbari yeppeoyo.", "ar": "الحذاء جميل.", "en": "The shoes are pretty."}
+    },
+    {
+      "id": "gabang",
+      "ko": "가방",
+      "rom": "gabang",
+      "ar_say": "كابانغ",
+      "ar": "حقيبة",
+      "en": "bag",
+      "pos": "noun",
+      "level": 1,
+      "ex": {"ko": "가방이 커요.", "rom": "gabangi keoyo.", "ar": "الحقيبة كبيرة.", "en": "The bag is big."}
+    }
+  ]
+}

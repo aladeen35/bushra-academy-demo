@@ -1,0 +1,1100 @@
+[
+  {
+    "id": "sov",
+    "level": 1,
+    "title": { "ar": "ترتيب الجملة: الفاعل + المفعول به + الفعل", "en": "Sentence Order: Subject + Object + Verb" },
+    "pattern": "Subject + Object + Verb",
+    "summary": {
+      "ar": "في اللغة الكورية يأتي الفعل دائمًا في آخر الجملة.",
+      "en": "In Korean, the verb always comes at the end of the sentence."
+    },
+    "explain": {
+      "ar": [
+        "في العربية نقول عادةً «يشربُ أحمدُ الماءَ» (فعل + فاعل + مفعول به) أو «أحمدُ يشربُ الماءَ». أما الكورية فترتيبها الأساسي: الفاعل ثم المفعول به ثم الفعل، كأننا نقول: «أحمدُ الماءَ يشربُ».",
+        "القاعدة الذهبية: الفعل أو الصفة يأتي في نهاية الجملة دائمًا. وتُلحق بالأسماء التي قبله أدوات صغيرة تبيّن وظيفتها: 은/는 للموضوع، و 이/가 للفاعل، و 을/를 للمفعول به.",
+        "بفضل هذه الأدوات يمكن أحيانًا تقديم بعض الكلمات وتأخيرها، كما تسمح علامات الإعراب بذلك في العربية، لكن على المبتدئ أن يلتزم بالترتيب الأساسي: فاعل + مفعول به + فعل."
+      ],
+      "en": [
+        "In Arabic we usually say \"drinks Ahmad the water\" (Verb + Subject + Object) or \"Ahmad drinks the water\". Korean's basic order is Subject, then Object, then Verb: literally \"Ahmad the water drinks\".",
+        "The golden rule: the verb or adjective always comes at the end of the sentence. The nouns before it carry small particles that show their role: 은/는 for the topic, 이/가 for the subject and 을/를 for the object.",
+        "Thanks to these particles some words can be moved around, much like Arabic case endings allow, but beginners should stick to the basic order: Subject + Object + Verb."
+      ]
+    },
+    "examples": [
+      { "ko": "저는 물을 마셔요.", "rom": "jeoneun mureul masyeoyo.", "ar": "أنا أشرب الماء.", "en": "I drink water." },
+      { "ko": "민수 씨는 빵을 먹어요.", "rom": "minsu ssineun ppangeul meogeoyo.", "ar": "مين سو يأكل الخبز.", "en": "Minsu eats bread." },
+      { "ko": "지영 씨는 책을 읽어요.", "rom": "jiyeong ssineun chaegeul ilgeoyo.", "ar": "جي يونغ تقرأ كتابًا.", "en": "Jiyeong reads a book." },
+      { "ko": "저는 한국어를 공부해요.", "rom": "jeoneun hangugeoreul gongbuhaeyo.", "ar": "أنا أدرس اللغة الكورية.", "en": "I study Korean." },
+      { "ko": "파티마 씨는 커피를 좋아해요.", "rom": "patima ssineun keopireul joahaeyo.", "ar": "فاطمة تحب القهوة.", "en": "Fatima likes coffee." },
+      { "ko": "아흐마드 씨는 축구를 해요.", "rom": "aheumadeu ssineun chukgureul haeyo.", "ar": "أحمد يلعب كرة القدم.", "en": "Ahmad plays soccer." }
+    ],
+    "mistakes": [
+      {
+        "wrong": "저는 마셔요 물을.",
+        "right": "저는 물을 마셔요.",
+        "why": {
+          "ar": "الفعل 마셔요 يجب أن يأتي في آخر الجملة، والمفعول به 물을 قبله.",
+          "en": "The verb 마셔요 must come last, with the object 물을 before it."
+        }
+      },
+      {
+        "wrong": "먹어요 저는 빵을.",
+        "right": "저는 빵을 먹어요.",
+        "why": {
+          "ar": "لا تبدأ الجملة الكورية بالفعل كما في العربية؛ الفعل مكانه النهاية.",
+          "en": "A Korean sentence does not start with the verb as Arabic often does; the verb goes at the end."
+        }
+      }
+    ],
+    "exercises": [
+      { "type": "order", "ar": "أنا آكل الخبز.", "en": "I eat bread.", "tokens": ["빵을", "먹어요", "저는"], "answer": "저는 빵을 먹어요" },
+      {
+        "type": "mcq", "q": "저는 커피를 ___.", "rom": "jeoneun keopireul ___.",
+        "options": ["마셔요", "물", "저는"], "answer": 0,
+        "why": { "ar": "الجملة تحتاج إلى فعل في آخرها، و 마셔요 تعني «أشرب».", "en": "The sentence needs a verb at the end; 마셔요 means \"drink\"." }
+      },
+      {
+        "type": "translate", "ar": "أنا أدرس اللغة الكورية.", "en": "I study Korean.",
+        "answer": "저는 한국어를 공부해요",
+        "accept": ["저는 한국어를 공부해요", "한국어를 공부해요", "저는 한국어 공부해요", "한국어 공부해요", "저는 한국어를 배워요", "한국어를 배워요"]
+      },
+      { "type": "order", "ar": "مين سو يقرأ كتابًا.", "en": "Minsu reads a book.", "tokens": ["읽어요", "씨는", "책을", "민수"], "answer": "민수 씨는 책을 읽어요" },
+      {
+        "type": "mcq", "q": "___ 빵을 먹어요.", "rom": "___ ppangeul meogeoyo.",
+        "options": ["먹어요", "알리 씨는", "빵을"], "answer": 1,
+        "why": { "ar": "أول الجملة مكان الفاعل أو الموضوع: 알리 씨는.", "en": "The start of the sentence is the place for the subject/topic: 알리 씨는." }
+      },
+      {
+        "type": "translate", "ar": "فاطمة تشرب الحليب.", "en": "Fatima drinks milk.",
+        "answer": "파티마 씨는 우유를 마셔요",
+        "accept": ["파티마 씨는 우유를 마셔요", "파티마 씨가 우유를 마셔요", "파티마 씨는 우유 마셔요", "파티마 씨가 우유 마셔요"]
+      }
+    ]
+  },
+  {
+    "id": "pronouns",
+    "level": 1,
+    "title": { "ar": "الضمائر الشخصية", "en": "Personal Pronouns" },
+    "pattern": "저/나 · 저희/우리 · Name + 씨",
+    "summary": {
+      "ar": "تستخدم الكورية 저 المتواضعة في الكلام المهذب، وتتجنب «أنت» بذكر الاسم + 씨 أو اللقب.",
+      "en": "Korean uses the humble 저 in polite speech and avoids \"you\" by using a name + 씨 or a title."
+    },
+    "explain": {
+      "ar": [
+        "«أنا» في الكورية لها صيغتان: 저 (مهذبة متواضعة) مع الغرباء والأكبر سنًا، و 나 (عادية) مع الأصدقاء والأصغر سنًا. ومع الأداة 는 تصبح 저는 / 나는، ومع الأداة 가 تتغير إلى 제가 / 내가. و«ـي» للملكية: 제 (مهذبة) و 내 (عادية)، مثل 제 이름 = اسمي.",
+        "«نحن» لها صيغتان أيضًا: 저희 (متواضعة) و 우리 (عادية). ويستعمل الكوريون 우리 كثيرًا بمعنى «ـنا» أو «ـي» مع الأسرة والوطن: 우리 엄마 (أمي)، 우리 나라 (بلدنا).",
+        "أما «أنتَ / أنتِ» فيتجنب الكوريون الضمير 당신 في الحديث اليومي لأنه قد يبدو جافًا أو غير مهذب. بدلًا منه يذكرون الاسم + 씨 (مثل 민수 씨)، أو اللقب (مثل 선생님 «يا أستاذ»)، أو يحذفون الضمير إذا كان مفهومًا من السياق.",
+        "وبدل «هو / هي» يقولون غالبًا 이 사람 (هذا الشخص) أو 그 사람 (ذلك الشخص) أو يذكرون الاسم. وتذكّر: لا تُضاف 씨 إلى اسمك أنت أبدًا."
+      ],
+      "en": [
+        "\"I\" has two forms: 저 (polite, humble) with strangers and elders, and 나 (plain) with friends and younger people. With the particle 는 they become 저는 / 나는, but with 가 they change to 제가 / 내가. \"My\" is 제 (polite) or 내 (plain), as in 제 이름 = my name.",
+        "\"We\" also has two forms: 저희 (humble) and 우리 (plain). Koreans often use 우리 to mean \"our\" or even \"my\" with family and country: 우리 엄마 (my mom), 우리 나라 (our country).",
+        "For \"you\", Koreans avoid the pronoun 당신 in everyday speech because it can sound cold or rude. Instead they use the name + 씨 (e.g. 민수 씨), a title (e.g. 선생님 \"teacher\"), or simply drop the pronoun when it is clear from context.",
+        "Instead of \"he / she\" they usually say 이 사람 (this person), 그 사람 (that person) or use the name. Remember: never attach 씨 to your own name."
+      ]
+    },
+    "examples": [
+      { "ko": "저는 알리예요.", "rom": "jeoneun alliyeyo.", "ar": "أنا علي.", "en": "I'm Ali." },
+      { "ko": "제 이름은 사라예요.", "rom": "je ireumeun sarayeyo.", "ar": "اسمي سارة.", "en": "My name is Sara." },
+      { "ko": "저희는 수단 사람이에요.", "rom": "jeohuineun sudan saramieyo.", "ar": "نحن سودانيون.", "en": "We are Sudanese." },
+      { "ko": "민수 씨는 학생이에요?", "rom": "minsu ssineun haksaengieyo?", "ar": "يا مين سو، هل أنت طالب؟", "en": "Minsu, are you a student?" },
+      { "ko": "선생님, 감사합니다.", "rom": "seonsaengnim, gamsahamnida.", "ar": "شكرًا يا أستاذ.", "en": "Thank you, teacher." },
+      { "ko": "우리 엄마는 의사예요.", "rom": "uri eommaneun uisayeyo.", "ar": "أمي طبيبة.", "en": "My mom is a doctor." }
+    ],
+    "mistakes": [
+      {
+        "wrong": "당신은 학생이에요?",
+        "right": "민수 씨는 학생이에요?",
+        "why": {
+          "ar": "الضمير 당신 يبدو جافًا في الحديث اليومي؛ نخاطب الشخص باسمه + 씨.",
+          "en": "당신 sounds cold in everyday speech; address the person by name + 씨."
+        }
+      },
+      {
+        "wrong": "저는 알리 씨예요.",
+        "right": "저는 알리예요.",
+        "why": {
+          "ar": "씨 لاحقة احترام للآخرين، ولا تُضاف إلى اسم المتكلم.",
+          "en": "씨 is an honorific for others and is never added to your own name."
+        }
+      },
+      {
+        "wrong": "저가 해요.",
+        "right": "제가 해요.",
+        "why": {
+          "ar": "عند إضافة الأداة 가 تتحول 저 إلى 제: 제가.",
+          "en": "When 가 is attached, 저 changes to 제: 제가."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "___ 이름은 지영이에요.", "rom": "___ ireumeun jiyeongieyo.",
+        "options": ["제", "저", "나"], "answer": 0,
+        "why": { "ar": "«اسمي» بصيغة مهذبة: 제 이름.", "en": "Polite \"my name\" is 제 이름." }
+      },
+      { "type": "order", "ar": "نحن طلاب.", "en": "We are students.", "tokens": ["학생이에요", "저희는"], "answer": "저희는 학생이에요" },
+      {
+        "type": "translate", "ar": "أنا أحمد.", "en": "I am Ahmad.",
+        "answer": "저는 아흐마드예요",
+        "accept": ["저는 아흐마드예요", "아흐마드예요", "저는 아흐마드입니다", "아흐마드입니다"]
+      },
+      {
+        "type": "mcq", "q": "(إلى المعلم) ___, 안녕하세요?", "rom": "___, annyeonghaseyo?",
+        "options": ["당신", "선생님", "너"], "answer": 1,
+        "why": { "ar": "نخاطب المعلم بلقبه 선생님، لا بضمير «أنت».", "en": "We address a teacher by the title 선생님, not with a \"you\" pronoun." }
+      },
+      { "type": "order", "ar": "اسمي سارة.", "en": "My name is Sara.", "tokens": ["사라예요", "이름은", "제"], "answer": "제 이름은 사라예요" },
+      {
+        "type": "mcq", "q": "___ 해요.", "rom": "___ haeyo.",
+        "options": ["저가", "저를", "제가"], "answer": 2,
+        "why": { "ar": "«أنا سأفعل»: 저 + 가 تصبح 제가.", "en": "\"I'll do it\": 저 + 가 becomes 제가." }
+      }
+    ]
+  },
+  {
+    "id": "eun-neun",
+    "level": 1,
+    "title": { "ar": "أداة الموضوع 은/는", "en": "The Topic Particle 은/는" },
+    "pattern": "N + 은/는",
+    "summary": {
+      "ar": "الأداة 은/는 تحدد موضوع الحديث، بمعنى «أمّا ... فـ».",
+      "en": "The particle 은/는 marks the topic of the sentence: \"as for ...\"."
+    },
+    "explain": {
+      "ar": [
+        "الأداة 은/는 تدل على «الموضوع» الذي نتحدث عنه، وتشبه في معناها «أمّا ... فـ» في العربية: 저는 학생이에요 = «أمّا أنا فطالب». وليس في العربية أداة مستقلة تقابلها؛ فالمبتدأ عندنا يُعرف بموقعه وإعرابه.",
+        "يتوقف الاختيار بين 은 و 는 على آخر حرف في الكلمة: إذا انتهت بحرف ساكن (يسمى 받침 «باتشيم») نستخدم 은: 책은، 선생님은. وإذا انتهت بحرف علة نستخدم 는: 저는، 사과는.",
+        "تُستخدم 은/는 أيضًا للمقارنة بين شيئين: 저는 커피를 좋아해요. 동생은 차를 좋아해요. = «أنا أحب القهوة، أما أخي الصغير فيحب الشاي»."
+      ],
+      "en": [
+        "The particle 은/는 marks the \"topic\" we are talking about, much like \"as for ...\": 저는 학생이에요 = \"As for me, I'm a student.\" Arabic has no separate word for this; its subject (mubtada') is shown by position and case endings.",
+        "The choice between 은 and 는 depends on the last letter of the word: after a final consonant (called 받침, batchim) use 은: 책은, 선생님은. After a vowel use 는: 저는, 사과는.",
+        "은/는 is also used to contrast two things: 저는 커피를 좋아해요. 동생은 차를 좋아해요. = \"I like coffee; my younger sibling, on the other hand, likes tea.\""
+      ]
+    },
+    "examples": [
+      { "ko": "저는 학생이에요.", "rom": "jeoneun haksaengieyo.", "ar": "أنا طالب.", "en": "I am a student." },
+      { "ko": "이것은 책이에요.", "rom": "igeoseun chaegieyo.", "ar": "هذا كتاب.", "en": "This is a book." },
+      { "ko": "선생님은 한국 사람이에요.", "rom": "seonsaengnimeun hanguk saramieyo.", "ar": "المعلم كوري.", "en": "The teacher is Korean." },
+      { "ko": "오늘은 월요일이에요.", "rom": "oneureun woryoirieyo.", "ar": "اليوم هو الاثنين.", "en": "Today is Monday." },
+      { "ko": "사과는 맛있어요.", "rom": "sagwaneun masisseoyo.", "ar": "التفاح لذيذ.", "en": "Apples are delicious." },
+      { "ko": "저는 커피를 좋아해요. 동생은 차를 좋아해요.", "rom": "jeoneun keopireul joahaeyo. dongsaengeun chareul joahaeyo.", "ar": "أنا أحب القهوة، أما أخي الصغير فيحب الشاي.", "en": "I like coffee, but my younger sibling likes tea." }
+    ],
+    "mistakes": [
+      {
+        "wrong": "책는 좋아요.",
+        "right": "책은 좋아요.",
+        "why": {
+          "ar": "책 ينتهي بحرف ساكن (ㄱ)، فنستخدم 은.",
+          "en": "책 ends in a consonant (ㄱ), so it takes 은."
+        }
+      },
+      {
+        "wrong": "저은 학생이에요.",
+        "right": "저는 학생이에요.",
+        "why": {
+          "ar": "저 ينتهي بحرف علة، فنستخدم 는.",
+          "en": "저 ends in a vowel, so it takes 는."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "저___ 학생이에요.", "rom": "jeo___ haksaengieyo.",
+        "options": ["는", "은", "를"], "answer": 0,
+        "why": { "ar": "저 ينتهي بحرف علة، فنستخدم 는.", "en": "저 ends in a vowel, so we use 는." }
+      },
+      {
+        "type": "mcq", "q": "선생님___ 한국 사람이에요.", "rom": "seonsaengnim___ hanguk saramieyo.",
+        "options": ["는", "은", "를"], "answer": 1,
+        "why": { "ar": "선생님 ينتهي بحرف ساكن (ㅁ)، فنستخدم 은.", "en": "선생님 ends in a consonant (ㅁ), so we use 은." }
+      },
+      { "type": "order", "ar": "هذا قلم.", "en": "This is a pen.", "tokens": ["볼펜이에요", "이것은"], "answer": "이것은 볼펜이에요" },
+      {
+        "type": "translate", "ar": "هذا كتاب.", "en": "This is a book.",
+        "answer": "이것은 책이에요",
+        "accept": ["이것은 책이에요", "이건 책이에요", "이거 책이에요", "이거는 책이에요"]
+      },
+      {
+        "type": "mcq", "q": "사과___ 맛있어요.", "rom": "sagwa___ masisseoyo.",
+        "options": ["은", "는", "을"], "answer": 1,
+        "why": { "ar": "사과 ينتهي بحرف علة، فنستخدم 는.", "en": "사과 ends in a vowel, so we use 는." }
+      },
+      { "type": "order", "ar": "اليوم الجمعة.", "en": "Today is Friday.", "tokens": ["금요일이에요", "오늘은"], "answer": "오늘은 금요일이에요" }
+    ]
+  },
+  {
+    "id": "i-ga",
+    "level": 1,
+    "title": { "ar": "أداة الفاعل 이/가", "en": "The Subject Particle 이/가" },
+    "pattern": "N + 이/가",
+    "summary": {
+      "ar": "الأداة 이/가 تحدد الفاعل وتقدّم معلومة جديدة، بخلاف 은/는 التي تقدّم الموضوع.",
+      "en": "The particle 이/가 marks the subject and new information, unlike 은/는 which marks the topic."
+    },
+    "explain": {
+      "ar": [
+        "الأداة 이/가 تحدد «الفاعل» في الجملة. بعد الحرف الساكن نستخدم 이: 책이، 사람이. وبعد حرف العلة نستخدم 가: 친구가، 의자가.",
+        "الفرق المبسّط بين 이/가 و 은/는: 은/는 تقدّم موضوعًا معروفًا أو تقارن، أما 이/가 فتقدّم معلومة جديدة أو تجيب عن «مَن؟ / ماذا؟». سؤال: 누가 와요؟ (مَن سيأتي؟) والجواب: 민수 씨가 와요 (مين سو هو الذي سيأتي).",
+        "تُستخدم 이/가 عادةً مع 있어요/없어요 ومع الصفات في جمل مثل: 시간이 있어요 (عندي وقت)، 날씨가 좋아요 (الجو جميل).",
+        "تغيّرات خاصة: 저 + 가 = 제가، 나 + 가 = 내가، 누구 + 가 = 누가. وأدوات الاستفهام مثل 누가 و 뭐가 تأخذ 이/가 لا 은/는."
+      ],
+      "en": [
+        "The particle 이/가 marks the grammatical subject. After a consonant use 이: 책이, 사람이. After a vowel use 가: 친구가, 의자가.",
+        "The simple difference from 은/는: 은/는 introduces a known topic or a contrast, while 이/가 introduces new information or answers \"who? / what?\". Question: 누가 와요? (Who is coming?) Answer: 민수 씨가 와요. (Minsu is the one coming.)",
+        "이/가 is normally used with 있어요/없어요 and with adjectives: 시간이 있어요 (I have time), 날씨가 좋아요 (the weather is nice).",
+        "Special forms: 저 + 가 = 제가, 나 + 가 = 내가, 누구 + 가 = 누가. Question words such as 누가 and 뭐가 take 이/가, not 은/는."
+      ]
+    },
+    "examples": [
+      { "ko": "누가 와요? 민수 씨가 와요.", "rom": "nuga wayo? minsu ssiga wayo.", "ar": "مَن سيأتي؟ مين سو سيأتي.", "en": "Who is coming? Minsu is coming." },
+      { "ko": "날씨가 좋아요.", "rom": "nalssiga joayo.", "ar": "الجو جميل.", "en": "The weather is nice." },
+      { "ko": "가방이 무거워요.", "rom": "gabangi mugeowoyo.", "ar": "الحقيبة ثقيلة.", "en": "The bag is heavy." },
+      { "ko": "제가 알리예요.", "rom": "jega alliyeyo.", "ar": "أنا هو علي.", "en": "I'm Ali (the one you're looking for)." },
+      { "ko": "이 사람이 제 친구예요.", "rom": "i sarami je chinguyeyo.", "ar": "هذا الشخص هو صديقي.", "en": "This person is my friend." },
+      { "ko": "시간이 있어요?", "rom": "sigani isseoyo?", "ar": "هل لديك وقت؟", "en": "Do you have time?" }
+    ],
+    "mistakes": [
+      {
+        "wrong": "누구가 와요?",
+        "right": "누가 와요?",
+        "why": {
+          "ar": "누구 + 가 تُختصر دائمًا إلى 누가.",
+          "en": "누구 + 가 always shortens to 누가."
+        }
+      },
+      {
+        "wrong": "친구이 와요.",
+        "right": "친구가 와요.",
+        "why": {
+          "ar": "친구 ينتهي بحرف علة، فنستخدم 가.",
+          "en": "친구 ends in a vowel, so it takes 가."
+        }
+      },
+      {
+        "wrong": "누가 학생이에요? — 저는 학생이에요.",
+        "right": "누가 학생이에요? — 제가 학생이에요.",
+        "why": {
+          "ar": "جواب سؤال «مَن؟» معلومة جديدة، فنستخدم 이/가: 제가.",
+          "en": "The answer to \"who?\" is new information, so use 이/가: 제가."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "친구___ 와요.", "rom": "chingu___ wayo.",
+        "options": ["이", "가", "를"], "answer": 1,
+        "why": { "ar": "친구 ينتهي بحرف علة، فنستخدم 가.", "en": "친구 ends in a vowel, so we use 가." }
+      },
+      {
+        "type": "mcq", "q": "가방___ 무거워요.", "rom": "gabang___ mugeowoyo.",
+        "options": ["이", "가", "을"], "answer": 0,
+        "why": { "ar": "가방 ينتهي بحرف ساكن (ㅇ)، فنستخدم 이.", "en": "가방 ends in a consonant (ㅇ), so we use 이." }
+      },
+      { "type": "order", "ar": "الجو جميل.", "en": "The weather is nice.", "tokens": ["좋아요", "날씨가"], "answer": "날씨가 좋아요" },
+      {
+        "type": "translate", "ar": "مَن سيأتي؟", "en": "Who is coming?",
+        "answer": "누가 와요",
+        "accept": ["누가 와요", "누가 오세요", "누가 올 거예요"]
+      },
+      {
+        "type": "mcq", "q": "누가 학생이에요? — ___ 학생이에요.", "rom": "nuga haksaengieyo? — ___ haksaengieyo.",
+        "options": ["저는", "제가", "저가"], "answer": 1,
+        "why": { "ar": "جواب «مَن؟» يأخذ 이/가، و 저 + 가 = 제가.", "en": "An answer to \"who?\" takes 이/가, and 저 + 가 = 제가." }
+      },
+      { "type": "order", "ar": "عندي وقت.", "en": "I have time.", "tokens": ["있어요", "시간이"], "answer": "시간이 있어요" }
+    ]
+  },
+  {
+    "id": "eul-reul",
+    "level": 1,
+    "title": { "ar": "أداة المفعول به 을/를", "en": "The Object Particle 을/를" },
+    "pattern": "N + 을/를 + V",
+    "summary": {
+      "ar": "الأداة 을/를 تحدد المفعول به، أي الشيء الذي يقع عليه الفعل.",
+      "en": "The particle 을/를 marks the object, the thing the action is done to."
+    },
+    "explain": {
+      "ar": [
+        "الأداة 을/를 تحدد «المفعول به». وهي تشبه الفتحة في «شربتُ الماءَ»: علامة تبيّن أن الكلمة مفعول به مهما كان موقعها.",
+        "بعد الحرف الساكن نستخدم 을: 밥을، 물을، 책을. وبعد حرف العلة نستخدم 를: 커피를، 사과를، 우유를.",
+        "في الكلام اليومي تُحذف 을/를 كثيرًا: 커피 마셔요. لكن الأفضل للمبتدئ أن يستخدمها دائمًا. وانتبه: «أحبّ» 좋아해요 تأخذ 을/를 (사과를 좋아해요)، أما 좋아요 «جيد / يعجبني» فتأخذ 이/가 (사과가 좋아요)."
+      ],
+      "en": [
+        "The particle 을/를 marks the \"object\". It works like the Arabic accusative ending (the fatha in «شربتُ الماءَ»): a sign that the word is the object wherever it stands.",
+        "After a consonant use 을: 밥을, 물을, 책을. After a vowel use 를: 커피를, 사과를, 우유를.",
+        "In casual speech 을/를 is often dropped (커피 마셔요), but beginners should always use it. Note: 좋아해요 \"to like\" takes 을/를 (사과를 좋아해요), while 좋아요 \"is good / I like it\" takes 이/가 (사과가 좋아요)."
+      ]
+    },
+    "examples": [
+      { "ko": "저는 밥을 먹어요.", "rom": "jeoneun babeul meogeoyo.", "ar": "أنا آكل الطعام.", "en": "I eat a meal." },
+      { "ko": "지영 씨는 커피를 마셔요.", "rom": "jiyeong ssineun keopireul masyeoyo.", "ar": "جي يونغ تشرب القهوة.", "en": "Jiyeong drinks coffee." },
+      { "ko": "알리 씨는 한국어를 배워요.", "rom": "alli ssineun hangugeoreul baewoyo.", "ar": "علي يتعلم الكورية.", "en": "Ali learns Korean." },
+      { "ko": "저는 친구를 만나요.", "rom": "jeoneun chingureul mannayo.", "ar": "أنا أقابل صديقي.", "en": "I meet my friend." },
+      { "ko": "사라 씨는 사과를 좋아해요.", "rom": "sara ssineun sagwareul joahaeyo.", "ar": "سارة تحب التفاح.", "en": "Sara likes apples." },
+      { "ko": "아흐마드 씨는 영화를 봐요.", "rom": "aheumadeu ssineun yeonghwareul bwayo.", "ar": "أحمد يشاهد فيلمًا.", "en": "Ahmad watches a movie." }
+    ],
+    "mistakes": [
+      {
+        "wrong": "물를 마셔요.",
+        "right": "물을 마셔요.",
+        "why": {
+          "ar": "물 ينتهي بحرف ساكن (ㄹ)، فنستخدم 을.",
+          "en": "물 ends in a consonant (ㄹ), so it takes 을."
+        }
+      },
+      {
+        "wrong": "저는 사과가 좋아해요.",
+        "right": "저는 사과를 좋아해요.",
+        "why": {
+          "ar": "الفعل 좋아해요 (أحبّ) يأخذ مفعولًا به مع 을/를.",
+          "en": "The verb 좋아해요 (to like) takes an object with 을/를."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "저는 밥___ 먹어요.", "rom": "jeoneun bap___ meogeoyo.",
+        "options": ["를", "을", "은"], "answer": 1,
+        "why": { "ar": "밥 ينتهي بحرف ساكن (ㅂ)، والكلمة مفعول به، فنستخدم 을.", "en": "밥 ends in a consonant (ㅂ) and is the object, so we use 을." }
+      },
+      {
+        "type": "mcq", "q": "지영 씨는 커피___ 마셔요.", "rom": "jiyeong ssineun keopi___ masyeoyo.",
+        "options": ["를", "을", "이"], "answer": 0,
+        "why": { "ar": "커피 ينتهي بحرف علة، فنستخدم 를.", "en": "커피 ends in a vowel, so we use 를." }
+      },
+      { "type": "order", "ar": "أنا أقابل صديقي.", "en": "I meet my friend.", "tokens": ["만나요", "저는", "친구를"], "answer": "저는 친구를 만나요" },
+      {
+        "type": "translate", "ar": "أنا أشرب الماء.", "en": "I drink water.",
+        "answer": "저는 물을 마셔요",
+        "accept": ["저는 물을 마셔요", "물을 마셔요", "저는 물 마셔요", "물 마셔요"]
+      },
+      {
+        "type": "mcq", "q": "사라 씨는 사과___ 좋아해요.", "rom": "sara ssineun sagwa___ joahaeyo.",
+        "options": ["가", "는", "를"], "answer": 2,
+        "why": { "ar": "좋아해요 يأخذ مفعولًا به، و 사과 ينتهي بحرف علة: 사과를.", "en": "좋아해요 takes an object, and 사과 ends in a vowel: 사과를." }
+      },
+      {
+        "type": "translate", "ar": "علي يتعلم الكورية.", "en": "Ali learns Korean.",
+        "answer": "알리 씨는 한국어를 배워요",
+        "accept": ["알리 씨는 한국어를 배워요", "알리 씨가 한국어를 배워요", "알리 씨는 한국어를 공부해요", "알리 씨가 한국어를 공부해요"]
+      }
+    ]
+  },
+  {
+    "id": "ieyo-yeyo",
+    "level": 1,
+    "title": { "ar": "«يكون»: 이에요/예요 والنفي 아니에요", "en": "\"To Be\": 이에요/예요 and 아니에요" },
+    "pattern": "N + 이에요/예요 · N + 이/가 아니에요",
+    "summary": {
+      "ar": "نضع 이에요/예요 بعد الاسم بمعنى «هو / يكون»، وننفي بـ 이/가 아니에요.",
+      "en": "Add 이에요/예요 after a noun to say \"is / am / are\", and negate with 이/가 아니에요."
+    },
+    "explain": {
+      "ar": [
+        "في الجملة الاسمية العربية لا يظهر فعل «يكون»: نقول «أنا طالب». أما الكورية فتحتاج إلى 이에요/예요 في آخر الجملة بمعنى «يكون / هو».",
+        "بعد الحرف الساكن نستخدم 이에요 (학생이에요، 책이에요)، وبعد حرف العلة نستخدم 예요 (의사예요، 친구예요). وللسؤال يكفي رفع نبرة الصوت: 학생이에요?",
+        "للنفي نستخدم 아니에요 مع الأداة 이/가 بعد الاسم: 저는 의사가 아니에요 (لستُ طبيبًا)، 이것은 책이 아니에요 (هذا ليس كتابًا)."
+      ],
+      "en": [
+        "Arabic nominal sentences have no visible \"to be\": we say «أنا طالب» (\"I student\"). Korean needs 이에요/예요 at the end of the sentence to mean \"is / am / are\".",
+        "After a consonant use 이에요 (학생이에요, 책이에요); after a vowel use 예요 (의사예요, 친구예요). For a question, just raise your intonation: 학생이에요?",
+        "To negate, use 아니에요 with 이/가 after the noun: 저는 의사가 아니에요 (I'm not a doctor), 이것은 책이 아니에요 (this is not a book)."
+      ]
+    },
+    "examples": [
+      { "ko": "저는 학생이에요.", "rom": "jeoneun haksaengieyo.", "ar": "أنا طالب.", "en": "I am a student." },
+      { "ko": "제 친구는 의사예요.", "rom": "je chinguneun uisayeyo.", "ar": "صديقي طبيب.", "en": "My friend is a doctor." },
+      { "ko": "이것은 가방이에요.", "rom": "igeoseun gabangieyo.", "ar": "هذه حقيبة.", "en": "This is a bag." },
+      { "ko": "저는 수단 사람이에요.", "rom": "jeoneun sudan saramieyo.", "ar": "أنا سوداني.", "en": "I am Sudanese." },
+      { "ko": "저는 선생님이 아니에요.", "rom": "jeoneun seonsaengnimi anieyo.", "ar": "أنا لست معلمًا.", "en": "I am not a teacher." },
+      { "ko": "이거 물이에요? 네, 물이에요.", "rom": "igeo murieyo? ne, murieyo.", "ar": "هل هذا ماء؟ نعم، إنه ماء.", "en": "Is this water? Yes, it's water." }
+    ],
+    "mistakes": [
+      {
+        "wrong": "의사이에요.",
+        "right": "의사예요.",
+        "why": {
+          "ar": "의사 ينتهي بحرف علة، فنستخدم 예요.",
+          "en": "의사 ends in a vowel, so it takes 예요."
+        }
+      },
+      {
+        "wrong": "학생예요.",
+        "right": "학생이에요.",
+        "why": {
+          "ar": "학생 ينتهي بحرف ساكن (ㅇ)، فنستخدم 이에요.",
+          "en": "학생 ends in a consonant (ㅇ), so it takes 이에요."
+        }
+      },
+      {
+        "wrong": "저는 의사가 아니예요.",
+        "right": "저는 의사가 아니에요.",
+        "why": {
+          "ar": "الكتابة الصحيحة هي 아니에요، وهو خطأ إملائي شائع حتى عند الكوريين.",
+          "en": "The correct spelling is 아니에요; 아니예요 is a common spelling mistake even among Koreans."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "제 친구는 의사___.", "rom": "je chinguneun uisa___.",
+        "options": ["이에요", "예요", "아니에요"], "answer": 1,
+        "why": { "ar": "의사 ينتهي بحرف علة، فنستخدم 예요.", "en": "의사 ends in a vowel, so we use 예요." }
+      },
+      {
+        "type": "mcq", "q": "저는 학생___.", "rom": "jeoneun haksaeng___.",
+        "options": ["이에요", "예요", "를"], "answer": 0,
+        "why": { "ar": "학생 ينتهي بحرف ساكن، فنستخدم 이에요.", "en": "학생 ends in a consonant, so we use 이에요." }
+      },
+      { "type": "order", "ar": "أنا سوداني.", "en": "I am Sudanese.", "tokens": ["사람이에요", "수단", "저는"], "answer": "저는 수단 사람이에요" },
+      {
+        "type": "translate", "ar": "هذا ليس كتابًا.", "en": "This is not a book.",
+        "answer": "이것은 책이 아니에요",
+        "accept": ["이것은 책이 아니에요", "이건 책이 아니에요", "이거 책이 아니에요", "이거는 책이 아니에요"]
+      },
+      { "type": "order", "ar": "أنا لست معلمًا.", "en": "I am not a teacher.", "tokens": ["아니에요", "선생님이", "저는"], "answer": "저는 선생님이 아니에요" },
+      {
+        "type": "translate", "ar": "أنا طالب.", "en": "I am a student.",
+        "answer": "저는 학생이에요",
+        "accept": ["저는 학생이에요", "학생이에요", "저는 학생입니다", "학생입니다"]
+      }
+    ]
+  },
+  {
+    "id": "imnida",
+    "level": 1,
+    "title": { "ar": "الصيغة الرسمية: 입니다 / 입니까", "en": "Formal \"To Be\": 입니다 / 입니까" },
+    "pattern": "N + 입니다 / N + 입니까?",
+    "summary": {
+      "ar": "입니다 هي الصيغة الرسمية لـ 이에요/예요، و 입니까 للسؤال الرسمي.",
+      "en": "입니다 is the formal version of 이에요/예요, and 입니까 is the formal question."
+    },
+    "explain": {
+      "ar": [
+        "입니다 هي الصيغة الرسمية لـ 이에요/예요. تُستخدم في المواقف الرسمية: التعريف بالنفس أمام مجموعة، ونشرات الأخبار، والخطب، والعمل، ومن موظفي المتاجر والمطاعم إلى الزبائن.",
+        "ميزة 입니다 أنها لا تتغير: تأتي بعد الحرف الساكن وحرف العلة على حد سواء: 학생입니다، 의사입니다. وفي السؤال تصبح 입니까?: 학생입니까?",
+        "النفي الرسمي: 이/가 아닙니다، مثل: 저는 한국 사람이 아닙니다. وعند التعارف الرسمي يقول الكوريون غالبًا: 처음 뵙겠습니다 (تشرفت بلقائك لأول مرة)."
+      ],
+      "en": [
+        "입니다 is the formal form of 이에요/예요. It is used in formal settings: introducing yourself to a group, news broadcasts, speeches, work, and by shop or restaurant staff speaking to customers.",
+        "입니다 never changes: it follows consonants and vowels alike: 학생입니다, 의사입니다. In a question it becomes 입니까?: 학생입니까?",
+        "The formal negative is 이/가 아닙니다: 저는 한국 사람이 아닙니다. In formal introductions Koreans often say 처음 뵙겠습니다 (pleased to meet you for the first time)."
+      ]
+    },
+    "examples": [
+      { "ko": "저는 알리입니다.", "rom": "jeoneun alliimnida.", "ar": "أنا علي.", "en": "I am Ali." },
+      { "ko": "처음 뵙겠습니다. 저는 사라입니다.", "rom": "cheoeum boepgetseumnida. jeoneun saraimnida.", "ar": "تشرفت بلقائكم. أنا سارة.", "en": "How do you do? I am Sara." },
+      { "ko": "김 선생님은 한국 사람입니다.", "rom": "gim seonsaengnimeun hanguk saramimnida.", "ar": "الأستاذ كيم كوري.", "en": "Teacher Kim is Korean." },
+      { "ko": "여기가 도서관입니까?", "rom": "yeogiga doseogwanimnikka?", "ar": "هل هذا المكان هو المكتبة؟", "en": "Is this the library?" },
+      { "ko": "저는 사우디 사람이 아닙니다.", "rom": "jeoneun saudi sarami animnida.", "ar": "أنا لست سعوديًا.", "en": "I am not Saudi." },
+      { "ko": "감사합니다.", "rom": "gamsahamnida.", "ar": "شكرًا جزيلًا.", "en": "Thank you." }
+    ],
+    "mistakes": [
+      {
+        "wrong": "이것은 책입니다?",
+        "right": "이것은 책입니까?",
+        "why": {
+          "ar": "في الصيغة الرسمية للسؤال نستخدم 입니까 لا 입니다.",
+          "en": "A formal question uses 입니까, not 입니다."
+        }
+      },
+      {
+        "wrong": "저는 학생입니까.",
+        "right": "저는 학생입니다.",
+        "why": {
+          "ar": "입니까 للسؤال فقط؛ جملة الخبر تنتهي بـ 입니다.",
+          "en": "입니까 is only for questions; statements end in 입니다."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "(تعريف رسمي) 저는 아흐마드___.", "rom": "jeoneun aheumadeu___.",
+        "options": ["입니다", "입니까", "이에요"], "answer": 0,
+        "why": { "ar": "جملة خبرية رسمية تنتهي بـ 입니다.", "en": "A formal statement ends in 입니다." }
+      },
+      {
+        "type": "mcq", "q": "여기가 도서관___?", "rom": "yeogiga doseogwan___?",
+        "options": ["입니다", "입니까", "예요"], "answer": 1,
+        "why": { "ar": "السؤال الرسمي ينتهي بـ 입니까.", "en": "A formal question ends in 입니까." }
+      },
+      { "type": "order", "ar": "أنا معلم.", "en": "I am a teacher.", "tokens": ["선생님입니다", "저는"], "answer": "저는 선생님입니다" },
+      {
+        "type": "translate", "ar": "أنا سعودي.", "en": "I am Saudi.",
+        "answer": "저는 사우디 사람입니다",
+        "accept": ["저는 사우디 사람입니다", "사우디 사람입니다", "저는 사우디 사람이에요", "사우디 사람이에요"]
+      },
+      { "type": "order", "ar": "هل هذا المكان مستشفى؟", "en": "Is this a hospital?", "tokens": ["병원입니까", "여기가"], "answer": "여기가 병원입니까" },
+      {
+        "type": "translate", "ar": "شكرًا.", "en": "Thank you.",
+        "answer": "감사합니다",
+        "accept": ["감사합니다", "고맙습니다"]
+      }
+    ]
+  },
+  {
+    "id": "isseoyo-eopseoyo",
+    "level": 1,
+    "title": { "ar": "يوجد / لا يوجد: 있어요 / 없어요", "en": "There Is / There Isn't: 있어요 / 없어요" },
+    "pattern": "N + 이/가 있어요/없어요 · Place + 에 있어요",
+    "summary": {
+      "ar": "있어요 تعني «يوجد / عندي» و 없어요 عكسها، ومع 에 نحدد المكان.",
+      "en": "있어요 means \"there is / I have\" and 없어요 is its opposite; with 에 we state the location."
+    },
+    "explain": {
+      "ar": [
+        "있어요 تعني «يوجد» أو «عندي»، و 없어요 عكسها: «لا يوجد» أو «ليس عندي». ويأخذ الشيء الموجود الأداة 이/가: 책이 있어요 (عندي كتاب / يوجد كتاب).",
+        "للتعبير عن الملكية نجعل صاحب الشيء موضوعًا بـ 은/는: 저는 동생이 있어요 (لي أخ أصغر). وهذا يشبه قولنا في العربية «عندي» أو «لي»؛ فلا يوجد فعل «يملك» في الجملة.",
+        "لتحديد المكان نستخدم 에 بعد اسم المكان: 학교에 있어요 (في المدرسة). فنقول: 민수 씨는 학교에 있어요، أو 가방에 책이 있어요 (في الحقيبة كتاب).",
+        "كلمات مكانية مفيدة تأتي بعد الاسم: 위 (فوق)، 아래/밑 (تحت)، 안 (داخل)، 앞 (أمام)، 뒤 (خلف)، 옆 (بجانب). مثال: 책상 위에 있어요 (فوق المكتب)."
+      ],
+      "en": [
+        "있어요 means \"there is\" or \"I have\", and 없어요 is the opposite: \"there isn't\" or \"I don't have\". The thing that exists takes 이/가: 책이 있어요 (I have a book / there is a book).",
+        "For possession, make the owner the topic with 은/는: 저는 동생이 있어요 (I have a younger sibling). This is like Arabic «عندي» or «لي»: there is no verb \"to own\" in the sentence.",
+        "To give the location, put 에 after the place: 학교에 있어요 (is at school). So: 민수 씨는 학교에 있어요, or 가방에 책이 있어요 (there is a book in the bag).",
+        "Useful position words come after the noun: 위 (on/above), 아래/밑 (under), 안 (inside), 앞 (in front), 뒤 (behind), 옆 (next to). Example: 책상 위에 있어요 (it's on the desk)."
+      ]
+    },
+    "examples": [
+      { "ko": "저는 형이 있어요.", "rom": "jeoneun hyeongi isseoyo.", "ar": "لي أخ أكبر. (يقولها الذكر)", "en": "I have an older brother. (said by a male)" },
+      { "ko": "시간이 없어요.", "rom": "sigani eopseoyo.", "ar": "ليس عندي وقت.", "en": "I don't have time." },
+      { "ko": "화장실이 어디에 있어요?", "rom": "hwajangsiri eodie isseoyo?", "ar": "أين الحمّام؟", "en": "Where is the restroom?" },
+      { "ko": "책이 가방 안에 있어요.", "rom": "chaegi gabang ane isseoyo.", "ar": "الكتاب داخل الحقيبة.", "en": "The book is inside the bag." },
+      { "ko": "민수 씨는 학교에 있어요.", "rom": "minsu ssineun hakgyoe isseoyo.", "ar": "مين سو في المدرسة.", "en": "Minsu is at school." },
+      { "ko": "우리 집 앞에 공원이 있어요.", "rom": "uri jip ape gongwoni isseoyo.", "ar": "أمام بيتنا حديقة.", "en": "There is a park in front of our house." }
+    ],
+    "mistakes": [
+      {
+        "wrong": "책을 있어요.",
+        "right": "책이 있어요.",
+        "why": {
+          "ar": "있어요 لا يأخذ مفعولًا به؛ الشيء الموجود يأخذ 이/가.",
+          "en": "있어요 takes no object; the thing that exists takes 이/가."
+        }
+      },
+      {
+        "wrong": "학교에서 있어요.",
+        "right": "학교에 있어요.",
+        "why": {
+          "ar": "مع الوجود (있어요/없어요) نستخدم 에 لا 에서.",
+          "en": "With existence (있어요/없어요) use 에, not 에서."
+        }
+      },
+      {
+        "wrong": "저는 시간이 아니에요.",
+        "right": "저는 시간이 없어요.",
+        "why": {
+          "ar": "«ليس عندي» تعني 없어요، أما 아니에요 فهي «ليس هو».",
+          "en": "\"I don't have\" is 없어요; 아니에요 means \"is not\"."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "저는 동생___ 있어요.", "rom": "jeoneun dongsaeng___ isseoyo.",
+        "options": ["을", "이", "는"], "answer": 1,
+        "why": { "ar": "الشيء الموجود يأخذ 이/가، و 동생 ينتهي بحرف ساكن: 동생이.", "en": "The thing possessed takes 이/가, and 동생 ends in a consonant: 동생이." }
+      },
+      { "type": "order", "ar": "لي أخ أصغر.", "en": "I have a younger sibling.", "tokens": ["있어요", "동생이", "저는"], "answer": "저는 동생이 있어요" },
+      {
+        "type": "mcq", "q": "민수 씨는 학교___ 있어요.", "rom": "minsu ssineun hakgyo___ isseoyo.",
+        "options": ["를", "에서", "에"], "answer": 2,
+        "why": { "ar": "مكان الوجود يأخذ 에 مع 있어요.", "en": "The place of existence takes 에 with 있어요." }
+      },
+      {
+        "type": "translate", "ar": "أين الحمّام؟", "en": "Where is the restroom?",
+        "answer": "화장실이 어디에 있어요",
+        "accept": ["화장실이 어디에 있어요", "화장실이 어디 있어요", "화장실 어디에 있어요", "화장실 어디 있어요", "화장실은 어디에 있어요", "화장실은 어디 있어요", "화장실이 어디예요", "화장실은 어디예요", "화장실 어디예요"]
+      },
+      { "type": "order", "ar": "مين سو في البيت.", "en": "Minsu is at home.", "tokens": ["있어요", "집에", "민수", "씨는"], "answer": "민수 씨는 집에 있어요" },
+      {
+        "type": "translate", "ar": "ليس عندي مال.", "en": "I don't have money.",
+        "answer": "저는 돈이 없어요",
+        "accept": ["저는 돈이 없어요", "돈이 없어요", "저는 돈 없어요", "돈 없어요"]
+      }
+    ]
+  },
+  {
+    "id": "verbs-adjectives",
+    "level": 2,
+    "title": { "ar": "الأفعال والصفات وتصريف 해요", "en": "Verbs, Adjectives and the 해요 Ending" },
+    "pattern": "V/A-다 → 아요 / 어요 / 해요",
+    "summary": {
+      "ar": "نحذف 다 من صيغة المعجم ونضيف 아요 أو 어요 أو 해요 حسب حرف العلة الأخير.",
+      "en": "Drop 다 from the dictionary form and add 아요, 어요 or 해요 depending on the last vowel."
+    },
+    "explain": {
+      "ar": [
+        "لكل فعل أو صفة كورية «صيغة معجم» تنتهي بـ 다: 가다 (يذهب)، 먹다 (يأكل)، 좋다 (جيد). نحذف 다 فيبقى «الجذر» (가-، 먹-، 좋-) ثم نضيف النهاية المناسبة.",
+        "قاعدة 해요체: إذا كان آخر حرف علة في الجذر ㅏ أو ㅗ نضيف 아요: 좋다 ← 좋아요، 가다 ← 가요 (가 + 아요 يندمجان). وفي غير ذلك نضيف 어요: 먹다 ← 먹어요. وكل فعل ينتهي بـ 하다 يصبح 해요: 공부하다 ← 공부해요.",
+        "تندمج حروف العلة عند التقائها: 오다 ← 와요، 보다 ← 봐요، 배우다 ← 배워요، 마시다 ← 마셔요. وهذه تُحفظ بالممارسة.",
+        "على عكس العربية، تتصرف الصفة الكورية مثل الفعل تمامًا: 커요 تعني «(هو) كبير» دون حاجة إلى 이에요. فنقول 가방이 커요 (الحقيبة كبيرة)، لا 가방이 커예요."
+      ],
+      "en": [
+        "Every Korean verb or adjective has a \"dictionary form\" ending in 다: 가다 (to go), 먹다 (to eat), 좋다 (to be good). Drop 다 to get the stem (가-, 먹-, 좋-) and add the right ending.",
+        "The 해요 rule: if the stem's last vowel is ㅏ or ㅗ, add 아요: 좋다 → 좋아요, 가다 → 가요 (가 + 아요 merge). Otherwise add 어요: 먹다 → 먹어요. Every 하다 verb becomes 해요: 공부하다 → 공부해요.",
+        "Vowels merge when they meet: 오다 → 와요, 보다 → 봐요, 배우다 → 배워요, 마시다 → 마셔요. These are learned through practice.",
+        "Unlike Arabic, a Korean adjective works exactly like a verb: 커요 means \"(it) is big\" with no 이에요 needed. So we say 가방이 커요 (the bag is big), not 가방이 커예요."
+      ]
+    },
+    "examples": [
+      { "ko": "저는 학교에 가요.", "rom": "jeoneun hakgyoe gayo.", "ar": "أنا أذهب إلى المدرسة.", "en": "I go to school." },
+      { "ko": "민수 씨는 과일을 먹어요.", "rom": "minsu ssineun gwaireul meogeoyo.", "ar": "مين سو يأكل الفاكهة.", "en": "Minsu eats fruit." },
+      { "ko": "이 가방은 커요.", "rom": "i gabangeun keoyo.", "ar": "هذه الحقيبة كبيرة.", "en": "This bag is big." },
+      { "ko": "날씨가 좋아요.", "rom": "nalssiga joayo.", "ar": "الجو جميل.", "en": "The weather is nice." },
+      { "ko": "저는 매일 운동해요.", "rom": "jeoneun maeil undonghaeyo.", "ar": "أنا أتمرن كل يوم.", "en": "I exercise every day." },
+      { "ko": "한국 드라마를 봐요.", "rom": "hanguk deuramareul bwayo.", "ar": "أشاهد مسلسلًا كوريًا.", "en": "I watch a Korean drama." }
+    ],
+    "mistakes": [
+      {
+        "wrong": "먹아요.",
+        "right": "먹어요.",
+        "why": {
+          "ar": "حرف العلة في 먹 هو ㅓ وليس ㅏ أو ㅗ، فنضيف 어요.",
+          "en": "The vowel in 먹 is ㅓ, not ㅏ or ㅗ, so we add 어요."
+        }
+      },
+      {
+        "wrong": "가방이 커예요.",
+        "right": "가방이 커요.",
+        "why": {
+          "ar": "الصفة تُصرّف كالفعل ولا تحتاج إلى 이에요/예요.",
+          "en": "Adjectives conjugate like verbs and do not need 이에요/예요."
+        }
+      },
+      {
+        "wrong": "공부하요.",
+        "right": "공부해요.",
+        "why": {
+          "ar": "كل فعل ينتهي بـ 하다 يصبح 해요.",
+          "en": "Every 하다 verb becomes 해요."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "가다 → ___", "rom": "gada → ___",
+        "options": ["가요", "가어요", "갔어요"], "answer": 0,
+        "why": { "ar": "가 + 아요 يندمجان فيصبحان 가요.", "en": "가 + 아요 merge into 가요." }
+      },
+      {
+        "type": "mcq", "q": "먹다 → ___", "rom": "meokda → ___",
+        "options": ["먹아요", "먹어요", "먹해요"], "answer": 1,
+        "why": { "ar": "حرف العلة ㅓ، فنضيف 어요: 먹어요.", "en": "The vowel is ㅓ, so we add 어요: 먹어요." }
+      },
+      {
+        "type": "mcq", "q": "공부하다 → ___", "rom": "gongbuhada → ___",
+        "options": ["공부하요", "공부하어요", "공부해요"], "answer": 2,
+        "why": { "ar": "하다 يصبح 해요.", "en": "하다 becomes 해요." }
+      },
+      { "type": "order", "ar": "أنا أذهب إلى المدرسة.", "en": "I go to school.", "tokens": ["가요", "학교에", "저는"], "answer": "저는 학교에 가요" },
+      {
+        "type": "translate", "ar": "الجو جميل.", "en": "The weather is nice.",
+        "answer": "날씨가 좋아요",
+        "accept": ["날씨가 좋아요", "날씨 좋아요", "날씨가 좋네요", "오늘 날씨가 좋아요"]
+      },
+      {
+        "type": "translate", "ar": "أنا أشاهد فيلمًا.", "en": "I watch a movie.",
+        "answer": "저는 영화를 봐요",
+        "accept": ["저는 영화를 봐요", "영화를 봐요", "저는 영화 봐요", "영화 봐요"]
+      }
+    ]
+  },
+  {
+    "id": "tenses",
+    "level": 2,
+    "title": { "ar": "الأزمنة: الماضي والحاضر والمستقبل", "en": "Tenses: Past, Present and Future" },
+    "pattern": "V-았/었어요 (past) · V-아요/어요 (present) · V-(으)ㄹ 거예요 (future)",
+    "summary": {
+      "ar": "نصنع الماضي بـ 았/었어요 والمستقبل بـ -(으)ㄹ 거예요.",
+      "en": "Form the past with 았/었어요 and the future with -(으)ㄹ 거예요."
+    },
+    "explain": {
+      "ar": [
+        "المضارع (아요/어요) يعبّر عن الحاضر والعادة، وأحيانًا عن المستقبل القريب: 지금 가요 (أذهب الآن)، 내일 가요 (أذهب غدًا).",
+        "الماضي: نضيف 았/었/했 بالقاعدة نفسها لـ 아요/어요: 가다 ← 갔어요، 먹다 ← 먹었어요، 공부하다 ← 공부했어요، 마시다 ← 마셨어요. ومع الاسم: 학생이었어요، 의사였어요.",
+        "المستقبل: نضيف -(으)ㄹ 거예요، وهي تشبه «سـ / سوف» في العربية. بعد الجذر المنتهي بحرف علة: 갈 거예요، 볼 거예요. وبعد الجذر المنتهي بحرف ساكن: 먹을 거예요، 읽을 거예요.",
+        "كلمات زمنية مفيدة: 어제 (أمس)، 오늘 (اليوم)، 내일 (غدًا)، 지금 (الآن)، 주말 (عطلة نهاية الأسبوع). وتأتي غالبًا في أول الجملة."
+      ],
+      "en": [
+        "The present (아요/어요) covers now and habits, and sometimes the near future: 지금 가요 (I'm going now), 내일 가요 (I'm going tomorrow).",
+        "Past: add 았/었/했 by the same rule as 아요/어요: 가다 → 갔어요, 먹다 → 먹었어요, 공부하다 → 공부했어요, 마시다 → 마셨어요. With nouns: 학생이었어요, 의사였어요.",
+        "Future: add -(으)ㄹ 거예요, like Arabic «سـ / سوف». After a vowel stem: 갈 거예요, 볼 거예요. After a consonant stem: 먹을 거예요, 읽을 거예요.",
+        "Useful time words: 어제 (yesterday), 오늘 (today), 내일 (tomorrow), 지금 (now), 주말 (weekend). They usually come at the start of the sentence."
+      ]
+    },
+    "examples": [
+      { "ko": "어제 친구를 만났어요.", "rom": "eoje chingureul mannasseoyo.", "ar": "قابلتُ صديقي أمس.", "en": "I met my friend yesterday." },
+      { "ko": "저는 아침을 먹었어요.", "rom": "jeoneun achimeul meogeosseoyo.", "ar": "تناولتُ الفطور.", "en": "I ate breakfast." },
+      { "ko": "지난주에 한국어를 공부했어요.", "rom": "jinanjue hangugeoreul gongbuhaesseoyo.", "ar": "درستُ الكورية الأسبوع الماضي.", "en": "I studied Korean last week." },
+      { "ko": "지금 책을 읽어요.", "rom": "jigeum chaegeul ilgeoyo.", "ar": "أقرأ كتابًا الآن.", "en": "I'm reading a book now." },
+      { "ko": "내일 부산에 갈 거예요.", "rom": "naeil busane gal geoyeyo.", "ar": "سأذهب إلى بوسان غدًا.", "en": "I will go to Busan tomorrow." },
+      { "ko": "주말에 가족과 점심을 먹을 거예요.", "rom": "jumare gajokgwa jeomsimeul meogeul geoyeyo.", "ar": "سأتناول الغداء مع عائلتي في عطلة نهاية الأسبوع.", "en": "I will have lunch with my family on the weekend." }
+    ],
+    "mistakes": [
+      {
+        "wrong": "어제 학교에 가요.",
+        "right": "어제 학교에 갔어요.",
+        "why": {
+          "ar": "مع 어제 (أمس) نحتاج إلى صيغة الماضي.",
+          "en": "With 어제 (yesterday) we need the past tense."
+        }
+      },
+      {
+        "wrong": "내일 먹을 거에요.",
+        "right": "내일 먹을 거예요.",
+        "why": {
+          "ar": "الكتابة الصحيحة 거예요 (거 + 예요)، وهو خطأ إملائي شائع.",
+          "en": "The correct spelling is 거예요 (거 + 예요); 거에요 is a common misspelling."
+        }
+      },
+      {
+        "wrong": "갈을 거예요.",
+        "right": "갈 거예요.",
+        "why": {
+          "ar": "الجذر 가 ينتهي بحرف علة، فنضيف ㄹ فقط: 갈 거예요.",
+          "en": "The stem 가 ends in a vowel, so we only add ㄹ: 갈 거예요."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "어제 친구를 ___.", "rom": "eoje chingureul ___.",
+        "options": ["만날 거예요", "만났어요", "만나요"], "answer": 1,
+        "why": { "ar": "어제 (أمس) يتطلب الماضي: 만났어요.", "en": "어제 (yesterday) needs the past: 만났어요." }
+      },
+      {
+        "type": "mcq", "q": "내일 부산에 ___.", "rom": "naeil busane ___.",
+        "options": ["갈 거예요", "갔어요", "가었어요"], "answer": 0,
+        "why": { "ar": "내일 (غدًا) يتطلب المستقبل: 갈 거예요.", "en": "내일 (tomorrow) needs the future: 갈 거예요." }
+      },
+      { "type": "order", "ar": "أنا تناولتُ الفطور.", "en": "I ate breakfast.", "tokens": ["먹었어요", "아침을", "저는"], "answer": "저는 아침을 먹었어요" },
+      {
+        "type": "translate", "ar": "سأدرس الكورية غدًا.", "en": "I will study Korean tomorrow.",
+        "answer": "내일 한국어를 공부할 거예요",
+        "accept": ["내일 한국어를 공부할 거예요", "저는 내일 한국어를 공부할 거예요", "내일 저는 한국어를 공부할 거예요", "내일 한국어 공부할 거예요", "저는 내일 한국어 공부할 거예요"]
+      },
+      {
+        "type": "mcq", "q": "먹다 + -(으)ㄹ 거예요 → ___", "rom": "meokda + -(eu)l geoyeyo → ___",
+        "options": ["먹ㄹ 거예요", "먹으 거예요", "먹을 거예요"], "answer": 2,
+        "why": { "ar": "الجذر 먹 ينتهي بحرف ساكن، فنضيف 을: 먹을 거예요.", "en": "The stem 먹 ends in a consonant, so we add 을: 먹을 거예요." }
+      },
+      { "type": "order", "ar": "شاهدتُ فيلمًا.", "en": "I watched a movie.", "tokens": ["봤어요", "영화를"], "answer": "영화를 봤어요" }
+    ]
+  },
+  {
+    "id": "negation",
+    "level": 2,
+    "title": { "ar": "النفي: 안 و -지 않아요 و 못", "en": "Negation: 안, -지 않아요 and 못" },
+    "pattern": "안 + V/A · V/A-지 않아요 · 못 + V",
+    "summary": {
+      "ar": "ننفي بـ 안 أو -지 않아요 بمعنى «لا»، وبـ 못 بمعنى «لا أستطيع».",
+      "en": "Negate with 안 or -지 않아요 for \"don't\", and with 못 for \"can't\"."
+    },
+    "explain": {
+      "ar": [
+        "الطريقة القصيرة: نضع 안 قبل الفعل أو الصفة: 안 가요 (لا أذهب)، 안 먹어요 (لا آكل). ومع الأفعال المركبة من اسم + 하다 يدخل 안 قبل 해요: 공부 안 해요، لا 안 공부해요.",
+        "الطريقة الطويلة: الجذر + 지 않아요: 가지 않아요، 먹지 않아요. والمعنى واحد، لكن الطويلة أكثر رسمية وأنسب للكتابة.",
+        "못 تعني «لا أستطيع» بسبب ظرف أو عجز: 못 가요 (لا أستطيع الذهاب)، 수영을 못 해요 (لا أستطيع السباحة). أما 안 فتعني أنك لا تفعل الشيء أو لا تريده. والصيغة الطويلة لـ 못 هي -지 못해요.",
+        "تذكّر: 이에요 تُنفى بـ 아니에요، و 있어요 عكسها 없어요، فلا نقول 안 있어요."
+      ],
+      "en": [
+        "Short form: put 안 before the verb or adjective: 안 가요 (I don't go), 안 먹어요 (I don't eat). With noun + 하다 verbs, 안 goes right before 해요: 공부 안 해요, not 안 공부해요.",
+        "Long form: stem + 지 않아요: 가지 않아요, 먹지 않아요. The meaning is the same, but the long form sounds more formal and suits writing.",
+        "못 means \"can't\" because of circumstances or inability: 못 가요 (I can't go), 수영을 못 해요 (I can't swim). 안 means you simply don't, or choose not to. The long form of 못 is -지 못해요.",
+        "Remember: 이에요 is negated with 아니에요, and the opposite of 있어요 is 없어요, so never say 안 있어요."
+      ]
+    },
+    "examples": [
+      { "ko": "저는 커피를 안 마셔요.", "rom": "jeoneun keopireul an masyeoyo.", "ar": "أنا لا أشرب القهوة.", "en": "I don't drink coffee." },
+      { "ko": "오늘은 학교에 안 가요.", "rom": "oneureun hakgyoe an gayo.", "ar": "اليوم لا أذهب إلى المدرسة.", "en": "I'm not going to school today." },
+      { "ko": "이 음식은 맵지 않아요.", "rom": "i eumsigeun maepji anayo.", "ar": "هذا الطعام ليس حارًّا.", "en": "This food is not spicy." },
+      { "ko": "저는 수영을 못 해요.", "rom": "jeoneun suyeongeul mot haeyo.", "ar": "لا أستطيع السباحة.", "en": "I can't swim." },
+      { "ko": "어제 숙제를 못 했어요.", "rom": "eoje sukjereul mot haesseoyo.", "ar": "لم أستطع أداء الواجب أمس.", "en": "I couldn't do my homework yesterday." },
+      { "ko": "주말에는 공부 안 해요.", "rom": "jumareneun gongbu an haeyo.", "ar": "لا أدرس في عطلة نهاية الأسبوع.", "en": "I don't study on weekends." }
+    ],
+    "mistakes": [
+      {
+        "wrong": "안 공부해요.",
+        "right": "공부 안 해요.",
+        "why": {
+          "ar": "مع الأفعال المكونة من اسم + 하다 يأتي 안 قبل 해요 مباشرة.",
+          "en": "With noun + 하다 verbs, 안 goes directly before 해요."
+        }
+      },
+      {
+        "wrong": "안 있어요.",
+        "right": "없어요.",
+        "why": {
+          "ar": "نفي 있어요 هو 없어요.",
+          "en": "The negative of 있어요 is 없어요."
+        }
+      },
+      {
+        "wrong": "저는 안 학생이에요.",
+        "right": "저는 학생이 아니에요.",
+        "why": {
+          "ar": "الاسم مع 이에요 يُنفى بـ 이/가 아니에요.",
+          "en": "A noun with 이에요 is negated with 이/가 아니에요."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "(لا أحب القهوة) 저는 커피를 ___ 마셔요.", "rom": "jeoneun keopireul ___ masyeoyo.",
+        "options": ["안", "못", "않"], "answer": 0,
+        "why": { "ar": "لا أشربها باختياري، فنستخدم 안.", "en": "I choose not to drink it, so we use 안." }
+      },
+      {
+        "type": "mcq", "q": "(أنا مريض) 오늘 학교에 ___ 가요.", "rom": "oneul hakgyoe ___ gayo.",
+        "options": ["안", "못", "않아요"], "answer": 1,
+        "why": { "ar": "المرض يمنعني من الذهاب، فنستخدم 못 (لا أستطيع).", "en": "Illness prevents me from going, so we use 못 (can't)." }
+      },
+      { "type": "order", "ar": "أنا لا أدرس.", "en": "I don't study.", "tokens": ["해요", "안", "공부"], "answer": "공부 안 해요" },
+      {
+        "type": "translate", "ar": "هذا الطعام ليس حارًّا.", "en": "This food is not spicy.",
+        "answer": "이 음식은 맵지 않아요",
+        "accept": ["이 음식은 맵지 않아요", "이 음식은 안 매워요", "이 음식 안 매워요", "이 음식이 안 매워요", "이 음식이 맵지 않아요", "이 음식 맵지 않아요"]
+      },
+      {
+        "type": "mcq", "q": "(لم أتعلم السباحة) 저는 수영을 ___.", "rom": "jeoneun suyeongeul ___.",
+        "options": ["안 해요", "못 해요", "없어요"], "answer": 1,
+        "why": { "ar": "عدم القدرة يُعبَّر عنه بـ 못.", "en": "Inability is expressed with 못." }
+      },
+      {
+        "type": "translate", "ar": "أنا لا أذهب إلى السوق.", "en": "I don't go to the market.",
+        "answer": "저는 시장에 안 가요",
+        "accept": ["저는 시장에 안 가요", "시장에 안 가요", "저는 시장에 가지 않아요", "시장에 가지 않아요"]
+      }
+    ]
+  },
+  {
+    "id": "politeness",
+    "level": 2,
+    "title": { "ar": "مستويات الأدب في الكلام", "en": "Speech Levels and Politeness" },
+    "pattern": "합니다체 · 해요체 · 반말",
+    "summary": {
+      "ar": "تتغير نهاية الجملة حسب المخاطَب: رسمي 합니다، ومهذب 해요، وغير رسمي 반말.",
+      "en": "Sentence endings change with the listener: formal 합니다, polite 해요 and casual 반말."
+    },
+    "explain": {
+      "ar": [
+        "تتغير نهاية الجملة الكورية حسب مَن تخاطب. وللمبتدئ ثلاثة مستويات أساسية: 합니다체 الرسمي، و 해요체 المهذب اليومي، و 반말 غير الرسمي.",
+        "합니다체: -ㅂ니다/-습니다 للخبر، و -ㅂ니까/-습니까 للسؤال: 갑니다، 먹습니다، 감사합니다. يُستخدم في الأخبار والاجتماعات والخطب، ومن الموظفين إلى الزبائن.",
+        "해요체: -아요/-어요: 가요، 먹어요. وهو الأكثر استخدامًا في الحياة اليومية مع الغرباء والزملاء والأكبر سنًا، مهذب ولطيف. إذا لم تكن متأكدًا فابدأ به دائمًا.",
+        "반말: نحذف 요 في الغالب: 가، 먹어، 고마워. يُستخدم مع الأصدقاء المقربين من العمر نفسه ومع الأطفال والأصغر سنًا في العائلة. واستخدامه مع الغرباء أو الأكبر سنًا قلة احترام، كما نحرص نحن على توقير الكبير."
+      ],
+      "en": [
+        "Korean sentence endings change depending on who you are talking to. Beginners need three basic levels: formal 합니다체, polite everyday 해요체 and casual 반말.",
+        "합니다체: -ㅂ니다/-습니다 for statements and -ㅂ니까/-습니까 for questions: 갑니다, 먹습니다, 감사합니다. Used in news, meetings, speeches, and by staff to customers.",
+        "해요체: -아요/-어요: 가요, 먹어요. The most common level in daily life with strangers, colleagues and elders: polite and friendly. When unsure, always start with it.",
+        "반말: mostly drop the 요: 가, 먹어, 고마워. Used with close friends of the same age, children, and younger family members. Using it with strangers or elders is disrespectful, just as our culture values respecting elders."
+      ]
+    },
+    "examples": [
+      { "ko": "안녕하십니까?", "rom": "annyeonghasimnikka?", "ar": "السلام عليكم / مرحبًا (رسمي).", "en": "Hello. (formal)" },
+      { "ko": "만나서 반갑습니다.", "rom": "mannaseo bangapseumnida.", "ar": "تشرفت بلقائك. (رسمي)", "en": "Nice to meet you. (formal)" },
+      { "ko": "어디에 가요?", "rom": "eodie gayo?", "ar": "إلى أين تذهب؟ (مهذب)", "en": "Where are you going? (polite)" },
+      { "ko": "밥 먹었어?", "rom": "bap meogeosseo?", "ar": "هل أكلت؟ (لصديق)", "en": "Did you eat? (to a friend)" },
+      { "ko": "고마워.", "rom": "gomawo.", "ar": "شكرًا. (لصديق)", "en": "Thanks. (to a friend)" },
+      { "ko": "손님, 주문하시겠습니까?", "rom": "sonnim, jumunhasigetseumnikka?", "ar": "هل تودّ أن تطلب يا سيدي؟", "en": "Sir, would you like to order?" }
+    ],
+    "mistakes": [
+      {
+        "wrong": "선생님, 고마워.",
+        "right": "선생님, 감사합니다.",
+        "why": {
+          "ar": "لا نستخدم 반말 مع المعلم أو الأكبر سنًا.",
+          "en": "Never use 반말 with a teacher or an elder."
+        }
+      },
+      {
+        "wrong": "저는 학생이야.",
+        "right": "저는 학생이에요.",
+        "why": {
+          "ar": "저 كلمة متواضعة مهذبة ولا تجتمع مع نهاية 반말؛ في 반말 نقول 나는 학생이야.",
+          "en": "저 is humble and polite and doesn't mix with a 반말 ending; in 반말 say 나는 학생이야."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "(إلى المعلم) 선생님, ___.", "rom": "seonsaengnim, ___.",
+        "options": ["고마워", "감사합니다", "고맙다"], "answer": 1,
+        "why": { "ar": "مع المعلم نستخدم الصيغة الرسمية المهذبة.", "en": "With a teacher we use the formal polite form." }
+      },
+      {
+        "type": "mcq", "q": "(إلى صديق مقرب) 밥 ___?", "rom": "bap ___?",
+        "options": ["먹었어", "먹었습니까", "드셨습니까"], "answer": 0,
+        "why": { "ar": "مع الصديق المقرب من العمر نفسه نستخدم 반말.", "en": "With a close friend of the same age we use 반말." }
+      },
+      {
+        "type": "mcq", "q": "가다 → 합니다체: ___", "rom": "gada → hamnida-che: ___",
+        "options": ["가요", "가", "갑니다"], "answer": 2,
+        "why": { "ar": "الجذر 가 ينتهي بحرف علة، فنضيف -ㅂ니다: 갑니다.", "en": "The stem 가 ends in a vowel, so add -ㅂ니다: 갑니다." }
+      },
+      {
+        "type": "translate", "ar": "تشرفت بلقائك. (رسمي)", "en": "Nice to meet you. (formal)",
+        "answer": "만나서 반갑습니다",
+        "accept": ["만나서 반갑습니다", "반갑습니다", "처음 뵙겠습니다"]
+      },
+      { "type": "order", "ar": "أنا أذهب إلى المدرسة. (رسمي)", "en": "I go to school. (formal)", "tokens": ["갑니다", "학교에", "저는"], "answer": "저는 학교에 갑니다" },
+      {
+        "type": "translate", "ar": "شكرًا. (لصديق مقرب)", "en": "Thanks. (to a close friend)",
+        "answer": "고마워",
+        "accept": ["고마워"]
+      }
+    ]
+  },
+  {
+    "id": "questions",
+    "level": 2,
+    "title": { "ar": "صياغة الأسئلة", "en": "Asking Questions" },
+    "pattern": "…요? ↗ · 뭐 / 누구 / 어디 / 언제 / 왜 / 어떻게 / 몇 / 얼마",
+    "summary": {
+      "ar": "سؤال نعم/لا برفع نبرة الصوت، وأداة الاستفهام تحلّ محل الكلمة المسؤول عنها.",
+      "en": "Yes/no questions use rising intonation; question words replace the word being asked about."
+    },
+    "explain": {
+      "ar": [
+        "في 해요체 تُكتب جملة الخبر وجملة السؤال بالشكل نفسه، والفرق في نبرة الصوت فقط: 학생이에요. ↘ (هو طالب) و 학생이에요? ↗ (هل هو طالب؟). ولا توجد أداة مثل «هل» العربية.",
+        "أدوات الاستفهام: 뭐 (ماذا)، 누구 (مَن)، 어디 (أين)، 언제 (متى)، 왜 (لماذا)، 어떻게 (كيف)، 몇 (كم - للعدد)، 얼마 (بكم - للسعر). وعلى عكس العربية لا تتصدر أداة الاستفهام الجملة بالضرورة، بل تأخذ مكان الكلمة المسؤول عنها: 이름이 뭐예요? (اسمك ما هو؟).",
+        "الجواب بنعم: 네 أو 예، وبلا: 아니요. و 몇 يأتي قبل وحدة العدّ: 몇 시 (كم الساعة)، 몇 살 (كم العمر)، 몇 명 (كم شخصًا). أما السعر فنسأل عنه بـ 얼마예요؟ (بكم؟)."
+      ],
+      "en": [
+        "In 해요체 a statement and a question are written the same way; only the intonation differs: 학생이에요. ↘ (he is a student) vs 학생이에요? ↗ (is he a student?). There is no word like Arabic «هل».",
+        "Question words: 뭐 (what), 누구 (who), 어디 (where), 언제 (when), 왜 (why), 어떻게 (how), 몇 (how many), 얼마 (how much - price). Unlike Arabic, the question word doesn't have to start the sentence; it takes the place of the word being asked about: 이름이 뭐예요? (Your name is what?).",
+        "Answer yes with 네 or 예, and no with 아니요. 몇 comes before a counter: 몇 시 (what time), 몇 살 (how old), 몇 명 (how many people). For prices ask 얼마예요? (how much?)."
+      ]
+    },
+    "examples": [
+      { "ko": "이름이 뭐예요?", "rom": "ireumi mwoyeyo?", "ar": "ما اسمك؟", "en": "What is your name?" },
+      { "ko": "화장실이 어디예요?", "rom": "hwajangsiri eodiyeyo?", "ar": "أين الحمّام؟", "en": "Where is the restroom?" },
+      { "ko": "저 사람은 누구예요?", "rom": "jeo sarameun nuguyeyo?", "ar": "مَن ذلك الشخص؟", "en": "Who is that person?" },
+      { "ko": "생일이 언제예요?", "rom": "saengiri eonjeyeyo?", "ar": "متى عيد ميلادك؟", "en": "When is your birthday?" },
+      { "ko": "이거 얼마예요?", "rom": "igeo eolmayeyo?", "ar": "بكم هذا؟", "en": "How much is this?" },
+      { "ko": "왜 한국어를 배워요?", "rom": "wae hangugeoreul baewoyo?", "ar": "لماذا تتعلم الكورية؟", "en": "Why are you learning Korean?" }
+    ],
+    "mistakes": [
+      {
+        "wrong": "뭐 이름이에요?",
+        "right": "이름이 뭐예요?",
+        "why": {
+          "ar": "أداة الاستفهام تأخذ مكان الجواب، وهنا في آخر الجملة: 이름이 뭐예요؟",
+          "en": "The question word sits where the answer would be, here at the end: 이름이 뭐예요?"
+        }
+      },
+      {
+        "wrong": "이거 몇이에요? (عن السعر)",
+        "right": "이거 얼마예요?",
+        "why": {
+          "ar": "للسؤال عن السعر نستخدم 얼마، أما 몇 فللعدد مع وحدة عدّ.",
+          "en": "Use 얼마 for prices; 몇 is for counting with a counter."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "화장실이 ___예요?", "rom": "hwajangsiri ___yeyo?",
+        "options": ["어디", "누구", "언제"], "answer": 0,
+        "why": { "ar": "نسأل عن المكان بـ 어디 (أين).", "en": "We ask about place with 어디 (where)." }
+      },
+      {
+        "type": "mcq", "q": "(السعر) 이 가방은 ___예요?", "rom": "i gabangeun ___yeyo?",
+        "options": ["몇", "얼마", "뭐"], "answer": 1,
+        "why": { "ar": "السؤال عن السعر بـ 얼마.", "en": "Price questions use 얼마." }
+      },
+      { "type": "order", "ar": "ما اسمك؟", "en": "What is your name?", "tokens": ["뭐예요", "이름이"], "answer": "이름이 뭐예요" },
+      {
+        "type": "translate", "ar": "بكم هذا؟", "en": "How much is this?",
+        "answer": "이거 얼마예요",
+        "accept": ["이거 얼마예요", "이것은 얼마예요", "이건 얼마예요", "이거는 얼마예요", "얼마예요"]
+      },
+      {
+        "type": "mcq", "q": "생일이 ___예요? — 5월 3일이에요.", "rom": "saengiri ___yeyo? — owol samirieyo.",
+        "options": ["어디", "왜", "언제"], "answer": 2,
+        "why": { "ar": "الجواب تاريخ، فالسؤال بـ 언제 (متى).", "en": "The answer is a date, so the question uses 언제 (when)." }
+      },
+      {
+        "type": "translate", "ar": "مَن ذلك الشخص؟", "en": "Who is that person?",
+        "answer": "저 사람은 누구예요",
+        "accept": ["저 사람은 누구예요", "저 사람 누구예요", "저 사람이 누구예요", "저분은 누구세요", "저분은 누구예요", "저분이 누구세요"]
+      }
+    ]
+  },
+  {
+    "id": "sentence-building",
+    "level": 2,
+    "title": { "ar": "ربط الجمل وبناء جمل أطول", "en": "Connecting and Building Longer Sentences" },
+    "pattern": "A-고 B · 그리고 · 그런데 / 하지만 · 그래서",
+    "summary": {
+      "ar": "نربط الجمل بـ 그리고 و 하지만 و 그래서، ونصل فعلين في جملة واحدة بـ -고.",
+      "en": "Link sentences with 그리고, 하지만 and 그래서, and join two clauses in one sentence with -고."
+    },
+    "explain": {
+      "ar": [
+        "أدوات الربط تأتي في بداية الجملة الثانية: 그리고 (و / ثم)، 하지만 (لكن - أكثر رسمية)، 그런데 (لكن / بالمناسبة - شائعة في الكلام)، 그래서 (لذلك).",
+        "اللاحقة -고 تربط جملتين في جملة واحدة بمعنى «و» أو «ثم»، وتُضاف إلى جذر الفعل الأول: 밥을 먹고 학교에 가요 (آكل ثم أذهب إلى المدرسة)، 이 식당은 싸고 맛있어요 (هذا المطعم رخيص ولذيذ). ويظهر الزمن عادةً في الفعل الأخير فقط.",
+        "في العربية نكرر «و» كثيرًا بين الجمل، أما الكورية فتفضّل -고 داخل الجملة و 그리고 بين جملتين منفصلتين. ولبناء جملة أطول رتّب العناصر هكذا: الزمن ثم مَن معك ثم المكان ثم المفعول به ثم الفعل: 주말에 친구하고 공원에서 축구를 했어요."
+      ],
+      "en": [
+        "Connectors start the second sentence: 그리고 (and / and then), 하지만 (but - more formal), 그런데 (but / by the way - common in speech), 그래서 (so / therefore).",
+        "The ending -고 joins two clauses into one sentence, meaning \"and\" or \"and then\"; attach it to the first verb's stem: 밥을 먹고 학교에 가요 (I eat and then go to school), 이 식당은 싸고 맛있어요 (this restaurant is cheap and tasty). Tense usually appears only on the last verb.",
+        "Arabic repeats «و» a lot between clauses; Korean prefers -고 inside a sentence and 그리고 between two separate sentences. To build a longer sentence, order the parts: time, then company, then place, then object, then verb: 주말에 친구하고 공원에서 축구를 했어요."
+      ]
+    },
+    "examples": [
+      { "ko": "저는 아침을 먹고 학교에 가요.", "rom": "jeoneun achimeul meokgo hakgyoe gayo.", "ar": "أتناول الفطور ثم أذهب إلى المدرسة.", "en": "I eat breakfast and then go to school." },
+      { "ko": "이 식당은 싸고 맛있어요.", "rom": "i sikdangeun ssago masisseoyo.", "ar": "هذا المطعم رخيص ولذيذ.", "en": "This restaurant is cheap and tasty." },
+      { "ko": "한국어는 어려워요. 하지만 재미있어요.", "rom": "hangugeoneun eoryeowoyo. hajiman jaemiisseoyo.", "ar": "الكورية صعبة، لكنها ممتعة.", "en": "Korean is difficult, but it's fun." },
+      { "ko": "비가 와요. 그래서 집에 있어요.", "rom": "biga wayo. geuraeseo jibe isseoyo.", "ar": "إنها تمطر، لذلك أنا في البيت.", "en": "It's raining, so I'm staying home." },
+      { "ko": "저는 커피를 좋아해요. 그리고 차도 좋아해요.", "rom": "jeoneun keopireul joahaeyo. geurigo chado joahaeyo.", "ar": "أحب القهوة، وأحب الشاي أيضًا.", "en": "I like coffee. And I like tea too." },
+      { "ko": "주말에 친구하고 공원에서 축구를 했어요.", "rom": "jumare chinguhago gongwoneseo chukgureul haesseoyo.", "ar": "لعبتُ كرة القدم مع صديقي في الحديقة في عطلة نهاية الأسبوع.", "en": "On the weekend I played soccer with a friend in the park." }
+    ],
+    "mistakes": [
+      {
+        "wrong": "밥을 먹어고 가요.",
+        "right": "밥을 먹고 가요.",
+        "why": {
+          "ar": "-고 تُضاف إلى الجذر مباشرة (먹-)، لا إلى صيغة 먹어.",
+          "en": "-고 attaches directly to the stem (먹-), not to 먹어."
+        }
+      },
+      {
+        "wrong": "비가 와요. 하지만 집에 있어요.",
+        "right": "비가 와요. 그래서 집에 있어요.",
+        "why": {
+          "ar": "الجملة الثانية نتيجة للأولى، فنستخدم 그래서 (لذلك) لا 하지만 (لكن).",
+          "en": "The second sentence is a result of the first, so use 그래서 (so), not 하지만 (but)."
+        }
+      }
+    ],
+    "exercises": [
+      {
+        "type": "mcq", "q": "비가 와요. ___ 우산을 사요.", "rom": "biga wayo. ___ usaneul sayo.",
+        "options": ["그래서", "하지만", "그리고"], "answer": 0,
+        "why": { "ar": "شراء المظلة نتيجة للمطر، فنستخدم 그래서.", "en": "Buying an umbrella is the result of the rain, so we use 그래서." }
+      },
+      {
+        "type": "mcq", "q": "한국어는 어려워요. ___ 재미있어요.", "rom": "hangugeoneun eoryeowoyo. ___ jaemiisseoyo.",
+        "options": ["그래서", "하지만", "그리고"], "answer": 1,
+        "why": { "ar": "«صعبة» و«ممتعة» فكرتان متقابلتان، فنستخدم 하지만.", "en": "\"Difficult\" and \"fun\" contrast, so we use 하지만." }
+      },
+      { "type": "order", "ar": "آكل ثم أذهب إلى المدرسة.", "en": "I eat and then go to school.", "tokens": ["가요", "학교에", "먹고", "밥을"], "answer": "밥을 먹고 학교에 가요" },
+      {
+        "type": "translate", "ar": "هذا المطعم رخيص ولذيذ.", "en": "This restaurant is cheap and tasty.",
+        "answer": "이 식당은 싸고 맛있어요",
+        "accept": ["이 식당은 싸고 맛있어요", "이 식당 싸고 맛있어요", "이 식당이 싸고 맛있어요", "이 음식점은 싸고 맛있어요"]
+      },
+      {
+        "type": "mcq", "q": "아침을 먹___ 학교에 가요.", "rom": "achimeul meok___ hakgyoe gayo.",
+        "options": ["어요", "지", "고"], "answer": 2,
+        "why": { "ar": "-고 تربط الفعلين بمعنى «ثم».", "en": "-고 links the two actions, meaning \"and then\"." }
+      },
+      { "type": "order", "ar": "أدرس ثم أنام.", "en": "I study and then sleep.", "tokens": ["자요", "공부하고"], "answer": "공부하고 자요" }
+    ]
+  }
+]

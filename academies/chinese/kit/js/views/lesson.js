@@ -67,12 +67,12 @@ export async function render(main, [id]) {
   learn.addEventListener("click", (e) => { const s = e.target.closest("[data-say]"); if (s) say(s.dataset.say); });
 
   const tabs = main.querySelectorAll("[data-tab]");
-  const show = (tab) => {
+  const show = async (tab) => {
     tabs.forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === tab));
     learn.hidden = tab !== "learn";
     practice.hidden = tab !== "practice";
     if (tab === "practice") {
-      const qs = makeQs();
+      const qs = await makeQs(); // modules may build questions asynchronously
       if (!qs.length) { practice.innerHTML = `<div class="empty">${t("noItems")}<br><button class="btn small" id="mark" style="margin-top:12px">${t("markDone")}</button></div>`;
         $("#mark", practice).onclick = () => { store.completeLesson(l.id, 1); render(main, [id]); }; return; }
       run(practice, qs, {
