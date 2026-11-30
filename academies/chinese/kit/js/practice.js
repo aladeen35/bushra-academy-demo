@@ -111,7 +111,7 @@ const KINDS = {
     const tgt = !x.plain && typeof x.options[0] === "string"; // options written in the target language
     const opts = x.options.map((o) => (typeof o === "string" ? o : L(o)));
     const qtext = typeof x.q === "string" ? `<div class="tl xl" lang="${A.langTag}">${esc(x.q)}</div>` : `<p class="q-prompt">${esc(L(x.q))}</p>`;
-    choose(body, `<h3>${x.plain ? t("comprehension") : t("chooseTerm")}</h3>${qtext}${x.py ? `<div class="reading">${esc(x.py)}</div>` : ""}`,
+    choose(body, `<h3>${x.plain ? t("comprehension") : t("chooseTerm")}</h3>${qtext}${x.py || x.rom ? `<div class="reading">${esc(x.py || x.rom)}</div>` : ""}`,
       opts, x.answer, answer, (o) => (tgt ? `<span lang="${A.langTag}" class="tl lg">${esc(o)}</span>` : esc(o)));
   },
   order(body, q, answer) {

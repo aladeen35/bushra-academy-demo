@@ -21,7 +21,7 @@ export function dialogueBody(root, d) {
     <div class="dialogue">${d.lines.map((l, i) => {
       const p = d.people[l.who];
       return `<div class="bubble ${l.who === "A" ? "a" : "b"}" data-i="${i}">
-        <div class="who"><span lang="${A.langTag}">${esc(p.name)}</span> <span class="small muted">${esc(p.py || "")}</span></div>
+        <div class="who"><span lang="${A.langTag}">${esc(p.name)}</span> <span class="small muted">${esc(p.py || p.rom || "")}</span></div>
         <div class="row" style="flex-wrap:nowrap;align-items:flex-start;gap:8px">
           <div style="flex:1;min-width:0"><div class="tl sent-t" lang="${A.langTag}">${esc(termOf(l))}</div>
           <div class="reading">${esc(readingOf(l))}</div><div class="small muted">${esc(meaning(l))}</div></div>

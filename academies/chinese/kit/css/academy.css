@@ -151,7 +151,23 @@ textarea.code { font-family: ui-monospace, monospace; font-size: 0.8rem; min-hei
 .chart button { display: grid; justify-items: center; gap: 2px; min-height: 84px; padding: 8px 4px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; }
 .chart button b { font-family: var(--reading); font-size: 1.35rem; color: var(--accent); direction: ltr; }
 .chart button .tl { font-size: 1.1rem; }
-.chart button:hover { border-color: var(--red); }
+.chart button:hover, .chart a:hover { border-color: var(--red); }
+.chart a { display: grid; justify-items: center; gap: 2px; min-height: 84px; padding: 8px 4px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); text-decoration: none; }
+.chart a b { font-family: var(--reading); color: var(--accent); direction: ltr; }
+/* letter pages (alphabet academies) */
+.letter-hero { text-align: center; display: grid; gap: 12px; }
+.letter-big { font-family: var(--tl-display); font-size: clamp(5rem, 26vw, 9rem); line-height: 1.1; color: var(--red); text-align: center; }
+.letter-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.letter-facts > div { display: grid; gap: 2px; padding: 10px; border-radius: 12px; background: var(--paper-2); }
+.jamo-anim { display: grid; place-items: center; color: var(--ink); margin: 8px 0; }
+.jamo-svg .stroke { color: var(--red); }
+@keyframes jamo-draw { to { stroke-dashoffset: 0; } }
+canvas.trace { width: 220px; height: 220px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); touch-action: none; display: block; margin: 8px auto; }
+.builder { text-align: center; display: grid; gap: 8px; margin: 14px 0; }
+.builder select { min-width: 90px; font-size: 1.3rem; }
+.pron-table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+.pron-table th, .pron-table td { padding: 10px 8px; border-bottom: 1px solid var(--line); text-align: start; vertical-align: middle; }
+.pron-table td:last-child { white-space: nowrap; }
 .rule { padding: 14px 16px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); margin-bottom: 12px; }
 .rule h3 { margin: 0 0 6px; font-size: 1.05rem; }
 .tone-card { display: grid; grid-template-columns: 96px 1fr; gap: 14px; align-items: center; padding: 14px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); margin-bottom: 10px; }
