@@ -7,13 +7,12 @@
       "id": "jamkkanmanyo",
       "ko": "잠깐만요",
       "rom": "jamkkanmanyo",
-      "pron": "[잠깐만뇨]",
       "ar_say": "جامْكانمانْيو",
       "ar": "لحظة من فضلك",
       "en": "just a moment, please",
       "pos": "expression",
       "level": 1,
-      "note_ar": "لطلب الانتظار قليلًا أو لطلب المرور بين الناس. ينطقها كثيرون [잠깐마뇨] أيضًا.",
+      "note_ar": "لطلب الانتظار قليلًا أو لطلب المرور بين الناس. في الكلام تُسمع غالبًا [잠깐만뇨] أو [잠깐마뇨].",
       "ex": {"ko": "잠깐만요, 같이 가요!", "rom": "jamkkanmanyo, gachi gayo!", "ar": "لحظة، لنذهب معًا!", "en": "Wait a moment, let's go together!"}
     },
     {
@@ -81,7 +80,7 @@
       "id": "cheoncheonhimalhaejuseyo",
       "ko": "천천히 말해 주세요",
       "rom": "cheoncheonhi malhae juseyo",
-      "ar_say": "تشونتشوني مالهَ جوسيو",
+      "ar_say": "تشونتشونهي مالهَ جوسيو",
       "ar": "تكلّم ببطء من فضلك",
       "en": "Please speak slowly",
       "pos": "phrase",

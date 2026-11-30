@@ -1,0 +1,333 @@
+[
+  {
+    "id": "plain-aspirated-tense",
+    "title": { "ar": "اللين والمنفوخ والمشدد", "en": "Plain, aspirated and tense consonants" },
+    "summary": { "ar": "خمسة أصوات كورية لكل منها ثلاث صور تغيّر المعنى: ㄱ/ㅋ/ㄲ، ㄷ/ㅌ/ㄸ، ㅂ/ㅍ/ㅃ، ㅈ/ㅊ/ㅉ، ㅅ/ㅆ.", "en": "Korean has sets of consonants that differ only in breath and tension, and the difference changes meaning: ㄱ/ㅋ/ㄲ, ㄷ/ㅌ/ㄸ, ㅂ/ㅍ/ㅃ, ㅈ/ㅊ/ㅉ, ㅅ/ㅆ." },
+    "explain": {
+      "ar": [
+        "في العربية نفرّق بين الأصوات بالجهر والهمس (د/ت) وبالتفخيم (ت/ط). أما الكورية فتفرّق بطريقة أخرى: كمية الهواء الخارج وشدّة عضلات الحلق.",
+        "اللين (ㄱ ㄷ ㅂ ㅈ ㅅ): نفَس خفيف ونغمة الصائت بعده منخفضة قليلًا، ويصبح مجهورًا بين صائتين. المنفوخ (ㅋ ㅌ ㅍ ㅊ): دفعة هواء قوية واضحة، ونغمة الصائت بعده مرتفعة. المشدد (ㄲ ㄸ ㅃ ㅉ ㅆ): حلق مشدود ولا هواء تقريبًا، ونغمة مرتفعة.",
+        "اختبار الورقة: أمسك ورقة رقيقة أمام فمك. مع المنفوخ تتحرك بقوة، ومع اللين تتحرك قليلًا، ومع المشدد لا تتحرك. لاحظ أيضًا أن الكتابة اللاتينية تميّزها: g/k/kk، d/t/tt، b/p/pp، j/ch/jj، s/ss."
+      ],
+      "en": [
+        "Arabic distinguishes sounds by voicing (د/ت) and emphasis (ت/ط). Korean uses a different contrast: the amount of breath and the tension of the throat.",
+        "Plain (ㄱ ㄷ ㅂ ㅈ ㅅ): light breath, the following vowel starts slightly lower in pitch, and the consonant becomes voiced between vowels. Aspirated (ㅋ ㅌ ㅍ ㅊ): a strong, clear puff of air and a higher pitch. Tense (ㄲ ㄸ ㅃ ㅉ ㅆ): a tight throat, almost no air, and a higher pitch.",
+        "The paper test: hold a thin sheet of paper in front of your mouth. Aspirated sounds move it strongly, plain sounds a little, tense sounds not at all. Romanization also marks the contrast: g/k/kk, d/t/tt, b/p/pp, j/ch/jj, s/ss."
+      ]
+    },
+    "examples": [
+      { "ko": "달", "pron": "[달]", "rom": "dal", "ar": "قمر" },
+      { "ko": "탈", "pron": "[탈]", "rom": "tal", "ar": "قناع" },
+      { "ko": "딸", "pron": "[딸]", "rom": "ttal", "ar": "ابنة" },
+      { "ko": "불", "pron": "[불]", "rom": "bul", "ar": "نار" },
+      { "ko": "풀", "pron": "[풀]", "rom": "pul", "ar": "عشب" },
+      { "ko": "뿔", "pron": "[뿔]", "rom": "ppul", "ar": "قرن" }
+    ],
+    "drill": [
+      { "ko": "딸", "options": ["[달]", "[딸]", "[탈]"], "answer": 1 },
+      { "ko": "풀", "options": ["[풀]", "[불]", "[뿔]"], "answer": 0 },
+      { "ko": "짜다", "options": ["[자다]", "[차다]", "[짜다]"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "aspiration",
+    "title": { "ar": "التنفيس (격음화)", "en": "Aspiration (격음화)" },
+    "summary": { "ar": "إذا التقت ㅎ مع ㄱ أو ㄷ أو ㅂ أو ㅈ اندمجتا في حرف منفوخ: ㅋ ㅌ ㅍ ㅊ.", "en": "When ㅎ meets ㄱ, ㄷ, ㅂ or ㅈ, they merge into the aspirated ㅋ, ㅌ, ㅍ or ㅊ." },
+    "explain": {
+      "ar": [
+        "الهاء صوت نفَس، فإذا جاورت حرفًا لينًا أعطته نفَسها فصار منفوخًا. الاتجاه الأول: ㅎ في الباتشيم ثم ㄱ ㄷ ㅈ: 좋고 [조코]، 좋다 [조타]، 좋지 [조치]. وكذلك بعد ㄶ وㅀ: 많다 [만타]، 싫다 [실타].",
+        "الاتجاه الثاني: باتشيم ㄱ ㄷ ㅂ ㅈ ثم مقطع يبدأ بـ ㅎ: 축하 [추카]، 입학 [이팍]، 잡히다 [자피다].",
+        "ملاحظة عن الكتابة اللاتينية: الحروف المنفوخة الناتجة تُكتب في الأفعال (좋다 jota، 잡히다 japida)، لكن في الأسماء يبقى حرف h مكتوبًا حسب قواعد الكتابة الرسمية: 축하 chukha، 입학 iphak، مع أن النطق [추카] و[이팍]."
+      ],
+      "en": [
+        "ㅎ is a breath sound, so when it touches a plain consonant it gives it its breath and the result is aspirated. Direction one: ㅎ in the batchim followed by ㄱ ㄷ ㅈ: 좋고 [조코], 좋다 [조타], 좋지 [조치]. The same happens after ㄶ and ㅀ: 많다 [만타], 싫다 [실타].",
+        "Direction two: a batchim ㄱ ㄷ ㅂ ㅈ followed by a syllable starting with ㅎ: 축하 [추카], 입학 [이팍], 잡히다 [자피다].",
+        "A note on romanization: RR writes the resulting aspirate in verbs (좋다 jota, 잡히다 japida), but in nouns it keeps the h: 축하 chukha, 입학 iphak, even though they sound [추카] and [이팍]."
+      ]
+    },
+    "examples": [
+      { "ko": "좋다", "pron": "[조타]", "rom": "jota", "ar": "جيد" },
+      { "ko": "좋고", "pron": "[조코]", "rom": "joko", "ar": "جيد و…" },
+      { "ko": "많다", "pron": "[만타]", "rom": "manta", "ar": "كثير" },
+      { "ko": "축하", "pron": "[추카]", "rom": "chukha", "ar": "تهنئة" },
+      { "ko": "입학", "pron": "[이팍]", "rom": "iphak", "ar": "الالتحاق بالمدرسة" },
+      { "ko": "잡히다", "pron": "[자피다]", "rom": "japida", "ar": "يُمسَك" }
+    ],
+    "drill": [
+      { "ko": "좋다", "options": ["[조타]", "[좋다]", "[조다]"], "answer": 0 },
+      { "ko": "축하", "options": ["[추가]", "[추카]", "[축하]"], "answer": 1 },
+      { "ko": "많고", "options": ["[만고]", "[마노]", "[만코]"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "batchim-7",
+    "title": { "ar": "أصوات الباتشيم السبعة", "en": "The seven final sounds" },
+    "summary": { "ar": "كل الصوامت في آخر المقطع تُنطق بواحد من سبعة أصوات فقط: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ.", "en": "Every consonant at the end of a syllable is pronounced as one of only seven sounds: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ." },
+    "explain": {
+      "ar": [
+        "في آخر المقطع لا يُطلق الهواء، لذلك يختفي الفرق بين اللين والمنفوخ والمشدد، ويختفي صوت الاحتكاك في ㅅ ㅈ ㅊ ㅎ. النتيجة سبعة أصوات فقط.",
+        "المجموعات: ㄱ ㅋ ㄲ ← [ㄱ]. ㄷ ㅌ ㅅ ㅆ ㅈ ㅊ ㅎ ← [ㄷ]. ㅂ ㅍ ← [ㅂ]. أما ㄴ ㄹ ㅁ ㅇ فتبقى كما هي.",
+        "هذا يعني أن كلمات مختلفة في الكتابة قد تُنطق بالشكل نفسه وحدها: 낫 «منجل» و낮 «نهار» و낯 «وجه» كلها [낟]. الفرق يظهر فقط عند الوصل مع صائت: 낮에 [나제]."
+      ],
+      "en": [
+        "At the end of a syllable the air is not released, so the plain/aspirated/tense contrast disappears, and so does the friction of ㅅ ㅈ ㅊ ㅎ. The result is just seven sounds.",
+        "Groups: ㄱ ㅋ ㄲ → [ㄱ]. ㄷ ㅌ ㅅ ㅆ ㅈ ㅊ ㅎ → [ㄷ]. ㅂ ㅍ → [ㅂ]. ㄴ ㄹ ㅁ ㅇ stay as they are.",
+        "So words spelled differently can sound identical on their own: 낫 'sickle', 낮 'daytime' and 낯 'face' are all [낟]. The difference only returns when a vowel follows: 낮에 [나제]."
+      ]
+    },
+    "examples": [
+      { "ko": "부엌", "pron": "[부억]", "rom": "bueok", "ar": "مطبخ" },
+      { "ko": "밖", "pron": "[박]", "rom": "bak", "ar": "خارج" },
+      { "ko": "옷", "pron": "[옫]", "rom": "ot", "ar": "ملابس" },
+      { "ko": "꽃", "pron": "[꼳]", "rom": "kkot", "ar": "زهرة" },
+      { "ko": "낮", "pron": "[낟]", "rom": "nat", "ar": "نهار" },
+      { "ko": "앞", "pron": "[압]", "rom": "ap", "ar": "أمام" }
+    ],
+    "drill": [
+      { "ko": "옷", "options": ["[옷]", "[옫]", "[오스]"], "answer": 1 },
+      { "ko": "앞", "options": ["[압]", "[아프]", "[암]"], "answer": 0 },
+      { "ko": "꽃", "options": ["[꼬치]", "[꼭]", "[꼳]"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "linking",
+    "title": { "ar": "الوصل (연음)", "en": "Linking (연음)" },
+    "summary": { "ar": "إذا تلا الباتشيمَ مقطعٌ يبدأ بـ ㅇ الصامت، انتقل الباتشيم إلى ذلك المقطع ونُطق معه.", "en": "When a batchim is followed by a syllable starting with silent ㅇ, the batchim moves over and is pronounced with that syllable." },
+    "explain": {
+      "ar": [
+        "الكورية تحب أن يبدأ المقطع بصامت. فإذا جاء بعد الباتشيم صائت، ينتقل الباتشيم ليملأ مكان ㅇ الصامت: 음악 تُنطق [으막] لا «أُم-أك».",
+        "عند الوصل يرجع الصوت الأصلي للباتشيم: 옷 [옫] لكن 옷이 [오시]، و꽃 [꼳] لكن 꽃이 [꼬치]. والقاعدة نفسها تحدث بين الكلمة وأداتها: 책을 [채글]، 이름이 [이르미].",
+        "استثناءان: ㅇ في آخر المقطع لا ينتقل لأنه صوت «نغ» (강아지 [강아지])، وㅎ يسقط ولا ينتقل (좋아요 [조아요]). ومع الباتشيم المزدوج ينتقل الحرف الثاني فقط: 읽어요 [일거요]."
+      ],
+      "en": [
+        "Korean likes every syllable to start with a consonant. When a vowel follows a batchim, the batchim moves over to fill the silent ㅇ slot: 음악 is said [으막], not 'eum-ak'.",
+        "When linking, the batchim's original sound comes back: 옷 [옫] but 옷이 [오시]; 꽃 [꼳] but 꽃이 [꼬치]. It also happens between a word and its particle: 책을 [채글], 이름이 [이르미].",
+        "Two exceptions: final ㅇ does not move because it is 'ng' (강아지 [강아지]), and ㅎ drops instead of moving (좋아요 [조아요]). With a double batchim only the second consonant moves: 읽어요 [일거요]."
+      ]
+    },
+    "examples": [
+      { "ko": "음악", "pron": "[으막]", "rom": "eumak", "ar": "موسيقى" },
+      { "ko": "한국어", "pron": "[한구거]", "rom": "hangugeo", "ar": "اللغة الكورية" },
+      { "ko": "단어", "pron": "[다너]", "rom": "daneo", "ar": "كلمة، مفردة" },
+      { "ko": "일요일", "pron": "[이료일]", "rom": "iryoil", "ar": "الأحد" },
+      { "ko": "책을", "pron": "[채글]", "rom": "chaegeul", "ar": "الكتابَ (مفعول به)" },
+      { "ko": "옷이", "pron": "[오시]", "rom": "osi", "ar": "الملابسُ (فاعل)" }
+    ],
+    "drill": [
+      { "ko": "한국어", "options": ["[한구거]", "[한국어]", "[항구거]"], "answer": 0 },
+      { "ko": "음악", "options": ["[음악]", "[으막]", "[은악]"], "answer": 1 },
+      { "ko": "일요일", "options": ["[일요일]", "[이욜일]", "[이료일]"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "nasalization",
+    "title": { "ar": "التأنيف (비음화)", "en": "Nasalization (비음화)" },
+    "summary": { "ar": "الباتشيم [ㄱ ㄷ ㅂ] قبل ㄴ أو ㅁ يتحوّل إلى صوت أنفي [ㅇ ㄴ ㅁ].", "en": "A batchim sounding [ㄱ ㄷ ㅂ] before ㄴ or ㅁ turns into the nasal [ㅇ ㄴ ㅁ]." },
+    "explain": {
+      "ar": [
+        "عندما يأتي صوت أنفي (ㄴ أو ㅁ) بعد باتشيم وقفي، يتأثر الباتشيم ويصبح أنفيًا من المخرج نفسه: [ㄱ] ← [ㅇ]، [ㄷ] ← [ㄴ]، [ㅂ] ← [ㅁ].",
+        "أشهر مثال تسمعه كل يوم: 합니다 [함니다] و감사합니다 [감사함니다] و입니다 [임니다]. ومثله 국물 [궁물]، 작년 [장년]، 거짓말 [거진말].",
+        "وقاعدة قريبة: ㄹ بعد ㅁ أو ㅇ تُنطق [ㄴ]: 정류장 [정뉴장]، 종로 [종노]. الكتابة اللاتينية تتبع النطق هنا: gamsahamnida، gungmul، jeongnyujang."
+      ],
+      "en": [
+        "When a nasal (ㄴ or ㅁ) follows a stop batchim, the batchim becomes the nasal made in the same place: [ㄱ] → [ㅇ], [ㄷ] → [ㄴ], [ㅂ] → [ㅁ].",
+        "The example you will hear every day: 합니다 [함니다], 감사합니다 [감사함니다], 입니다 [임니다]. Likewise 국물 [궁물], 작년 [장년], 거짓말 [거진말].",
+        "A related rule: ㄹ after ㅁ or ㅇ is pronounced [ㄴ]: 정류장 [정뉴장], 종로 [종노]. RR follows the pronunciation here: gamsahamnida, gungmul, jeongnyujang."
+      ]
+    },
+    "examples": [
+      { "ko": "합니다", "pron": "[함니다]", "rom": "hamnida", "ar": "يفعل (صيغة رسمية)" },
+      { "ko": "감사합니다", "pron": "[감사함니다]", "rom": "gamsahamnida", "ar": "شكرًا" },
+      { "ko": "국물", "pron": "[궁물]", "rom": "gungmul", "ar": "مرق" },
+      { "ko": "작년", "pron": "[장년]", "rom": "jangnyeon", "ar": "العام الماضي" },
+      { "ko": "거짓말", "pron": "[거진말]", "rom": "geojinmal", "ar": "كذب" },
+      { "ko": "정류장", "pron": "[정뉴장]", "rom": "jeongnyujang", "ar": "موقف الحافلات" }
+    ],
+    "drill": [
+      { "ko": "박물관", "options": ["[방물관]", "[박물관]", "[밤물관]"], "answer": 0 },
+      { "ko": "입니다", "options": ["[입니다]", "[임니다]", "[인니다]"], "answer": 1 },
+      { "ko": "십만", "options": ["[십만]", "[씹만]", "[심만]"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "liquidization",
+    "title": { "ar": "الإلحاق باللام (유음화)", "en": "Liquidization (유음화)" },
+    "summary": { "ar": "إذا التقت ㄴ وㄹ بأي ترتيب، تُنطق النون لامًا: [ㄹㄹ].", "en": "When ㄴ and ㄹ meet in either order, the ㄴ is pronounced as ㄹ: [ㄹㄹ]." },
+    "explain": {
+      "ar": [
+        "يصعب على اللسان الكوري نطق ㄴ وㄹ متجاورتين، فتتحول النون إلى لام: ㄴ + ㄹ ← [ㄹㄹ] كما في 신라 [실라]، وㄹ + ㄴ ← [ㄹㄹ] كما في 설날 [설랄].",
+        "يشبه هذا ما يحدث في العربية عند إدغام النون في اللام: «مِن لَدُنه» تُقرأ «مِلَّدُنه». فالفكرة مألوفة للمتعلم العربي.",
+        "استثناء: في بعض الكلمات المركّبة التي تنتهي بلاحقة تبدأ بـ ㄹ تتحول ㄹ إلى [ㄴ] بدلًا من ذلك: 의견란 [의견난]، 생산량 [생산냥]. تعلّمها كلمة كلمة."
+      ],
+      "en": [
+        "Korean speakers find ㄴ next to ㄹ awkward, so the ㄴ becomes ㄹ: ㄴ + ㄹ → [ㄹㄹ] as in 신라 [실라], and ㄹ + ㄴ → [ㄹㄹ] as in 설날 [설랄].",
+        "This resembles Arabic assimilation of nun into lam (as in Quranic recitation, where من لدنه is read 'milladunhu'), so the idea feels familiar to Arabic speakers.",
+        "Exception: in some compounds ending in a suffix that starts with ㄹ, the ㄹ becomes [ㄴ] instead: 의견란 [의견난], 생산량 [생산냥]. Learn these word by word."
+      ]
+    },
+    "examples": [
+      { "ko": "신라", "pron": "[실라]", "rom": "Silla", "ar": "مملكة شيلا" },
+      { "ko": "연락", "pron": "[열락]", "rom": "yeollak", "ar": "اتصال، تواصل" },
+      { "ko": "설날", "pron": "[설랄]", "rom": "Seollal", "ar": "رأس السنة الكورية" },
+      { "ko": "편리", "pron": "[펼리]", "rom": "pyeolli", "ar": "راحة، سهولة" },
+      { "ko": "한글날", "pron": "[한글랄]", "rom": "Hangeullal", "ar": "يوم الهانغول" },
+      { "ko": "실내", "pron": "[실래]", "rom": "sillae", "ar": "داخل المبنى" }
+    ],
+    "drill": [
+      { "ko": "연락", "options": ["[연락]", "[열락]", "[연낙]"], "answer": 1 },
+      { "ko": "설날", "options": ["[설랄]", "[설날]", "[선날]"], "answer": 0 },
+      { "ko": "편리", "options": ["[편니]", "[편리]", "[펼리]"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "palatalization",
+    "title": { "ar": "التغوير (구개음화)", "en": "Palatalization (구개음화)" },
+    "summary": { "ar": "الباتشيم ㄷ أو ㅌ قبل 이 يُنطق [ㅈ] أو [ㅊ]: 같이 [가치].", "en": "A batchim ㄷ or ㅌ before 이 is pronounced [ㅈ] or [ㅊ]: 같이 [가치]." },
+    "explain": {
+      "ar": [
+        "عندما يأتي الباتشيم ㄷ أو ㅌ قبل المقطع 이 (أو 히)، لا يُنطق «دي» أو «تي»، بل يتحوّل إلى [지] أو [치]، لأن صوت «إي» يسحب اللسان نحو سقف الحلق.",
+        "ㄷ + 이 ← [지]: 굳이 [구지]، 해돋이 [해도지]، 맏이 [마지]. ㅌ + 이 ← [치]: 같이 [가치]، 붙이다 [부치다]. ㄷ + 히 ← [치]: 닫히다 [다치다].",
+        "الكتابة اللاتينية تتبع النطق: gachi، guji، haedoji."
+      ],
+      "en": [
+        "When a batchim ㄷ or ㅌ comes before the syllable 이 (or 히), it is not said 'di' or 'ti' but becomes [지] or [치], because the 'i' pulls the tongue toward the palate.",
+        "ㄷ + 이 → [지]: 굳이 [구지], 해돋이 [해도지], 맏이 [마지]. ㅌ + 이 → [치]: 같이 [가치], 붙이다 [부치다]. ㄷ + 히 → [치]: 닫히다 [다치다].",
+        "RR follows the pronunciation: gachi, guji, haedoji."
+      ]
+    },
+    "examples": [
+      { "ko": "같이", "pron": "[가치]", "rom": "gachi", "ar": "معًا" },
+      { "ko": "굳이", "pron": "[구지]", "rom": "guji", "ar": "بإصرار، بالضرورة" },
+      { "ko": "해돋이", "pron": "[해도지]", "rom": "haedoji", "ar": "شروق الشمس" },
+      { "ko": "맏이", "pron": "[마지]", "rom": "maji", "ar": "الابن البكر" },
+      { "ko": "붙이다", "pron": "[부치다]", "rom": "buchida", "ar": "يُلصق" },
+      { "ko": "닫히다", "pron": "[다치다]", "rom": "dachida", "ar": "يُغلَق" }
+    ],
+    "drill": [
+      { "ko": "같이", "options": ["[가티]", "[가치]", "[갇이]"], "answer": 1 },
+      { "ko": "굳이", "options": ["[구지]", "[구디]", "[군이]"], "answer": 0 },
+      { "ko": "해돋이", "options": ["[해도디]", "[해돈이]", "[해도지]"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "h-weakening",
+    "title": { "ar": "سقوط الهاء (ㅎ 탈락)", "en": "ㅎ dropping (ㅎ 탈락)" },
+    "summary": { "ar": "الباتشيم ㅎ (وحده أو في ㄶ ㅀ) يسقط قبل الصائت: 좋아요 [조아요].", "en": "A batchim ㅎ (alone or in ㄶ ㅀ) drops before a vowel: 좋아요 [조아요]." },
+    "explain": {
+      "ar": [
+        "إذا جاء بعد الباتشيم ㅎ مقطع يبدأ بـ ㅇ الصامت، لا تنتقل الهاء كما في الوصل العادي، بل تختفي تمامًا: 좋아요 [조아요]، 놓아요 [노아요].",
+        "مع الباتشيم المزدوج ㄶ وㅀ تسقط الهاء وينتقل الحرف الأول: 많아요 [마나요]، 싫어요 [시러요]، 괜찮아요 [괜차나요].",
+        "في الكلام السريع تضعف الهاء أيضًا بين الأصوات الرنانة، مثل 전화 الذي قد يُسمع [저놔]، لكن النطق المعياري هو [전화]، فانطقها واضحة في البداية."
+      ],
+      "en": [
+        "When a syllable starting with silent ㅇ follows a batchim ㅎ, the ㅎ does not link as in normal linking; it disappears completely: 좋아요 [조아요], 놓아요 [노아요].",
+        "With the double finals ㄶ and ㅀ, ㅎ drops and the first consonant links: 많아요 [마나요], 싫어요 [시러요], 괜찮아요 [괜차나요].",
+        "In fast speech ㅎ also weakens between sonorants, so 전화 may sound like [저놔], but the standard pronunciation is [전화]; say it clearly while learning."
+      ]
+    },
+    "examples": [
+      { "ko": "좋아요", "pron": "[조아요]", "rom": "joayo", "ar": "جيد؛ يعجبني" },
+      { "ko": "놓아요", "pron": "[노아요]", "rom": "noayo", "ar": "يضع" },
+      { "ko": "많아요", "pron": "[마나요]", "rom": "manayo", "ar": "كثير" },
+      { "ko": "싫어요", "pron": "[시러요]", "rom": "sireoyo", "ar": "لا أريد" },
+      { "ko": "괜찮아요", "pron": "[괜차나요]", "rom": "gwaenchanayo", "ar": "لا بأس" }
+    ],
+    "drill": [
+      { "ko": "좋아요", "options": ["[좋아요]", "[조아요]", "[조하요]"], "answer": 1 },
+      { "ko": "싫어요", "options": ["[시러요]", "[실허요]", "[실어요]"], "answer": 0 },
+      { "ko": "괜찮아요", "options": ["[괜찬하요]", "[괜찬아요]", "[괜차나요]"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "tensification",
+    "title": { "ar": "التشديد (경음화)", "en": "Tensification (경음화)" },
+    "summary": { "ar": "بعد الباتشيم [ㄱ ㄷ ㅂ] يتحول ㄱ ㄷ ㅂ ㅅ ㅈ إلى مشدد: 학교 [학꾜].", "en": "After a batchim sounding [ㄱ ㄷ ㅂ], the consonants ㄱ ㄷ ㅂ ㅅ ㅈ become tense: 학교 [학꾜]." },
+    "explain": {
+      "ar": [
+        "الباتشيم الوقفي يحبس الهواء ويشدّ الحلق، فيخرج الحرف اللين بعده مشددًا: ㄱ←[ㄲ]، ㄷ←[ㄸ]، ㅂ←[ㅃ]، ㅅ←[ㅆ]، ㅈ←[ㅉ]. هذه القاعدة منتظمة تمامًا وتحدث في كلمات كثيرة: 학교 [학꾜]، 식당 [식땅]، 학생 [학쌩].",
+        "يحدث التشديد أيضًا في مواضع أخرى تُحفظ بالتعوّد، مثل الصامت بعد صيغة المستقبل ـㄹ: 갈 거예요 [갈꺼에요]، وبعد ㄴ ㅁ في جذور الأفعال: 앉다 [안따]، 젊다 [점따].",
+        "انتبه: الكتابة اللاتينية الرسمية لا تُظهر التشديد أبدًا: 학교 hakgyo، 식당 sikdang، 학생 haksaeng."
+      ],
+      "en": [
+        "A stop batchim holds the air and tightens the throat, so a plain consonant after it comes out tense: ㄱ→[ㄲ], ㄷ→[ㄸ], ㅂ→[ㅃ], ㅅ→[ㅆ], ㅈ→[ㅉ]. This rule is fully regular and very common: 학교 [학꾜], 식당 [식땅], 학생 [학쌩].",
+        "Tensification also occurs elsewhere and is learned with exposure, for example after the future -ㄹ form (갈 거예요 [갈꺼에요]) and after ㄴ ㅁ at the end of verb stems (앉다 [안따], 젊다 [점따]).",
+        "Note: RR never marks tensification: 학교 hakgyo, 식당 sikdang, 학생 haksaeng."
+      ]
+    },
+    "examples": [
+      { "ko": "학교", "pron": "[학꾜]", "rom": "hakgyo", "ar": "مدرسة" },
+      { "ko": "식당", "pron": "[식땅]", "rom": "sikdang", "ar": "مطعم" },
+      { "ko": "학생", "pron": "[학쌩]", "rom": "haksaeng", "ar": "طالب" },
+      { "ko": "숙제", "pron": "[숙쩨]", "rom": "sukje", "ar": "واجب منزلي" },
+      { "ko": "잡지", "pron": "[잡찌]", "rom": "japji", "ar": "مجلة" },
+      { "ko": "입구", "pron": "[입꾸]", "rom": "ipgu", "ar": "مدخل" }
+    ],
+    "drill": [
+      { "ko": "식당", "options": ["[식당]", "[식땅]", "[시당]"], "answer": 1 },
+      { "ko": "학생", "options": ["[학쌩]", "[학생]", "[하쌩]"], "answer": 0 },
+      { "ko": "잡지", "options": ["[잡지]", "[자비]", "[잡찌]"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "double-finals",
+    "title": { "ar": "الباتشيم المزدوج", "en": "Double final consonants" },
+    "summary": { "ar": "من الحرفين في الباتشيم المزدوج يُنطق واحد فقط قبل صامت أو في آخر الكلمة، وينتقل الثاني قبل صائت.", "en": "Of the two letters in a double batchim, only one is pronounced before a consonant or at the end; before a vowel the second one links." },
+    "explain": {
+      "ar": [
+        "هناك 11 باتشيمًا مزدوجًا. القاعدة العامة: يُنطق الحرف الأول في ㄳ ㄵ ㄶ ㄼ ㄽ ㄾ ㅀ ㅄ، ويُنطق الحرف الثاني في ㄺ ㄻ ㄿ: 값 [갑]، 앉다 [안따]، 닭 [닥]، 삶 [삼].",
+        "استثناءات مشهورة: 밟다 [밥따] يُنطق ㅂ رغم أن ㄼ يُقرأ عادة ㄹ (넓다 [널따])، و읽고 [일꼬] يُنطق ㄹ قبل ㄱ رغم أن 읽다 [익따].",
+        "قبل الصائت يعود الحرفان معًا: الأول يبقى باتشيمًا والثاني ينتقل: 읽어요 [일거요]، 앉아요 [안자요]، 없어요 [업써요]، 값이 [갑씨]."
+      ],
+      "en": [
+        "There are 11 double finals. General rule: the first letter is pronounced in ㄳ ㄵ ㄶ ㄼ ㄽ ㄾ ㅀ ㅄ, and the second in ㄺ ㄻ ㄿ: 값 [갑], 앉다 [안따], 닭 [닥], 삶 [삼].",
+        "Well-known exceptions: 밟다 [밥따] is read with ㅂ although ㄼ normally reads ㄹ (넓다 [널따]); 읽고 [일꼬] is read with ㄹ before ㄱ although 읽다 is [익따].",
+        "Before a vowel both letters are heard: the first stays as batchim and the second links: 읽어요 [일거요], 앉아요 [안자요], 없어요 [업써요], 값이 [갑씨]."
+      ]
+    },
+    "examples": [
+      { "ko": "닭", "pron": "[닥]", "rom": "dak", "ar": "دجاجة" },
+      { "ko": "읽다", "pron": "[익따]", "rom": "ikda", "ar": "يقرأ" },
+      { "ko": "넓다", "pron": "[널따]", "rom": "neolda", "ar": "واسع" },
+      { "ko": "밟다", "pron": "[밥따]", "rom": "bapda", "ar": "يدوس" },
+      { "ko": "없어요", "pron": "[업써요]", "rom": "eopseoyo", "ar": "لا يوجد" },
+      { "ko": "앉아요", "pron": "[안자요]", "rom": "anjayo", "ar": "يجلس" }
+    ],
+    "drill": [
+      { "ko": "닭", "options": ["[달]", "[닥]", "[담]"], "answer": 1 },
+      { "ko": "읽다", "options": ["[익따]", "[일따]", "[일다]"], "answer": 0 },
+      { "ko": "없어요", "options": ["[어버요]", "[업서요]", "[업써요]"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "arabic-speaker-mistakes",
+    "title": { "ar": "أخطاء شائعة عند المتحدثين بالعربية", "en": "Common mistakes of Arabic speakers" },
+    "summary": { "ar": "ستة أصوات تحتاج إلى انتباه خاص: ㅓ/ㅗ، ㅡ، ㅂ/ㅍ، ㅈ/ㅊ/ㅉ، الباتشيم المكتوم، وㄹ.", "en": "Six areas need extra care: ㅓ vs ㅗ, ㅡ, ㅂ/ㅍ, ㅈ/ㅊ/ㅉ, unreleased finals, and ㄹ." },
+    "explain": {
+      "ar": [
+        "ㅓ وㅗ: العربية فيها ثلاثة صوائت فقط (فتحة وضمة وكسرة)، فيسمع العربي ㅓ وㅗ كلاهما «أو». الفرق في الشفتين: ㅓ مفتوحة غير مستديرة، وㅗ مستديرة. 거리 «شارع» غير 고리 «حلقة». وصائت ㅡ لا مقابل له: لا تنطقه ㅜ؛ اجعل الشفتين ممدودتين.",
+        "ㅂ وㅍ: العربية ليس فيها p، فيميل العربي إلى نطق ㅍ باءً مجهورة. ㅍ تحتاج إلى نفخة هواء بلا اهتزاز في الحنجرة: 포도 [포도] لا «بودو». وفي الثلاثي ㅈ/ㅊ/ㅉ لا تنطق ㅈ جيمًا عربية ثقيلة؛ هي أخف وأقرب إلى «تش» بلا نفَس.",
+        "الباتشيم المكتوم: العربي يُطلق الحرف الأخير أو يضيف بعده صائتًا صغيرًا («باب» ← «بابُ»). في الكورية تُغلق الشفتان أو اللسان وتتوقف: 밥 [밥] لا «بابُ».",
+        "ㄹ: في أول المقطع راء بنقرة واحدة خفيفة جدًا (لا تكرّرها)، وفي آخره لام: 머리 «مُوري» بنقرة خفيفة، و물 «مُول». وانتبه أيضًا لعدم تفخيم ㅌ وㄸ إلى طاء، وㅅ إلى صاد."
+      ],
+      "en": [
+        "ㅓ and ㅗ: Arabic has only three vowels (a, i, u), so Arabic speakers hear both ㅓ and ㅗ as 'o'. The difference is the lips: ㅓ is open and unrounded, ㅗ is rounded. 거리 'street' is not 고리 'ring'. ㅡ has no Arabic equivalent: do not say ㅜ; keep the lips spread.",
+        "ㅂ and ㅍ: Arabic has no 'p', so learners tend to say ㅍ as a voiced 'b'. ㅍ needs a puff of air and no vibration in the throat: 포도 [포도], not 'bodo'. In the ㅈ/ㅊ/ㅉ set, do not use a heavy Arabic ج; ㅈ is lighter, closer to an unaspirated 'ch'.",
+        "Unreleased finals: Arabic speakers release the last consonant or add a small vowel after it ('baab' → 'baabu'). In Korean the lips or tongue close and stop: 밥 [밥], not 'babu'.",
+        "ㄹ: at the start of a syllable it is a single very light tap (never rolled); at the end it is 'l': 머리 with a light tap, 물 'mul'. Also avoid making ㅌ and ㄸ into emphatic ط, or ㅅ into ص."
+      ]
+    },
+    "examples": [
+      { "ko": "거리", "pron": "[거리]", "rom": "geori", "ar": "شارع" },
+      { "ko": "고리", "pron": "[고리]", "rom": "gori", "ar": "حلقة" },
+      { "ko": "음식", "pron": "[음식]", "rom": "eumsik", "ar": "طعام" },
+      { "ko": "포도", "pron": "[포도]", "rom": "podo", "ar": "عنب" },
+      { "ko": "밥", "pron": "[밥]", "rom": "bap", "ar": "أرز مطبوخ، وجبة" },
+      { "ko": "머리", "pron": "[머리]", "rom": "meori", "ar": "رأس" }
+    ],
+    "drill": [
+      { "ko": "어머니", "options": ["[어머니]", "[오모니]", "[우무니]"], "answer": 0 },
+      { "ko": "포도", "options": ["[보도]", "[포도]", "[뽀도]"], "answer": 1 },
+      { "ko": "밥", "options": ["[바브]", "[바프]", "[밥]"], "answer": 2 }
+    ]
+  }
+]

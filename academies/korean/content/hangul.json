@@ -1,0 +1,884 @@
+{
+  "intro": {
+    "ar": [
+      "الهانغول (한글) هو الأبجدية الكورية. اخترعه الملك سيجونغ العظيم، رابع ملوك مملكة جوسون، مع فريق من العلماء سنة 1443، وأعلنه رسميًا سنة 1446 في كتاب «هونمين جونغئوم» (훈민정음) أي «الأصوات الصحيحة لتعليم الشعب». كان هدفه أن يتمكن عامة الناس من القراءة والكتابة بسهولة بدل الاعتماد على الحروف الصينية الصعبة.",
+      "الهانغول أبجدية حقيقية: لكل صوت حرف مستقل. يستعمل الكوريون اليوم 24 حرفًا أساسيًا (14 صامتًا و10 صوائت)، ومنها تُبنى حروف مشددة وصوائت مركبة، فيصبح المجموع 40 حرفًا تتعلمها في هذا الدرس. أشكال الصوامت مأخوذة من شكل اللسان والشفتين والحلق عند النطق، والصوائت مبنية من ثلاثة رموز: نقطة السماء وخط الأرض الأفقي وخط الإنسان العمودي.",
+      "لا تُكتب الحروف الكورية متتابعة في سطر كما في العربية، بل تُجمع في «مقاطع» مربعة الشكل. كل مقطع يبدأ بصامت، يليه صائت، وقد ينتهي بصامت أخير يُسمى «باتشيم» (받침). مثلًا: ㅎ + ㅏ + ㄴ = 한، و ㄱ + ㅡ + ㄹ = 글، فتصبح الكلمة 한글.",
+      "تُكتب الكورية من اليسار إلى اليمين، عكس العربية، وداخل كل مقطع تُكتب الحروف من اليسار إلى اليمين ومن الأعلى إلى الأسفل. ويحتفل الكوريون في كوريا الجنوبية بيوم الهانغول في 9 أكتوبر من كل عام.",
+      "الخبر الجميل: يستطيع معظم المتعلمين قراءة الهانغول خلال أيام قليلة من التدريب. ابدأ بالصوائت العشرة، ثم الصوامت الأساسية، ثم المشددة والمركبة، وستقرأ أول كلمة كورية قبل أن تنتهي من هذا الدرس."
+    ],
+    "en": [
+      "Hangul (한글) is the Korean alphabet. It was created by King Sejong the Great, the fourth king of the Joseon dynasty, together with a team of scholars in 1443, and was officially proclaimed in 1446 in the document Hunminjeongeum (훈민정음), 'the correct sounds for instructing the people'. His goal was to let ordinary people read and write easily instead of depending on difficult Chinese characters.",
+      "Hangul is a true alphabet: each sound has its own letter. Today Koreans use 24 basic letters (14 consonants and 10 vowels); from these, tense consonants and compound vowels are built, giving the 40 letters you learn in this lesson. The consonant shapes imitate the tongue, lips and throat when making the sound, and the vowels are built from three symbols: the dot of heaven, the horizontal line of earth and the vertical line of the human.",
+      "Korean letters are not written one after another in a row; they are grouped into square 'syllable blocks'. Every block starts with a consonant, followed by a vowel, and may end with a final consonant called batchim (받침). For example: ㅎ + ㅏ + ㄴ = 한 and ㄱ + ㅡ + ㄹ = 글, giving the word 한글.",
+      "Korean is written from left to right, the opposite of Arabic, and inside each block the letters go left to right and top to bottom. South Korea celebrates Hangul Day on 9 October every year.",
+      "The good news: most learners can read Hangul after only a few days of practice. Start with the ten vowels, then the basic consonants, then the tense consonants and compound vowels, and you will read your first Korean word before this lesson ends."
+    ]
+  },
+  "letters": [
+    {
+      "jamo": "ㅏ", "id": "a", "group": "basic-vowel",
+      "name": "아", "name_rom": "a", "rom": "a", "ipa": "a", "ar": "ـا (آ)",
+      "explain": {
+        "ar": "افتح الفم جيدًا وأخرج صوت ألف المد العربية كما في «باب»، لكن أقصر قليلًا وبلا تفخيم. هذا من أسهل الصوائت للعرب لأن له مقابلًا مباشرًا تقريبًا.",
+        "en": "Open the mouth wide and say a clear 'a' as in 'father', a bit shorter. This is one of the easiest vowels for Arabic speakers because Arabic alif (as in باب) is very close."
+      },
+      "say": ["아"], "strokes": 2,
+      "strokeOrder": { "ar": "الخط العمودي من الأعلى إلى الأسفل، ثم الشرطة القصيرة إلى اليمين من اليسار إلى اليمين.", "en": "The vertical line top to bottom, then the short stroke to the right, left to right." },
+      "examples": [
+        { "ko": "아이", "rom": "ai", "ar": "طفل" },
+        { "ko": "아버지", "rom": "abeoji", "ar": "أب" },
+        { "ko": "바나나", "rom": "banana", "ar": "موز" }
+      ],
+      "similar": ["ㅓ", "ㅑ"],
+      "tip_ar": "الشرطة القصيرة تتجه إلى اليمين في ㅏ وإلى اليسار في ㅓ؛ تذكّر: ㅏ صوت «آ» المفتوح."
+    },
+    {
+      "jamo": "ㅑ", "id": "ya", "group": "basic-vowel",
+      "name": "야", "name_rom": "ya", "rom": "ya", "ipa": "ja", "ar": "يا",
+      "explain": {
+        "ar": "هو ㅏ مسبوقًا بصوت الياء الخفيفة، تمامًا مثل «يا» في النداء العربي. الشرطة الثانية تعني إضافة الياء.",
+        "en": "It is ㅏ preceded by a quick 'y' glide, exactly like Arabic يا. The second short stroke adds the 'y' sound."
+      },
+      "say": ["야"], "strokes": 3,
+      "strokeOrder": { "ar": "الخط العمودي من الأعلى إلى الأسفل، ثم الشرطة العليا، ثم الشرطة السفلى، كلتاهما من اليسار إلى اليمين.", "en": "The vertical line top to bottom, then the upper short stroke, then the lower one, both left to right." },
+      "examples": [
+        { "ko": "야구", "rom": "yagu", "ar": "البيسبول" },
+        { "ko": "야채", "rom": "yachae", "ar": "خضروات" },
+        { "ko": "약", "rom": "yak", "ar": "دواء" }
+      ],
+      "similar": ["ㅏ", "ㅕ"],
+      "tip_ar": "قاعدة عامة: كل صائت فيه شرطتان قصيرتان بدل واحدة يبدأ بصوت الياء (ㅑ ㅕ ㅛ ㅠ)."
+    },
+    {
+      "jamo": "ㅓ", "id": "eo", "group": "basic-vowel",
+      "name": "어", "name_rom": "eo", "rom": "eo", "ipa": "ʌ", "ar": "أو مفتوحة",
+      "explain": {
+        "ar": "لا يوجد له مقابل في العربية. افتح الفم أقل من ㅏ، وأرخِ الشفتين ولا تدوّرهما، وأرجع اللسان قليلًا إلى الخلف. يقع الصوت بين «آ» و«أو»، وقريب من صوت u في الكلمة الإنجليزية «but» أو o في «song» بنطق بريطاني. أكثر خطأ عند العرب نطقه «أو» مستديرة مثل ㅗ.",
+        "en": "There is no Arabic equivalent. Open the mouth less than for ㅏ, keep the lips relaxed and unrounded, and pull the tongue slightly back. It sits between 'a' and 'o', close to the vowel in British 'song' or American 'but'. The most common mistake for Arabic speakers is rounding it into ㅗ."
+      },
+      "say": ["어"], "strokes": 2,
+      "strokeOrder": { "ar": "الشرطة القصيرة على اليسار أولًا من اليسار إلى اليمين، ثم الخط العمودي من الأعلى إلى الأسفل.", "en": "The short stroke on the left first, left to right, then the vertical line top to bottom." },
+      "examples": [
+        { "ko": "어머니", "rom": "eomeoni", "ar": "أم" },
+        { "ko": "거기", "rom": "geogi", "ar": "هناك" },
+        { "ko": "서울", "rom": "Seoul", "ar": "سيول" }
+      ],
+      "similar": ["ㅗ", "ㅏ"],
+      "tip_ar": "انظر في المرآة: مع ㅓ تبقى الشفتان مفتوحتين غير مستديرتين، ومع ㅗ تتدوّران كأنك تنفخ."
+    },
+    {
+      "jamo": "ㅕ", "id": "yeo", "group": "basic-vowel",
+      "name": "여", "name_rom": "yeo", "rom": "yeo", "ipa": "jʌ", "ar": "يو مفتوحة",
+      "explain": {
+        "ar": "هو ㅓ مسبوقًا بصوت الياء. لا تنطقه «يو» مستديرة كما في «يوم»، بل افتح الشفتين وارخِهما كما في ㅓ.",
+        "en": "It is ㅓ preceded by a 'y' glide. Do not round it into 'yo'; keep the lips open and relaxed as for ㅓ."
+      },
+      "say": ["여"], "strokes": 3,
+      "strokeOrder": { "ar": "الشرطة القصيرة العليا، ثم السفلى، كلتاهما من اليسار إلى اليمين، ثم الخط العمودي من الأعلى إلى الأسفل.", "en": "The upper short stroke, then the lower one, both left to right, then the vertical line top to bottom." },
+      "examples": [
+        { "ko": "여자", "rom": "yeoja", "ar": "امرأة" },
+        { "ko": "여름", "rom": "yeoreum", "ar": "صيف" },
+        { "ko": "연필", "rom": "yeonpil", "ar": "قلم رصاص" }
+      ],
+      "similar": ["ㅛ", "ㅓ"],
+      "tip_ar": "إذا سمعت «يو» في كلمة كورية فتأكد: هل الشفتان مستديرتان (ㅛ) أم مفتوحتان (ㅕ)؟"
+    },
+    {
+      "jamo": "ㅗ", "id": "o", "group": "basic-vowel",
+      "name": "오", "name_rom": "o", "rom": "o", "ipa": "o", "ar": "أو (o)",
+      "explain": {
+        "ar": "دوّر الشفتين جيدًا وقدّمهما قليلًا، وانطق «أو» نقية قصيرة كما في نطق كلمة «يوم» في اللهجات، دون أن تنزلق إلى «أوو». الشفتان هنا أكثر استدارة وتوترًا من ㅓ.",
+        "en": "Round and push the lips forward and say a pure, short 'o' without sliding into 'ou'. The lips are clearly rounded and tense, unlike ㅓ."
+      },
+      "say": ["오"], "strokes": 2,
+      "strokeOrder": { "ar": "الشرطة العمودية القصيرة من الأعلى إلى الأسفل، ثم الخط الأفقي الطويل من اليسار إلى اليمين.", "en": "The short vertical stroke top to bottom, then the long horizontal line left to right." },
+      "examples": [
+        { "ko": "오이", "rom": "oi", "ar": "خيار" },
+        { "ko": "고기", "rom": "gogi", "ar": "لحم" },
+        { "ko": "오늘", "rom": "oneul", "ar": "اليوم" }
+      ],
+      "similar": ["ㅓ", "ㅜ"],
+      "tip_ar": "الشرطة الصغيرة فوق الخط في ㅗ وتحته في ㅜ؛ ㅗ أكثر انفتاحًا قليلًا من ㅜ."
+    },
+    {
+      "jamo": "ㅛ", "id": "yo", "group": "basic-vowel",
+      "name": "요", "name_rom": "yo", "rom": "yo", "ipa": "jo", "ar": "يو (yo)",
+      "explain": {
+        "ar": "هو ㅗ مسبوقًا بصوت الياء، مثل «يو» في «يوم» بشفتين مستديرتين.",
+        "en": "It is ㅗ preceded by a 'y' glide, like 'yo' in 'yoga', with rounded lips."
+      },
+      "say": ["요"], "strokes": 3,
+      "strokeOrder": { "ar": "الشرطة العمودية اليسرى، ثم اليمنى، كلتاهما من الأعلى إلى الأسفل، ثم الخط الأفقي من اليسار إلى اليمين.", "en": "The left short vertical stroke, then the right one, both top to bottom, then the horizontal line left to right." },
+      "examples": [
+        { "ko": "요리", "rom": "yori", "ar": "طبخ" },
+        { "ko": "교사", "rom": "gyosa", "ar": "معلّم" },
+        { "ko": "학교", "rom": "hakgyo", "ar": "مدرسة" }
+      ],
+      "similar": ["ㅕ", "ㅠ"],
+      "tip_ar": "ستسمع ㅛ كثيرًا في نهاية الجمل المؤدبة: 요 كما في 감사해요."
+    },
+    {
+      "jamo": "ㅜ", "id": "u", "group": "basic-vowel",
+      "name": "우", "name_rom": "u", "rom": "u", "ipa": "u", "ar": "أوو (u)",
+      "explain": {
+        "ar": "دوّر الشفتين وضمّهما أكثر من ㅗ، وانطق «أوو» كما في «نور» أو الضمة الطويلة في «يقول».",
+        "en": "Round the lips more tightly than for ㅗ and say 'u' as in 'moon', like the long Arabic damma in يقول."
+      },
+      "say": ["우"], "strokes": 2,
+      "strokeOrder": { "ar": "الخط الأفقي من اليسار إلى اليمين، ثم الشرطة العمودية القصيرة تحته من الأعلى إلى الأسفل.", "en": "The horizontal line left to right, then the short vertical stroke below it, top to bottom." },
+      "examples": [
+        { "ko": "우유", "rom": "uyu", "ar": "حليب" },
+        { "ko": "구두", "rom": "gudu", "ar": "حذاء رسمي" },
+        { "ko": "누나", "rom": "nuna", "ar": "الأخت الكبرى (للذَّكَر)" }
+      ],
+      "similar": ["ㅗ", "ㅡ"],
+      "tip_ar": "العربية لا تفرّق بين o و u في المعنى، أما الكورية فتفرّق: 고 «go» غير 구 «gu». تدرّب على الزوج 오/우."
+    },
+    {
+      "jamo": "ㅠ", "id": "yu", "group": "basic-vowel",
+      "name": "유", "name_rom": "yu", "rom": "yu", "ipa": "ju", "ar": "يوو (yu)",
+      "explain": {
+        "ar": "هو ㅜ مسبوقًا بصوت الياء، مثل «يو» في «يُونس» أو you الإنجليزية.",
+        "en": "It is ㅜ preceded by a 'y' glide, like English 'you'."
+      },
+      "say": ["유"], "strokes": 3,
+      "strokeOrder": { "ar": "الخط الأفقي من اليسار إلى اليمين، ثم الشرطة العمودية اليسرى، ثم اليمنى، من الأعلى إلى الأسفل.", "en": "The horizontal line left to right, then the left vertical stroke, then the right one, top to bottom." },
+      "examples": [
+        { "ko": "우유", "rom": "uyu", "ar": "حليب" },
+        { "ko": "유리", "rom": "yuri", "ar": "زجاج" },
+        { "ko": "휴지", "rom": "hyuji", "ar": "مناديل ورقية" }
+      ],
+      "similar": ["ㅜ", "ㅛ"],
+      "tip_ar": "الشرطتان تحت الخط تعنيان «يوو» (ㅠ)، وفوقه تعنيان «يو» (ㅛ)."
+    },
+    {
+      "jamo": "ㅡ", "id": "eu", "group": "basic-vowel",
+      "name": "으", "name_rom": "eu", "rom": "eu", "ipa": "ɯ", "ar": "إ مكتومة (لا مقابل)",
+      "explain": {
+        "ar": "لا يوجد له مقابل في العربية. ابتسم قليلًا بحيث تتمدد الشفتان أفقيًا دون استدارة، وأسنانك شبه متلاصقة، وارفع مؤخرة اللسان، ثم انطق «أُ» دون أن تدوّر الشفتين. يشبه الصوت الذي يخرج عند التعبير عن الضيق «إممم» لكن بفم مفتوح قليلًا. يُضاف هذا الصائت أيضًا في الكلمات الأجنبية بين الصوامت المتتالية: 주스 (juice).",
+        "en": "There is no Arabic equivalent. Spread the lips slightly as in a small smile, keep the teeth nearly closed, raise the back of the tongue, and say 'u' without rounding the lips. Koreans also insert this vowel to break up consonant clusters in loanwords: 주스 (juice)."
+      },
+      "say": ["으"], "strokes": 1,
+      "strokeOrder": { "ar": "خط أفقي واحد من اليسار إلى اليمين.", "en": "One horizontal line, left to right." },
+      "examples": [
+        { "ko": "크다", "rom": "keuda", "ar": "كبير" },
+        { "ko": "그림", "rom": "geurim", "ar": "رسم، لوحة" },
+        { "ko": "음식", "rom": "eumsik", "ar": "طعام" }
+      ],
+      "similar": ["ㅜ", "ㅓ"],
+      "tip_ar": "ضع إصبعك على زاويتي الفم: إذا تقاربت الشفتان واستدارتا فقد نطقت ㅜ؛ مع ㅡ تبقيان ممدودتين."
+    },
+    {
+      "jamo": "ㅣ", "id": "i", "group": "basic-vowel",
+      "name": "이", "name_rom": "i", "rom": "i", "ipa": "i", "ar": "إي",
+      "explain": {
+        "ar": "مثل الياء الممدودة في «فيل»: الشفتان ممدودتان واللسان مرتفع إلى الأمام. صوت سهل له مقابل مباشر في العربية.",
+        "en": "Like 'ee' in 'see': lips spread, tongue high and forward. It matches the long Arabic ي in فيل."
+      },
+      "say": ["이"], "strokes": 1,
+      "strokeOrder": { "ar": "خط عمودي واحد من الأعلى إلى الأسفل.", "en": "One vertical line, top to bottom." },
+      "examples": [
+        { "ko": "이름", "rom": "ireum", "ar": "اسم" },
+        { "ko": "미국", "rom": "Miguk", "ar": "أمريكا" },
+        { "ko": "기차", "rom": "gicha", "ar": "قطار" }
+      ],
+      "similar": ["ㅡ", "ㅢ"],
+      "tip_ar": "ㅣ عمودي وㅡ أفقي؛ وعندما يجتمعان يصنعان ㅢ."
+    },
+    {
+      "jamo": "ㄱ", "id": "g", "group": "basic-consonant",
+      "name": "기역", "name_rom": "giyeok", "rom": "g / k", "ipa": "k~ɡ", "ar": "ك/گ",
+      "explain": {
+        "ar": "حرف لين غير منفوخ. في أول الكلمة يُسمع كافًا خفيفة جدًا بلا نفَس تقريبًا، وبين صائتين يصبح مجهورًا مثل g الإنجليزية أو القاف في نطق السودان والخليج («قال» = gaal). في آخر المقطع يُنطق كافًا مكتومة لا يُطلق هواؤها. ليس في العربية الفصحى مقابل دقيق؛ فالكاف العربية أقرب إلى ㅋ المنفوخة.",
+        "en": "A lax, unaspirated consonant. At the start of a word it sounds like a very light 'k' with almost no breath; between vowels it becomes voiced like English 'g' (or the Sudanese/Gulf pronunciation of ق as 'g'). At the end of a syllable it is an unreleased 'k'. Standard Arabic ك is actually closer to aspirated ㅋ."
+      },
+      "say": ["가"], "strokes": 1,
+      "strokeOrder": { "ar": "ضربة واحدة: أفقيًا من اليسار إلى اليمين ثم انحناءة إلى الأسفل.", "en": "One stroke: across left to right, then turning down." },
+      "examples": [
+        { "ko": "가방", "rom": "gabang", "ar": "حقيبة" },
+        { "ko": "고기", "rom": "gogi", "ar": "لحم" },
+        { "ko": "가족", "rom": "gajok", "ar": "عائلة" }
+      ],
+      "similar": ["ㅋ", "ㄲ"],
+      "tip_ar": "ضع ورقة أمام فمك: مع ㄱ لا تتحرك الورقة تقريبًا، ومع ㅋ تتحرك بقوة."
+    },
+    {
+      "jamo": "ㄴ", "id": "n", "group": "basic-consonant",
+      "name": "니은", "name_rom": "nieun", "rom": "n", "ipa": "n", "ar": "ن",
+      "explain": {
+        "ar": "مثل النون العربية تمامًا: طرف اللسان على اللثة خلف الأسنان العليا والهواء يخرج من الأنف.",
+        "en": "Exactly like Arabic ن or English 'n': tongue tip behind the upper teeth, air through the nose."
+      },
+      "say": ["나"], "strokes": 1,
+      "strokeOrder": { "ar": "ضربة واحدة: من الأعلى إلى الأسفل ثم إلى اليمين.", "en": "One stroke: down, then right." },
+      "examples": [
+        { "ko": "나라", "rom": "nara", "ar": "بلد" },
+        { "ko": "나무", "rom": "namu", "ar": "شجرة" },
+        { "ko": "누나", "rom": "nuna", "ar": "الأخت الكبرى (للذَّكَر)" }
+      ],
+      "similar": ["ㄷ", "ㄹ"],
+      "tip_ar": "شكل ㄴ يمثّل طرف اللسان وهو يلمس اللثة؛ وإذا أضفت خطًا فوقه صار ㄷ."
+    },
+    {
+      "jamo": "ㄷ", "id": "d", "group": "basic-consonant",
+      "name": "디귿", "name_rom": "digeut", "rom": "d / t", "ipa": "t~d", "ar": "د/ت",
+      "explain": {
+        "ar": "حرف لين غير منفوخ. في أول الكلمة يقع بين الدال والتاء العربيتين، وبين صائتين يُسمع دالًا واضحة. في آخر المقطع تاء مكتومة. التاء العربية المرققة قريبة منه، أما ㅌ فتاء بنفَس قوي.",
+        "en": "A lax, unaspirated consonant. At the start of a word it sounds between 'd' and 't'; between vowels it is a clear 'd'. At the end of a syllable it is an unreleased 't'. Its aspirated partner ㅌ has a strong puff of air."
+      },
+      "say": ["다"], "strokes": 2,
+      "strokeOrder": { "ar": "الخط الأفقي العلوي من اليسار إلى اليمين، ثم شكل ㄴ.", "en": "The top horizontal line left to right, then the ㄴ shape." },
+      "examples": [
+        { "ko": "다리", "rom": "dari", "ar": "ساق؛ جسر" },
+        { "ko": "도시", "rom": "dosi", "ar": "مدينة" },
+        { "ko": "돈", "rom": "don", "ar": "مال" }
+      ],
+      "similar": ["ㅌ", "ㄸ"],
+      "tip_ar": "لا تبالغ في جهر الدال في أول الكلمة؛ 도시 تبدو للأذن العربية بين «دوسي» و«توسي»."
+    },
+    {
+      "jamo": "ㄹ", "id": "r", "group": "basic-consonant",
+      "name": "리을", "name_rom": "rieul", "rom": "r / l", "ipa": "ɾ~l", "ar": "ر/ل",
+      "explain": {
+        "ar": "حرف واحد بصوتين. في أول المقطع أو بين صائتين يُنطق راءً بنقرة واحدة خفيفة جدًا (لا تكرّر الراء كما في العربية). في آخر المقطع أو عندما يتكرر (ㄹㄹ) يُنطق لامًا: 물 «مول»، 빨리 «بّالّي».",
+        "en": "One letter with two sounds. At the start of a syllable or between vowels it is a single light tap 'r' (never rolled like Arabic ر). At the end of a syllable, or when doubled (ㄹㄹ), it is an 'l': 물 'mul', 빨리 'ppalli'."
+      },
+      "say": ["라"], "strokes": 3,
+      "strokeOrder": { "ar": "شكل ㄱ في الأعلى، ثم الخط الأفقي الأوسط، ثم شكل ㄴ في الأسفل.", "en": "The ㄱ shape on top, then the middle horizontal line, then the ㄴ shape at the bottom." },
+      "examples": [
+        { "ko": "라면", "rom": "ramyeon", "ar": "رامن (نودلز)" },
+        { "ko": "사람", "rom": "saram", "ar": "إنسان، شخص" },
+        { "ko": "물", "rom": "mul", "ar": "ماء" }
+      ],
+      "similar": ["ㄴ", "ㄷ"],
+      "tip_ar": "الراء العربية المكرّرة تبدو ثقيلة في الكورية؛ اجعل طرف اللسان يلمس اللثة لمسة واحدة سريعة."
+    },
+    {
+      "jamo": "ㅁ", "id": "m", "group": "basic-consonant",
+      "name": "미음", "name_rom": "mieum", "rom": "m", "ipa": "m", "ar": "م",
+      "explain": {
+        "ar": "مثل الميم العربية تمامًا: تنطبق الشفتان ويخرج الهواء من الأنف.",
+        "en": "Exactly like Arabic م or English 'm': lips closed, air through the nose."
+      },
+      "say": ["마"], "strokes": 3,
+      "strokeOrder": { "ar": "الخط العمودي الأيسر من الأعلى إلى الأسفل، ثم الخط العلوي مع الجانب الأيمن في ضربة واحدة، ثم الخط السفلي من اليسار إلى اليمين.", "en": "The left vertical line top to bottom, then the top and right side in one stroke, then the bottom line left to right." },
+      "examples": [
+        { "ko": "머리", "rom": "meori", "ar": "رأس" },
+        { "ko": "엄마", "rom": "eomma", "ar": "ماما" },
+        { "ko": "모자", "rom": "moja", "ar": "قبعة" }
+      ],
+      "similar": ["ㅂ", "ㅇ"],
+      "tip_ar": "ㅁ مربّع يشبه الفم المغلق؛ لا تخلطه بـ ㅇ الدائري."
+    },
+    {
+      "jamo": "ㅂ", "id": "b", "group": "basic-consonant",
+      "name": "비읍", "name_rom": "bieup", "rom": "b / p", "ipa": "p~b", "ar": "ب/پ",
+      "explain": {
+        "ar": "حرف لين غير منفوخ. في أول الكلمة يُسمع بين الباء وp خفيفة بلا نفَس، وبين صائتين باءً عربية واضحة. في آخر المقطع p مكتومة: تنطبق الشفتان ولا تنفتحان. العربية ليس فيها p، لذلك نحتاج إلى التمييز بين ㅂ اللين وㅍ المنفوخ وㅃ المشدد بالتدريب.",
+        "en": "A lax, unaspirated consonant. At the start of a word it sounds between 'b' and a soft 'p' with no breath; between vowels it is a clear 'b'. At the end of a syllable it is an unreleased 'p' (lips close and stay closed). Arabic has no 'p', so the ㅂ / ㅍ / ㅃ distinction needs practice."
+      },
+      "say": ["바"], "strokes": 4,
+      "strokeOrder": { "ar": "الخط العمودي الأيسر، ثم الأيمن، كلاهما من الأعلى إلى الأسفل، ثم الخط الأفقي الأوسط، ثم السفلي.", "en": "The left vertical, then the right vertical, both top to bottom, then the middle horizontal, then the bottom one." },
+      "examples": [
+        { "ko": "바다", "rom": "bada", "ar": "بحر" },
+        { "ko": "밥", "rom": "bap", "ar": "أرز مطبوخ، وجبة" },
+        { "ko": "비", "rom": "bi", "ar": "مطر" }
+      ],
+      "similar": ["ㅍ", "ㅃ", "ㅁ"],
+      "tip_ar": "في 밥 تُنطق الباء الأولى ليّنة، والأخيرة شفتان مغلقتان بلا انفجار: «بَاپ» لا «بابْ»."
+    },
+    {
+      "jamo": "ㅅ", "id": "s", "group": "basic-consonant",
+      "name": "시옷", "name_rom": "siot", "rom": "s / t", "ipa": "s~ɕ", "ar": "س/ش",
+      "explain": {
+        "ar": "مثل السين العربية لكن بنفَس خفيف. قبل ㅣ وصوائت الياء (시،샤،셔،쇼،슈) يقترب من الشين: 시 «شي». في آخر المقطع لا يُنطق سينًا بل تاءً مكتومة: 옷 «أوت».",
+        "en": "Like Arabic س with a light breath. Before ㅣ and the 'y' vowels (시, 샤, 셔, 쇼, 슈) it moves toward 'sh': 시 sounds like 'shi'. At the end of a syllable it is not 's' but an unreleased 't': 옷 'ot'."
+      },
+      "say": ["사"], "strokes": 2,
+      "strokeOrder": { "ar": "الضربة المائلة إلى اليسار من الأعلى إلى الأسفل، ثم الضربة اليمنى تبدأ من منتصفها.", "en": "The left-falling stroke from the top, then the right stroke starting from its middle." },
+      "examples": [
+        { "ko": "사과", "rom": "sagwa", "ar": "تفاح" },
+        { "ko": "시간", "rom": "sigan", "ar": "وقت، ساعة" },
+        { "ko": "선생님", "rom": "seonsaengnim", "ar": "معلّم، أستاذ" }
+      ],
+      "similar": ["ㅆ", "ㅈ"],
+      "tip_ar": "لا تنطقها صادًا مفخّمة أبدًا؛ السين الكورية رقيقة دائمًا."
+    },
+    {
+      "jamo": "ㅇ", "id": "ng", "group": "basic-consonant",
+      "name": "이응", "name_rom": "ieung", "rom": "— / ng", "ipa": "∅ / ŋ", "ar": "صامت / نغ",
+      "explain": {
+        "ar": "حرف له وظيفتان. في أول المقطع صامت تمامًا، ويوضع فقط لأن المقطع الكوري لا يبدأ بصائت مكتوب وحده: 아 = «آ». في آخر المقطع يُنطق «نغ» أنفية كما في king الإنجليزية: 강 «غانغ». لا تنطق الغين بعد النون؛ مؤخرة اللسان تلمس سقف الحلق والهواء يخرج من الأنف.",
+        "en": "A letter with two jobs. At the start of a syllable it is completely silent and only fills the empty consonant slot: 아 = 'a'. At the end of a syllable it is 'ng' as in 'king': 강 'gang'. Do not add a 'g' after it; the back of the tongue touches the soft palate and air goes through the nose."
+      },
+      "say": ["아", "강"], "strokes": 1,
+      "strokeOrder": { "ar": "دائرة واحدة تبدأ من الأعلى وتدور عكس عقارب الساعة.", "en": "One circle starting at the top, drawn counter-clockwise." },
+      "examples": [
+        { "ko": "강", "rom": "gang", "ar": "نهر" },
+        { "ko": "공항", "rom": "gonghang", "ar": "مطار" },
+        { "ko": "영어", "rom": "yeongeo", "ar": "اللغة الإنجليزية" }
+      ],
+      "similar": ["ㅁ", "ㅎ"],
+      "tip_ar": "في 영어 تُنطق «يونغ-أو» لا «يون-غو»: الـ ng تبقى في المقطع الأول ولا تنتقل إلى الصائت التالي."
+    },
+    {
+      "jamo": "ㅈ", "id": "j", "group": "basic-consonant",
+      "name": "지읒", "name_rom": "jieut", "rom": "j / t", "ipa": "tɕ~dʑ", "ar": "ج/تش",
+      "explain": {
+        "ar": "حرف لين غير منفوخ. في أول الكلمة يقع بين الجيم المعطّشة و«تش» بلا نفَس، وبين صائتين يُسمع جيمًا قريبة من j الإنجليزية. اللسان أرقّ وأكثر تقدّمًا من الجيم العربية. في آخر المقطع تاء مكتومة: 낮 «نات».",
+        "en": "A lax, unaspirated consonant. At the start of a word it sounds between 'j' and 'ch' without breath; between vowels it is close to English 'j'. The tongue is lighter and more forward than in Arabic ج. At the end of a syllable it is an unreleased 't': 낮 'nat'."
+      },
+      "say": ["자"], "strokes": 2,
+      "strokeOrder": { "ar": "الخط الأفقي مع الضربة المائلة إلى اليسار في ضربة واحدة، ثم الضربة اليمنى من منتصفها.", "en": "The top line and the left-falling stroke in one movement, then the right stroke from its middle." },
+      "examples": [
+        { "ko": "지도", "rom": "jido", "ar": "خريطة" },
+        { "ko": "자동차", "rom": "jadongcha", "ar": "سيارة" },
+        { "ko": "주스", "rom": "juseu", "ar": "عصير" }
+      ],
+      "similar": ["ㅊ", "ㅉ", "ㅅ"],
+      "tip_ar": "الثلاثي ㅈ (لين) وㅊ (بنفَس) وㅉ (مشدد) يغيّر المعنى: 자다 «ينام»، 차다 «يركل»، 짜다 «مالح»."
+    },
+    {
+      "jamo": "ㅊ", "id": "ch", "group": "basic-consonant",
+      "name": "치읓", "name_rom": "chieut", "rom": "ch / t", "ipa": "tɕʰ", "ar": "تش (بنفَس)",
+      "explain": {
+        "ar": "مثل «تش» في كلمة «تشاي» مع دفعة هواء قوية واضحة بعدها. هو الشريك المنفوخ لـ ㅈ. في آخر المقطع تاء مكتومة: 꽃 «كّوت».",
+        "en": "Like 'ch' in 'church' with a strong puff of air. It is the aspirated partner of ㅈ. At the end of a syllable it is an unreleased 't': 꽃 'kkot'."
+      },
+      "say": ["차"], "strokes": 3,
+      "strokeOrder": { "ar": "الشرطة القصيرة في الأعلى، ثم شكل ㅈ بضربتيه.", "en": "The short stroke on top, then the two strokes of ㅈ." },
+      "examples": [
+        { "ko": "차", "rom": "cha", "ar": "شاي؛ سيارة" },
+        { "ko": "친구", "rom": "chingu", "ar": "صديق" },
+        { "ko": "책", "rom": "chaek", "ar": "كتاب" }
+      ],
+      "similar": ["ㅈ", "ㅉ"],
+      "tip_ar": "الشرطة الزائدة فوق ㅈ تعني «أضف نفَسًا»؛ القاعدة نفسها في ㄱ←ㅋ وㄷ←ㅌ."
+    },
+    {
+      "jamo": "ㅋ", "id": "k", "group": "basic-consonant",
+      "name": "키읔", "name_rom": "kieuk", "rom": "k", "ipa": "kʰ", "ar": "ك (بنفَس)",
+      "explain": {
+        "ar": "كاف مع دفعة هواء قوية، كما في الإنجليزية «kite». الكاف العربية العادية قريبة منه، لكن بالغ في النفَس قليلًا لتفرّقه عن ㄱ.",
+        "en": "A 'k' with a strong puff of air, as in English 'kite'. Arabic ك is close; exaggerate the breath a little to keep it apart from ㄱ."
+      },
+      "say": ["카"], "strokes": 2,
+      "strokeOrder": { "ar": "شكل ㄱ أولًا، ثم الخط الأفقي الأوسط من اليسار إلى اليمين.", "en": "The ㄱ shape first, then the middle horizontal line left to right." },
+      "examples": [
+        { "ko": "커피", "rom": "keopi", "ar": "قهوة" },
+        { "ko": "코", "rom": "ko", "ar": "أنف" },
+        { "ko": "키", "rom": "ki", "ar": "طول القامة" }
+      ],
+      "similar": ["ㄱ", "ㄲ"],
+      "tip_ar": "قل 코 أمام ورقة: يجب أن تتحرك الورقة. إن لم تتحرك فأنت تنطق 고."
+    },
+    {
+      "jamo": "ㅌ", "id": "t", "group": "basic-consonant",
+      "name": "티읕", "name_rom": "tieut", "rom": "t", "ipa": "tʰ", "ar": "ت (بنفَس)",
+      "explain": {
+        "ar": "تاء مع دفعة هواء قوية، كما في الإنجليزية «top». التاء العربية أقل نفَسًا، فزد الهواء. لا تنطقها طاءً مفخّمة.",
+        "en": "A 't' with a strong puff of air, as in English 'top'. Arabic ت has less breath, so add air. Never make it the emphatic ط."
+      },
+      "say": ["타"], "strokes": 3,
+      "strokeOrder": { "ar": "الخط الأفقي العلوي، ثم الأوسط، ثم شكل ㄴ في الأسفل.", "en": "The top horizontal line, then the middle one, then the ㄴ shape below." },
+      "examples": [
+        { "ko": "택시", "rom": "taeksi", "ar": "سيارة أجرة" },
+        { "ko": "토요일", "rom": "toyoil", "ar": "السبت" },
+        { "ko": "타다", "rom": "tada", "ar": "يركب" }
+      ],
+      "similar": ["ㄷ", "ㄸ"],
+      "tip_ar": "ㅌ هو ㄷ مع خط إضافي، والخط الإضافي يعني نفَسًا إضافيًا."
+    },
+    {
+      "jamo": "ㅍ", "id": "p", "group": "basic-consonant",
+      "name": "피읖", "name_rom": "pieup", "rom": "p", "ipa": "pʰ", "ar": "پ (بنفَس)",
+      "explain": {
+        "ar": "صوت p بدفعة هواء قوية كما في الإنجليزية «park». العربية لا تعرف هذا الصوت، ويميل العرب إلى نطقه باءً (بيتزا بدل pizza)، وهذا يغيّر المعنى في الكورية: 풀 «عشب» غير 불 «نار». أغلق الشفتين بلا اهتزاز في الحنجرة، ثم افتحهما مع نفخة هواء.",
+        "en": "A 'p' with a strong puff of air, as in English 'park'. Arabic has no 'p', and Arabic speakers tend to replace it with 'b', which changes meaning in Korean: 풀 'grass' vs 불 'fire'. Close the lips with no voicing, then open them with a burst of air."
+      },
+      "say": ["파"], "strokes": 4,
+      "strokeOrder": { "ar": "الخط الأفقي العلوي، ثم الشرطة العمودية اليسرى، ثم اليمنى، ثم الخط الأفقي السفلي.", "en": "The top horizontal line, then the left vertical stroke, then the right one, then the bottom horizontal line." },
+      "examples": [
+        { "ko": "포도", "rom": "podo", "ar": "عنب" },
+        { "ko": "피자", "rom": "pija", "ar": "بيتزا" },
+        { "ko": "우표", "rom": "upyo", "ar": "طابع بريد" }
+      ],
+      "similar": ["ㅂ", "ㅃ"],
+      "tip_ar": "ضع يدك على حنجرتك: مع ㅍ يجب ألا تهتز، ومع الباء العربية تهتز."
+    },
+    {
+      "jamo": "ㅎ", "id": "h", "group": "basic-consonant",
+      "name": "히읗", "name_rom": "hieut", "rom": "h", "ipa": "h", "ar": "هـ",
+      "explain": {
+        "ar": "مثل الهاء العربية الخفيفة. لا تنطقها حاءً. بين صائتين أو بعد ㄴ ㄹ ㅁ ㅇ قد تضعف كثيرًا أو تختفي في الكلام العادي، وإذا جاورت ㄱ ㄷ ㅂ ㅈ حوّلتها إلى منفوخة (انظر قواعد النطق).",
+        "en": "Like a light English or Arabic 'h' (هـ), never the throaty ح. Between vowels or after ㄴ ㄹ ㅁ ㅇ it often weakens or disappears in normal speech, and next to ㄱ ㄷ ㅂ ㅈ it makes them aspirated (see the pronunciation rules)."
+      },
+      "say": ["하"], "strokes": 3,
+      "strokeOrder": { "ar": "الشرطة القصيرة في الأعلى، ثم الخط الأفقي، ثم الدائرة ㅇ.", "en": "The short top stroke, then the horizontal line, then the circle ㅇ." },
+      "examples": [
+        { "ko": "하나", "rom": "hana", "ar": "واحد" },
+        { "ko": "한국", "rom": "Hanguk", "ar": "كوريا" },
+        { "ko": "학교", "rom": "hakgyo", "ar": "مدرسة" }
+      ],
+      "similar": ["ㅇ", "ㅊ"],
+      "tip_ar": "ㅎ يشبه ㅇ عليه «قبعة»: الدائرة مع الخطين فوقها."
+    },
+    {
+      "jamo": "ㄲ", "id": "kk", "group": "tense-consonant",
+      "name": "쌍기역", "name_rom": "ssanggiyeok", "rom": "kk / k", "ipa": "k͈", "ar": "كّ (مشددة بلا نفَس)",
+      "explain": {
+        "ar": "لا يوجد في العربية صوت مشدد بهذا المعنى. شدّ عضلات الحلق واللسان، واحبس الهواء لحظة، ثم أطلق الكاف بقوة دون أي نفَس بعدها، كأنها الكاف الثانية في «سكّر» مقطوعة فجأة. يرتفع عادةً نغم الصائت الذي بعده قليلًا.",
+        "en": "Arabic has no tense consonants of this kind. Tighten the throat and tongue, hold the air for a moment, then release the 'k' sharply with no breath at all, like the 'k' in 'sky'. The following vowel usually starts on a slightly higher pitch."
+      },
+      "say": ["까"], "strokes": 2,
+      "strokeOrder": { "ar": "ㄱ الأيسر أولًا، ثم ㄱ الأيمن.", "en": "The left ㄱ first, then the right ㄱ." },
+      "examples": [
+        { "ko": "꽃", "rom": "kkot", "ar": "زهرة" },
+        { "ko": "꿈", "rom": "kkum", "ar": "حلم" },
+        { "ko": "까치", "rom": "kkachi", "ar": "طائر العقعق" }
+      ],
+      "similar": ["ㄱ", "ㅋ"],
+      "tip_ar": "قارن: 기 (لين) و키 (بنفَس) و끼 (مشدد). مع ㄲ لا يخرج هواء، والحلق مشدود."
+    },
+    {
+      "jamo": "ㄸ", "id": "tt", "group": "tense-consonant",
+      "name": "쌍디귿", "name_rom": "ssangdigeut", "rom": "tt", "ipa": "t͈", "ar": "تّ (مشددة بلا نفَس)",
+      "explain": {
+        "ar": "تاء مشدودة قوية بلا نفَس، كالتاء في «ستّة» عند الوقوف عليها بشدة. لا مقابل دقيقًا في العربية. لا تجعلها طاءً مفخّمة؛ الفم يبقى مرققًا والحلق مشدودًا.",
+        "en": "A tight 't' with no breath, like the 't' in 'stop'. There is no exact Arabic equivalent. Do not turn it into the emphatic ط; the mouth stays light while the throat is tense."
+      },
+      "say": ["따"], "strokes": 4,
+      "strokeOrder": { "ar": "ㄷ الأيسر بضربتيه، ثم ㄷ الأيمن بضربتيه.", "en": "The left ㄷ (two strokes), then the right ㄷ (two strokes)." },
+      "examples": [
+        { "ko": "딸", "rom": "ttal", "ar": "ابنة" },
+        { "ko": "땀", "rom": "ttam", "ar": "عرق" },
+        { "ko": "또", "rom": "tto", "ar": "مرة أخرى" }
+      ],
+      "similar": ["ㄷ", "ㅌ"],
+      "tip_ar": "الثلاثي 달 «قمر» و탈 «قناع» و딸 «ابنة» تمرين ممتاز للأذن."
+    },
+    {
+      "jamo": "ㅃ", "id": "pp", "group": "tense-consonant",
+      "name": "쌍비읍", "name_rom": "ssangbieup", "rom": "pp", "ipa": "p͈", "ar": "پّ (مشددة بلا نفَس)",
+      "explain": {
+        "ar": "p مشدودة بلا نفَس، كالـ p في «spa» الإنجليزية. اضغط الشفتين بقوة، ثم افتحهما فجأة دون نفخة هواء ودون اهتزاز الحنجرة. تحتاج إلى تدريب خاص لأن العربية ليس فيها p أصلًا.",
+        "en": "A tight 'p' with no breath, like the 'p' in 'spa'. Press the lips firmly, then open them suddenly with no puff of air and no voicing. It needs extra practice because Arabic has no 'p' at all."
+      },
+      "say": ["빠"], "strokes": 8,
+      "strokeOrder": { "ar": "ㅂ الأيسر بضرباته الأربع، ثم ㅂ الأيمن بضرباته الأربع.", "en": "The left ㅂ (four strokes), then the right ㅂ (four strokes)." },
+      "examples": [
+        { "ko": "빵", "rom": "ppang", "ar": "خبز" },
+        { "ko": "아빠", "rom": "appa", "ar": "بابا" },
+        { "ko": "바쁘다", "rom": "bappeuda", "ar": "مشغول" }
+      ],
+      "similar": ["ㅂ", "ㅍ"],
+      "tip_ar": "قل «بابا» ثم شُدّ الشفتين وأزل اهتزاز الحنجرة: ستقترب من 아빠."
+    },
+    {
+      "jamo": "ㅆ", "id": "ss", "group": "tense-consonant",
+      "name": "쌍시옷", "name_rom": "ssangsiot", "rom": "ss / t", "ipa": "s͈", "ar": "سّ (مشددة)",
+      "explain": {
+        "ar": "سين قوية مشدودة بلا نفَس، أقرب إلى السين العربية الواضحة في «سّلام» مع شد الحلق. قبل ㅣ تقترب من شين حادة: 씨 «شّي». في آخر المقطع تاء مكتومة: 있다 «إت-تا».",
+        "en": "A strong, tense 's' without breathiness, close to a crisp Arabic س with a tight throat. Before ㅣ it moves toward a sharp 'sh': 씨 'sshi'. At the end of a syllable it is an unreleased 't': 있다."
+      },
+      "say": ["싸"], "strokes": 4,
+      "strokeOrder": { "ar": "ㅅ الأيسر بضربتيه، ثم ㅅ الأيمن بضربتيه.", "en": "The left ㅅ (two strokes), then the right ㅅ (two strokes)." },
+      "examples": [
+        { "ko": "쌀", "rom": "ssal", "ar": "أرز (غير مطبوخ)" },
+        { "ko": "싸다", "rom": "ssada", "ar": "رخيص" },
+        { "ko": "비싸다", "rom": "bissada", "ar": "غالٍ" }
+      ],
+      "similar": ["ㅅ", "ㅈ"],
+      "tip_ar": "انتبه: 사다 «يشتري» و싸다 «رخيص». السين العربية العادية أقرب إلى ㅆ منها إلى ㅅ الكوري الهامس."
+    },
+    {
+      "jamo": "ㅉ", "id": "jj", "group": "tense-consonant",
+      "name": "쌍지읒", "name_rom": "ssangjieut", "rom": "jj", "ipa": "t͈ɕ", "ar": "تشّ (مشددة بلا نفَس)",
+      "explain": {
+        "ar": "«تش» مشدودة بلا نفَس. لا مقابل في العربية. شُدّ اللسان على اللثة واحبس الهواء ثم أطلقه بحدة دون نفخة.",
+        "en": "A tense 'tch' with no breath. There is no Arabic equivalent. Press the tongue against the gum ridge, hold, then release sharply without a puff of air."
+      },
+      "say": ["짜"], "strokes": 4,
+      "strokeOrder": { "ar": "ㅈ الأيسر بضربتيه، ثم ㅈ الأيمن بضربتيه.", "en": "The left ㅈ (two strokes), then the right ㅈ (two strokes)." },
+      "examples": [
+        { "ko": "짜다", "rom": "jjada", "ar": "مالح" },
+        { "ko": "찌개", "rom": "jjigae", "ar": "يخنة كورية" },
+        { "ko": "가짜", "rom": "gajja", "ar": "مزيّف" }
+      ],
+      "similar": ["ㅈ", "ㅊ"],
+      "tip_ar": "تدرّب على 자/차/짜 بالتسلسل: لين، ثم نفَس قوي، ثم شدّ بلا نفَس."
+    },
+    {
+      "jamo": "ㅐ", "id": "ae", "group": "compound-vowel",
+      "name": "애", "name_rom": "ae", "rom": "ae", "ipa": "ɛ", "ar": "إيه مفتوحة",
+      "explain": {
+        "ar": "صوت «إيه» مفتوح قليلًا كما في الإنجليزية «bed» أو الإمالة في «بيت» بلهجات الخليج. في النطق الكوري الحديث لا يكاد يُفرَّق بينه وبين ㅔ، والسياق والكتابة هما ما يميّزهما.",
+        "en": "An open 'e' as in 'bed'. In modern Seoul speech it has practically merged with ㅔ; context and spelling tell them apart."
+      },
+      "say": ["애"], "strokes": 3,
+      "strokeOrder": { "ar": "الخط العمودي الأيسر، ثم الشرطة القصيرة إلى اليمين، ثم الخط العمودي الأيمن.", "en": "The left vertical line, then the short stroke to the right, then the right vertical line." },
+      "examples": [
+        { "ko": "개", "rom": "gae", "ar": "كلب" },
+        { "ko": "배", "rom": "bae", "ar": "كمثرى؛ سفينة؛ بطن" },
+        { "ko": "새", "rom": "sae", "ar": "طائر؛ جديد" }
+      ],
+      "similar": ["ㅔ", "ㅒ"],
+      "tip_ar": "لا تقلق من الفرق بين ㅐ وㅔ في النطق، لكن احفظ إملاء كل كلمة."
+    },
+    {
+      "jamo": "ㅒ", "id": "yae", "group": "compound-vowel",
+      "name": "얘", "name_rom": "yae", "rom": "yae", "ipa": "jɛ", "ar": "ييه",
+      "explain": {
+        "ar": "هو ㅐ مسبوقًا بصوت الياء: «يِيه». حرف قليل الاستعمال، ويُنطق اليوم مثل ㅖ تقريبًا.",
+        "en": "It is ㅐ preceded by a 'y' glide: 'ye'. It is rare and today sounds almost the same as ㅖ."
+      },
+      "say": ["얘"], "strokes": 4,
+      "strokeOrder": { "ar": "الخط العمودي الأيسر، ثم الشرطتان القصيرتان من الأعلى إلى الأسفل، ثم الخط العمودي الأيمن.", "en": "The left vertical line, then the two short strokes from top to bottom, then the right vertical line." },
+      "examples": [
+        { "ko": "얘기", "rom": "yaegi", "ar": "حديث، قصة" },
+        { "ko": "얘", "rom": "yae", "ar": "هذا الطفل (عامية)" },
+        { "ko": "걔", "rom": "gyae", "ar": "ذاك الطفل (عامية)" }
+      ],
+      "similar": ["ㅖ", "ㅐ"],
+      "tip_ar": "ستجده غالبًا في كلمة 얘기 «حديث»؛ احفظها كاملة."
+    },
+    {
+      "jamo": "ㅔ", "id": "e", "group": "compound-vowel",
+      "name": "에", "name_rom": "e", "rom": "e", "ipa": "e", "ar": "إيه",
+      "explain": {
+        "ar": "صوت «إيه» كما في «بيت» بالإمالة الخليجية أو e في «pen». يكاد يتطابق مع ㅐ في الكلام الحديث.",
+        "en": "An 'e' as in 'pen'. In modern speech it sounds practically the same as ㅐ."
+      },
+      "say": ["에"], "strokes": 3,
+      "strokeOrder": { "ar": "الشرطة القصيرة على اليسار، ثم الخط العمودي الأوسط، ثم الخط العمودي الأيمن.", "en": "The short stroke on the left, then the middle vertical line, then the right vertical line." },
+      "examples": [
+        { "ko": "네", "rom": "ne", "ar": "نعم" },
+        { "ko": "세계", "rom": "segye", "ar": "العالَم" },
+        { "ko": "메뉴", "rom": "menyu", "ar": "قائمة الطعام" }
+      ],
+      "similar": ["ㅐ", "ㅖ"],
+      "tip_ar": "ㅐ = ㅏ + ㅣ، وㅔ = ㅓ + ㅣ؛ هذا يساعدك على تذكّر الإملاء."
+    },
+    {
+      "jamo": "ㅖ", "id": "ye", "group": "compound-vowel",
+      "name": "예", "name_rom": "ye", "rom": "ye", "ipa": "je", "ar": "ييه",
+      "explain": {
+        "ar": "هو ㅔ مسبوقًا بصوت الياء: «يِيه». بعد الصوامت غير ㅇ وㄹ يُنطق غالبًا مثل ㅔ: 시계 تُنطق [시게]، لكن الكتابة بالحروف اللاتينية تبقى sigye.",
+        "en": "It is ㅔ preceded by a 'y' glide: 'ye'. After consonants other than ㅇ and ㄹ it is usually pronounced like ㅔ: 시계 sounds [시게], but RR still writes sigye."
+      },
+      "say": ["예"], "strokes": 4,
+      "strokeOrder": { "ar": "الشرطتان القصيرتان على اليسار من الأعلى إلى الأسفل، ثم الخط العمودي الأوسط، ثم الأيمن.", "en": "The two short strokes on the left, top first, then the middle vertical line, then the right one." },
+      "examples": [
+        { "ko": "예", "rom": "ye", "ar": "نعم (رسمية)" },
+        { "ko": "시계", "rom": "sigye", "ar": "ساعة" },
+        { "ko": "예쁘다", "rom": "yeppeuda", "ar": "جميل" }
+      ],
+      "similar": ["ㅔ", "ㅒ"],
+      "tip_ar": "«예» و«네» كلاهما بمعنى «نعم»؛ 예 أكثر رسمية."
+    },
+    {
+      "jamo": "ㅘ", "id": "wa", "group": "compound-vowel",
+      "name": "와", "name_rom": "wa", "rom": "wa", "ipa": "wa", "ar": "وا",
+      "explain": {
+        "ar": "ㅗ + ㅏ تُنطقان بسرعة معًا: «وا» تمامًا كما في «وَاحد». سهل للعرب.",
+        "en": "ㅗ + ㅏ said quickly together: 'wa', exactly like Arabic وا. Easy for Arabic speakers."
+      },
+      "say": ["와"], "strokes": 4,
+      "strokeOrder": { "ar": "ㅗ أولًا (الشرطة ثم الخط الأفقي)، ثم ㅏ (الخط العمودي ثم الشرطة).", "en": "ㅗ first (short stroke, then horizontal line), then ㅏ (vertical line, then short stroke)." },
+      "examples": [
+        { "ko": "사과", "rom": "sagwa", "ar": "تفاح" },
+        { "ko": "과일", "rom": "gwail", "ar": "فاكهة" },
+        { "ko": "화장실", "rom": "hwajangsil", "ar": "دورة المياه" }
+      ],
+      "similar": ["ㅝ", "ㅙ"],
+      "tip_ar": "ㅗ دائمًا يتحد مع ㅏ أو ㅐ أو ㅣ، وㅜ يتحد مع ㅓ أو ㅔ أو ㅣ."
+    },
+    {
+      "jamo": "ㅙ", "id": "wae", "group": "compound-vowel",
+      "name": "왜", "name_rom": "wae", "rom": "wae", "ipa": "wɛ", "ar": "ويه",
+      "explain": {
+        "ar": "ㅗ + ㅐ: «ويه» بفم مفتوح قليلًا. في النطق الحديث يكاد يتطابق مع ㅚ وㅞ.",
+        "en": "ㅗ + ㅐ: 'we' with a slightly open mouth. In modern speech it sounds almost the same as ㅚ and ㅞ."
+      },
+      "say": ["왜"], "strokes": 5,
+      "strokeOrder": { "ar": "ㅗ أولًا، ثم ㅐ (عمودي، ثم الشرطة، ثم العمودي الأيمن).", "en": "ㅗ first, then ㅐ (vertical, short stroke, right vertical)." },
+      "examples": [
+        { "ko": "왜", "rom": "wae", "ar": "لماذا" },
+        { "ko": "돼지", "rom": "dwaeji", "ar": "خنزير" },
+        { "ko": "괜찮아요", "rom": "gwaenchanayo", "ar": "لا بأس" }
+      ],
+      "similar": ["ㅚ", "ㅞ"],
+      "tip_ar": "الأصوات الثلاثة ㅙ ㅚ ㅞ تُسمع «ويه»؛ احفظ إملاء الكلمات الشائعة مثل 왜 و회사 و웨딩."
+    },
+    {
+      "jamo": "ㅚ", "id": "oe", "group": "compound-vowel",
+      "name": "외", "name_rom": "oe", "rom": "oe", "ipa": "ø~we", "ar": "ويه",
+      "explain": {
+        "ar": "رغم أنه مكوّن من ㅗ + ㅣ فهو لا يُنطق «أوي». كان قديمًا صائتًا مستديرًا مثل ö الألمانية، أما اليوم فينطقه أغلب الكوريين «ويه» مثل ㅞ.",
+        "en": "Although it is built from ㅗ + ㅣ, it is not pronounced 'oi'. It was once a rounded vowel like German ö; today most Koreans say 'we', the same as ㅞ."
+      },
+      "say": ["외"], "strokes": 3,
+      "strokeOrder": { "ar": "ㅗ أولًا (الشرطة ثم الخط الأفقي)، ثم الخط العمودي ㅣ.", "en": "ㅗ first (short stroke, then horizontal line), then the vertical ㅣ." },
+      "examples": [
+        { "ko": "회사", "rom": "hoesa", "ar": "شركة" },
+        { "ko": "외국", "rom": "oeguk", "ar": "بلد أجنبي" },
+        { "ko": "최고", "rom": "choego", "ar": "الأفضل" }
+      ],
+      "similar": ["ㅙ", "ㅞ", "ㅟ"],
+      "tip_ar": "اكتب oe بالحروف اللاتينية لكن انطقها «ويه»: 회사 «هويه-سا»."
+    },
+    {
+      "jamo": "ㅝ", "id": "wo", "group": "compound-vowel",
+      "name": "워", "name_rom": "wo", "rom": "wo", "ipa": "wʌ", "ar": "وُو مفتوحة",
+      "explain": {
+        "ar": "ㅜ + ㅓ: انزلاق سريع من «و» إلى ㅓ المفتوح غير المستدير. احذر نطقه «وو» مستديرة.",
+        "en": "ㅜ + ㅓ: a quick glide from 'w' into the open, unrounded ㅓ. Do not round the end into 'wo' as in 'won't'."
+      },
+      "say": ["워"], "strokes": 4,
+      "strokeOrder": { "ar": "ㅜ أولًا (الخط الأفقي ثم الشرطة تحته)، ثم ㅓ (الشرطة ثم الخط العمودي).", "en": "ㅜ first (horizontal line, then the stroke below), then ㅓ (short stroke, then vertical line)." },
+      "examples": [
+        { "ko": "뭐", "rom": "mwo", "ar": "ماذا" },
+        { "ko": "원", "rom": "won", "ar": "وُن (عملة كوريا)" },
+        { "ko": "더워요", "rom": "deowoyo", "ar": "الجو حار" }
+      ],
+      "similar": ["ㅘ", "ㅞ"],
+      "tip_ar": "قل «و» ثم ㅓ بسرعة: 뭐 «موَ» لا «مو»."
+    },
+    {
+      "jamo": "ㅞ", "id": "we", "group": "compound-vowel",
+      "name": "웨", "name_rom": "we", "rom": "we", "ipa": "we", "ar": "ويه",
+      "explain": {
+        "ar": "ㅜ + ㅔ: «ويه» كما في الإنجليزية «wet». يأتي غالبًا في الكلمات المستعارة.",
+        "en": "ㅜ + ㅔ: 'we' as in 'wet'. It appears mostly in loanwords."
+      },
+      "say": ["웨"], "strokes": 5,
+      "strokeOrder": { "ar": "ㅜ أولًا، ثم ㅔ (الشرطة، ثم العمودي الأوسط، ثم الأيمن).", "en": "ㅜ first, then ㅔ (short stroke, middle vertical, right vertical)." },
+      "examples": [
+        { "ko": "웨딩", "rom": "weding", "ar": "حفل زفاف" },
+        { "ko": "웨이터", "rom": "weiteo", "ar": "نادل" },
+        { "ko": "스웨터", "rom": "seuweteo", "ar": "سترة صوفية" }
+      ],
+      "similar": ["ㅙ", "ㅚ"],
+      "tip_ar": "من أقل الحروف استعمالًا؛ يكفيك التعرف عليه عند القراءة."
+    },
+    {
+      "jamo": "ㅟ", "id": "wi", "group": "compound-vowel",
+      "name": "위", "name_rom": "wi", "rom": "wi", "ipa": "y~wi", "ar": "وي",
+      "explain": {
+        "ar": "ㅜ + ㅣ: يُنطق اليوم «وي» كما في «ويل» بانزلاق سريع. قديمًا كان صائتًا واحدًا مثل ü الألمانية.",
+        "en": "ㅜ + ㅣ: today it is 'wi' as in 'we', a quick glide. Historically it was a single vowel like German ü."
+      },
+      "say": ["위"], "strokes": 3,
+      "strokeOrder": { "ar": "ㅜ أولًا (الخط الأفقي ثم الشرطة تحته)، ثم الخط العمودي ㅣ.", "en": "ㅜ first (horizontal line, then the stroke below), then the vertical ㅣ." },
+      "examples": [
+        { "ko": "위", "rom": "wi", "ar": "فوق" },
+        { "ko": "귀", "rom": "gwi", "ar": "أذن" },
+        { "ko": "쉬다", "rom": "swida", "ar": "يستريح" }
+      ],
+      "similar": ["ㅚ", "ㅢ"],
+      "tip_ar": "ㅟ «وي» يختلف عن ㅚ «ويه»: 귀 «أذن» غير 괴."
+    },
+    {
+      "jamo": "ㅢ", "id": "ui", "group": "compound-vowel",
+      "name": "의", "name_rom": "ui", "rom": "ui", "ipa": "ɰi", "ar": "أُئي",
+      "explain": {
+        "ar": "ㅡ + ㅣ: ابدأ بـ ㅡ غير المستدير وانزلق بسرعة إلى «إي». له ثلاث قراءات: في أول الكلمة يُنطق [의] كاملًا (의사)، وبعد صامت يُنطق [이] (희망 [히망])، وفي غير أول الكلمة يجوز [이] (회의 [회이])، وعندما يكون أداة ملكية بمعنى «الخاص بـ» يُنطق غالبًا [에] (나의 [나에]). الكتابة اللاتينية تبقى ui في كل الحالات.",
+        "en": "ㅡ + ㅣ: start with unrounded ㅡ and glide quickly to 'i'. It has three readings: at the start of a word it is a full [의] (의사); after a consonant it is [이] (희망 [히망]); in non-initial position [이] is allowed (회의 [회이]); and as the possessive particle 'of' it is usually [에] (나의 [나에]). RR always writes ui."
+      },
+      "say": ["의"], "strokes": 2,
+      "strokeOrder": { "ar": "الخط الأفقي ㅡ من اليسار إلى اليمين، ثم الخط العمودي ㅣ من الأعلى إلى الأسفل.", "en": "The horizontal ㅡ left to right, then the vertical ㅣ top to bottom." },
+      "examples": [
+        { "ko": "의사", "rom": "uisa", "ar": "طبيب" },
+        { "ko": "의자", "rom": "uija", "ar": "كرسي" },
+        { "ko": "회의", "rom": "hoeui", "ar": "اجتماع" }
+      ],
+      "similar": ["ㅟ", "ㅡ", "ㅣ"],
+      "tip_ar": "لا تقل «وي»؛ الشفتان لا تستديران أبدًا في ㅢ."
+    }
+  ],
+  "syllables": {
+    "intro": {
+      "ar": [
+        "كل مقطع كوري يُكتب داخل مربع وهمي ويبدأ دائمًا بحرف صامت. إذا كان الصائت عموديًا (ㅏ ㅓ ㅣ ...) يوضع الصامت على يساره: ㄱ + ㅏ = 가. وإذا كان أفقيًا (ㅗ ㅜ ㅡ ...) يوضع الصامت فوقه: ㄱ + ㅗ = 고.",
+        "قد ينتهي المقطع بصامت ثالث يُسمى «باتشيم» يُكتب في أسفل المربع: ㄱ + ㅏ + ㄱ = 각. ويمكن أن يكون الباتشيم حرفين مختلفين مثل 닭، لكن لا يُنطق منهما عادة إلا واحد.",
+        "لماذا نكتب ㅇ في أول المقطع مع أنه صامت؟ لأن قاعدة الكتابة تشترط أن يملأ صامتٌ خانة البداية، فإذا كان المقطع يبدأ بصوت صائت نضع ㅇ ليحجز المكان فقط: 아، 오، 이. أما في آخر المقطع فـ ㅇ يُنطق «نغ».",
+        "تذكّر الترتيب دائمًا: من اليسار إلى اليمين، ومن الأعلى إلى الأسفل. وتصغر الحروف وتتمدد لتملأ المربع، فيبقى حجم كل المقاطع متساويًا."
+      ],
+      "en": [
+        "Every Korean syllable is written inside an imaginary square and always starts with a consonant. If the vowel is vertical (ㅏ ㅓ ㅣ ...), the consonant goes to its left: ㄱ + ㅏ = 가. If the vowel is horizontal (ㅗ ㅜ ㅡ ...), the consonant goes above it: ㄱ + ㅗ = 고.",
+        "A syllable may end with a third consonant called batchim, written at the bottom of the square: ㄱ + ㅏ + ㄱ = 각. The batchim can even be two different consonants, as in 닭, but usually only one of them is pronounced.",
+        "Why write ㅇ at the start if it is silent? Because the writing system requires a consonant in the first slot. When a syllable begins with a vowel sound, ㅇ simply holds the place: 아, 오, 이. At the end of a syllable, ㅇ is pronounced 'ng'.",
+        "Always remember the order: left to right, top to bottom. The letters shrink or stretch to fill the square, so all syllables have the same size."
+      ]
+    },
+    "patterns": [
+      {
+        "id": "side",
+        "title": { "ar": "صامت + صائت جانبي", "en": "Consonant + side vowel" },
+        "desc": { "ar": "مع الصوائت العمودية ㅏ ㅑ ㅓ ㅕ ㅣ ㅐ ㅔ يوضع الصامت على اليسار والصائت على اليمين.", "en": "With the vertical vowels ㅏ ㅑ ㅓ ㅕ ㅣ ㅐ ㅔ, the consonant goes on the left and the vowel on the right." },
+        "examples": ["가", "나", "미", "서", "개"]
+      },
+      {
+        "id": "bottom",
+        "title": { "ar": "صامت + صائت سفلي", "en": "Consonant + bottom vowel" },
+        "desc": { "ar": "مع الصوائت الأفقية ㅗ ㅛ ㅜ ㅠ ㅡ يوضع الصامت في الأعلى والصائت تحته.", "en": "With the horizontal vowels ㅗ ㅛ ㅜ ㅠ ㅡ, the consonant goes on top and the vowel below it." },
+        "examples": ["고", "누", "드", "소", "유"]
+      },
+      {
+        "id": "compound",
+        "title": { "ar": "صامت + صائت مركّب", "en": "Consonant + compound vowel" },
+        "desc": { "ar": "الصائت المركّب يلتف حول الصامت: الجزء الأفقي تحته والجزء العمودي على يمينه.", "en": "A compound vowel wraps around the consonant: its horizontal part goes below and its vertical part to the right." },
+        "examples": ["과", "뭐", "위", "의", "회"]
+      },
+      {
+        "id": "final",
+        "title": { "ar": "مع صامت أخير (باتشيم)", "en": "With a final consonant (batchim)" },
+        "desc": { "ar": "يُضاف الصامت الأخير في أسفل المربع تحت الصامت والصائت مهما كان شكل الصائت.", "en": "The final consonant is added at the bottom of the square, under the consonant and vowel, whatever the vowel shape." },
+        "examples": ["각", "한", "말", "밥", "공"]
+      },
+      {
+        "id": "double-final",
+        "title": { "ar": "مع صامتين أخيرين", "en": "With a double final" },
+        "desc": { "ar": "يُكتب الصامتان جنبًا إلى جنب في الأسفل. وحدهما أو قبل صامت يُنطق واحد منهما فقط، وقبل صائت ينتقل الثاني إلى المقطع التالي.", "en": "The two consonants sit side by side at the bottom. Alone or before a consonant only one is pronounced; before a vowel the second one moves to the next syllable." },
+        "examples": ["닭", "값", "앉", "읽", "많"]
+      }
+    ]
+  },
+  "batchim": {
+    "intro": {
+      "ar": [
+        "الباتشيم (받침) هو الصامت الذي يأتي في أسفل المقطع. يمكن كتابة أغلب الصوامت في هذا الموضع، لكنها عند النطق تختصر إلى سبعة أصوات فقط: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ.",
+        "أصوات الباتشيم الوقفية (ㄱ ㄷ ㅂ) لا يُطلق هواؤها: يغلق اللسان أو الشفتان مجرى الهواء ويبقى مغلقًا. هذا مختلف عن العربية التي تُطلق الحرف الساكن بوضوح، فلا تقل «باب» بإطلاق الباء الأخيرة بل «بَاپ» بشفتين مغلقتين.",
+        "إذا جاء بعد الباتشيم مقطع يبدأ بـ ㅇ الصامت، ينتقل صوت الباتشيم إلى المقطع التالي (الوصل)، ويظهر حينها صوته الأصلي: 옷 [옫] لكن 옷이 [오시]."
+      ],
+      "en": [
+        "Batchim (받침) is the consonant at the bottom of a syllable. Most consonants can be written there, but in pronunciation they reduce to only seven sounds: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅇ.",
+        "The stop finals (ㄱ ㄷ ㅂ) are unreleased: the tongue or lips close the airflow and stay closed. Arabic releases final consonants clearly, so do not say 'baab' with a released 'b'; say 밥 with the lips closed at the end.",
+        "When the next syllable starts with silent ㅇ, the batchim moves over to it (linking) and its original sound returns: 옷 [옫] but 옷이 [오시]."
+      ]
+    },
+    "sounds": [
+      {
+        "rep": "ㄱ", "rom": "k", "letters": ["ㄱ", "ㅋ", "ㄲ"],
+        "desc": { "ar": "مؤخرة اللسان تغلق الحلق دون إطلاق الهواء: كاف مكتومة.", "en": "The back of the tongue closes the airway without releasing it: an unreleased 'k'." },
+        "examples": [
+          { "ko": "책", "pron": "[책]", "rom": "chaek", "ar": "كتاب" },
+          { "ko": "부엌", "pron": "[부억]", "rom": "bueok", "ar": "مطبخ" },
+          { "ko": "밖", "pron": "[박]", "rom": "bak", "ar": "خارج" }
+        ]
+      },
+      {
+        "rep": "ㄴ", "rom": "n", "letters": ["ㄴ"],
+        "desc": { "ar": "نون عادية يبقى طرف اللسان فيها على اللثة.", "en": "A normal 'n' with the tongue tip resting on the gum ridge." },
+        "examples": [
+          { "ko": "산", "pron": "[산]", "rom": "san", "ar": "جبل" },
+          { "ko": "눈", "pron": "[눈]", "rom": "nun", "ar": "عين؛ ثلج" },
+          { "ko": "돈", "pron": "[돈]", "rom": "don", "ar": "مال" }
+        ]
+      },
+      {
+        "rep": "ㄷ", "rom": "t", "letters": ["ㄷ", "ㅌ", "ㅅ", "ㅆ", "ㅈ", "ㅊ", "ㅎ"],
+        "desc": { "ar": "أكبر مجموعة: سبعة حروف تُنطق كلها في آخر المقطع تاءً مكتومة؛ طرف اللسان يلتصق باللثة ولا ينفصل.", "en": "The largest group: seven letters all pronounced as an unreleased 't' at the end of a syllable; the tongue tip sticks to the gum ridge and stays there." },
+        "examples": [
+          { "ko": "옷", "pron": "[옫]", "rom": "ot", "ar": "ملابس" },
+          { "ko": "꽃", "pron": "[꼳]", "rom": "kkot", "ar": "زهرة" },
+          { "ko": "낮", "pron": "[낟]", "rom": "nat", "ar": "نهار" }
+        ]
+      },
+      {
+        "rep": "ㄹ", "rom": "l", "letters": ["ㄹ"],
+        "desc": { "ar": "لام واضحة لا راء: طرف اللسان يبقى على اللثة.", "en": "A clear 'l', not 'r': the tongue tip stays on the gum ridge." },
+        "examples": [
+          { "ko": "물", "pron": "[물]", "rom": "mul", "ar": "ماء" },
+          { "ko": "말", "pron": "[말]", "rom": "mal", "ar": "كلام؛ حصان" },
+          { "ko": "길", "pron": "[길]", "rom": "gil", "ar": "طريق" }
+        ]
+      },
+      {
+        "rep": "ㅁ", "rom": "m", "letters": ["ㅁ"],
+        "desc": { "ar": "ميم عادية تبقى الشفتان فيها مغلقتين.", "en": "A normal 'm' with the lips staying closed." },
+        "examples": [
+          { "ko": "밤", "pron": "[밤]", "rom": "bam", "ar": "ليل" },
+          { "ko": "몸", "pron": "[몸]", "rom": "mom", "ar": "جسم" },
+          { "ko": "김치", "pron": "[김치]", "rom": "gimchi", "ar": "كيمتشي" }
+        ]
+      },
+      {
+        "rep": "ㅂ", "rom": "p", "letters": ["ㅂ", "ㅍ"],
+        "desc": { "ar": "تنطبق الشفتان وتبقيان مغلقتين دون انفجار الهواء: p مكتومة.", "en": "The lips close and stay closed with no burst of air: an unreleased 'p'." },
+        "examples": [
+          { "ko": "밥", "pron": "[밥]", "rom": "bap", "ar": "أرز مطبوخ، وجبة" },
+          { "ko": "앞", "pron": "[압]", "rom": "ap", "ar": "أمام" },
+          { "ko": "집", "pron": "[집]", "rom": "jip", "ar": "بيت" }
+        ]
+      },
+      {
+        "rep": "ㅇ", "rom": "ng", "letters": ["ㅇ"],
+        "desc": { "ar": "«نغ» أنفية: مؤخرة اللسان على سقف الحلق والهواء من الأنف، دون نطق غين بعدها.", "en": "A nasal 'ng': the back of the tongue against the soft palate and air through the nose, with no 'g' released after it." },
+        "examples": [
+          { "ko": "강", "pron": "[강]", "rom": "gang", "ar": "نهر" },
+          { "ko": "방", "pron": "[방]", "rom": "bang", "ar": "غرفة" },
+          { "ko": "공", "pron": "[공]", "rom": "gong", "ar": "كرة" }
+        ]
+      }
+    ],
+    "doubles": [
+      {
+        "jamo": "ㄳ", "reads": "ㄱ",
+        "note": { "ar": "يُنطق الأول ㄱ. قبل صائت ينتقل ㅅ ويُشدّد: 몫이 [목씨].", "en": "The first one, ㄱ, is pronounced. Before a vowel ㅅ links and becomes tense: 몫이 [목씨]." },
+        "ex": { "ko": "몫", "pron": "[목]", "rom": "mok", "ar": "حصة، نصيب" }
+      },
+      {
+        "jamo": "ㄵ", "reads": "ㄴ",
+        "note": { "ar": "يُنطق ㄴ، ويصبح الصامت التالي مشددًا: 앉다 [안따]. قبل صائت: 앉아요 [안자요].", "en": "ㄴ is pronounced and the next consonant becomes tense: 앉다 [안따]. Before a vowel: 앉아요 [안자요]." },
+        "ex": { "ko": "앉다", "pron": "[안따]", "rom": "anda", "ar": "يجلس" }
+      },
+      {
+        "jamo": "ㄶ", "reads": "ㄴ",
+        "note": { "ar": "يُنطق ㄴ، والهاء تجعل ㄱ ㄷ ㅈ بعدها منفوخة: 많다 [만타]. قبل صائت تسقط الهاء: 많아요 [마나요].", "en": "ㄴ is pronounced, and ㅎ aspirates a following ㄱ ㄷ ㅈ: 많다 [만타]. Before a vowel ㅎ drops: 많아요 [마나요]." },
+        "ex": { "ko": "많다", "pron": "[만타]", "rom": "manta", "ar": "كثير" }
+      },
+      {
+        "jamo": "ㄺ", "reads": "ㄱ",
+        "note": { "ar": "يُنطق ㄱ عادة: 닭 [닥]، 읽다 [익따]. استثناء: قبل ㄱ في الأفعال يُنطق ㄹ: 읽고 [일꼬]. قبل صائت: 읽어요 [일거요].", "en": "Usually ㄱ is pronounced: 닭 [닥], 읽다 [익따]. Exception: before ㄱ in verbs ㄹ is pronounced: 읽고 [일꼬]. Before a vowel: 읽어요 [일거요]." },
+        "ex": { "ko": "닭", "pron": "[닥]", "rom": "dak", "ar": "دجاجة" }
+      },
+      {
+        "jamo": "ㄻ", "reads": "ㅁ",
+        "note": { "ar": "يُنطق الثاني ㅁ: 삶 [삼]، 젊다 [점따].", "en": "The second one, ㅁ, is pronounced: 삶 [삼], 젊다 [점따]." },
+        "ex": { "ko": "삶", "pron": "[삼]", "rom": "sam", "ar": "حياة" }
+      },
+      {
+        "jamo": "ㄼ", "reads": "ㄹ",
+        "note": { "ar": "يُنطق ㄹ عادة: 여덟 [여덜]، 넓다 [널따]. استثناء مهم: 밟다 [밥따] «يدوس» يُنطق فيه ㅂ.", "en": "Usually ㄹ is pronounced: 여덟 [여덜], 넓다 [널따]. Important exception: 밟다 [밥따] 'to step on' is read with ㅂ." },
+        "ex": { "ko": "여덟", "pron": "[여덜]", "rom": "yeodeol", "ar": "ثمانية" }
+      },
+      {
+        "jamo": "ㄽ", "reads": "ㄹ",
+        "note": { "ar": "نادر جدًا ويُنطق ㄹ.", "en": "Very rare; pronounced ㄹ." },
+        "ex": { "ko": "외곬", "pron": "[외골]", "rom": "oegol", "ar": "اتجاه واحد (بعناد)" }
+      },
+      {
+        "jamo": "ㄾ", "reads": "ㄹ",
+        "note": { "ar": "يُنطق ㄹ، ويُشدَّد الصامت التالي: 핥다 [할따].", "en": "ㄹ is pronounced and the next consonant becomes tense: 핥다 [할따]." },
+        "ex": { "ko": "핥다", "pron": "[할따]", "rom": "halda", "ar": "يلعق" }
+      },
+      {
+        "jamo": "ㄿ", "reads": "ㅂ",
+        "note": { "ar": "يُنطق ㅂ: 읊다 [읍따]. نادر.", "en": "ㅂ is pronounced: 읊다 [읍따]. Rare." },
+        "ex": { "ko": "읊다", "pron": "[읍따]", "rom": "eupda", "ar": "يُلقي (شعرًا)" }
+      },
+      {
+        "jamo": "ㅀ", "reads": "ㄹ",
+        "note": { "ar": "يُنطق ㄹ، والهاء تجعل ㄱ ㄷ ㅈ بعدها منفوخة: 싫다 [실타]. قبل صائت تسقط الهاء: 싫어요 [시러요].", "en": "ㄹ is pronounced, and ㅎ aspirates a following ㄱ ㄷ ㅈ: 싫다 [실타]. Before a vowel ㅎ drops: 싫어요 [시러요]." },
+        "ex": { "ko": "싫다", "pron": "[실타]", "rom": "silta", "ar": "يكره، لا يرغب" }
+      },
+      {
+        "jamo": "ㅄ", "reads": "ㅂ",
+        "note": { "ar": "يُنطق ㅂ: 값 [갑]، 없다 [업따]. قبل صائت ينتقل ㅅ مشددًا: 없어요 [업써요]، 값이 [갑씨].", "en": "ㅂ is pronounced: 값 [갑], 없다 [업따]. Before a vowel ㅅ links as a tense sound: 없어요 [업써요], 값이 [갑씨]." },
+        "ex": { "ko": "값", "pron": "[갑]", "rom": "gap", "ar": "سعر" }
+      }
+    ]
+  }
+}
