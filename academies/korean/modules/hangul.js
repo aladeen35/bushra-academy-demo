@@ -105,7 +105,9 @@ function wire(root) {
 export async function letterQuestions(subset, n = 8) {
   const h = await data();
   const all = h.letters;
-  const pool = shuffle(subset ? all.filter((x) => subset.includes(x.id)) : all);
+  const base = shuffle(subset ? all.filter((x) => subset.includes(x.id)) : all);
+  // Small subsets (a single-letter lesson) cycle through the letters with each question kind.
+  const pool = Array.from({ length: Math.max(n, base.length) }, (_, i) => base[i % base.length]);
   const qs = [];
   for (const x of pool) {
     const others = shuffle([...(x.similar || []).map((j) => all.find((y) => y.jamo === j)).filter(Boolean), ...shuffle(all.filter((y) => y.group === x.group && y !== x))]).filter((y, i, a) => y !== x && a.indexOf(y) === i).slice(0, 3);

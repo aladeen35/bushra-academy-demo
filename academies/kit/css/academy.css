@@ -177,3 +177,5 @@ canvas.trace { width: 220px; height: 220px; border: 1px solid var(--line); borde
 .char-grid button { min-height: 78px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; display: grid; justify-items: center; }
 .char-grid button .tl { font-size: 1.9rem; line-height: 1.2; }
 .char-grid button.done-c { border-color: var(--ok); }
+/* inline icons inside headings */
+h1 svg, h2 svg, h3 svg { display: inline-block; width: 1em; height: 1em; vertical-align: -0.12em; }
